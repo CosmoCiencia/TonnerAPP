@@ -38,7 +38,7 @@ tests/          Pruebas
 Cuatro reglas que mantienen el orden:
 
 1. **Los datos llegan por `createLiveData`** (`services/liveData.ts`). Consulta la base, comparte la respuesta cinco
-   minutos y, si falla, usa el respaldo.
+   minutos y, si falla o se demora más de cinco segundos, usa el respaldo.
 2. **Lo que se guarda en el celular pasa por `services/deviceStorage.ts`.** Al cerrar o borrar la cuenta se sabe qué
    limpiar.
 3. **Los colores, esquinas y sombras salen de `styles/tokens.css`.** No escribir azules nuevos. `--tn-blue` es para

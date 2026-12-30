@@ -1,4 +1,4 @@
-// Guarda en la app una copia de los productos y puntos de venta que hay en la base.
+// Guarda en la app una copia de los productos, puntos de venta y colores que hay en la base.
 // Es lo que se muestra cuando el celular no tiene internet. Correr antes de cada versión nueva:
 //   npm run respaldo
 import { mkdir, writeFile } from 'node:fs/promises'
@@ -18,6 +18,11 @@ const tables = [
     file: 'puntos-de-venta.json',
     table: 'tonner_catalog_distributors',
     columns: 'id,name,city,address,phone,email,lat,lng',
+  },
+  {
+    file: 'colores.json',
+    table: 'tonner_catalog_colors',
+    columns: 'name,code,hex,line',
   },
 ]
 

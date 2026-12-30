@@ -18,6 +18,7 @@ const readSaved = async (name) =>
   JSON.parse(await readFile(new URL(`../src/data/respaldo/${name}.json`, import.meta.url), 'utf8'))
 const products = await readSaved('productos')
 const stores = await readSaved('puntos-de-venta')
+const colors = await readSaved('colores')
 
 test('un enlace de recuperación abre su pantalla sin dejar las llaves en la dirección', () => {
   const link = 'https://tonner-app.vercel.app/reset-password#access_token=a&refresh_token=b&type=recovery'
@@ -98,7 +99,8 @@ test('si la base no contesta se usa el respaldo sin dejar la pantalla esperando'
 })
 
 test('el respaldo que viaja en la app está completo y sus archivos existen', async () => {
-  assert.ok(products.length > 40 && stores.length > 100)
+  assert.ok(products.length > 40 && stores.length > 100 && colors.length > 200)
+  assert.ok(colors.every((color) => color.name && color.code && /^#[0-9a-f]{6}$/i.test(color.hex)))
 
   for (const product of products) {
     assert.ok(product.id && product.name && product.line)

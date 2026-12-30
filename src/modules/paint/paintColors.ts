@@ -14,10 +14,12 @@ async function loadColorRows() {
     .order('name')
 
   if (error) throw error
-  return data as ColorRow[]
+  return data.length ? (data as ColorRow[]) : null
 }
 
-const getColorRows = createLiveData<ColorRow[]>(loadColorRows, () => [])
+const loadSavedColors = async () => (await import('../../data/respaldo/colores.json')).default as ColorRow[]
+
+const getColorRows = createLiveData(loadColorRows, loadSavedColors)
 
 export async function getPaintPalettes() {
   const [products, colorRows] = await Promise.all([getProducts(), getColorRows()])

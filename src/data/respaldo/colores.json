@@ -1,0 +1,1568 @@
+[
+ {
+  "name": "Blanco super lavable",
+  "code": "VI-101",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris basalto",
+  "code": "VI-110",
+  "hex": "#4E5754",
+  "line": null
+ },
+ {
+  "name": "Blanco arena",
+  "code": "VI-111",
+  "hex": "#FFFFF9",
+  "line": null
+ },
+ {
+  "name": "Blanco hueso",
+  "code": "VI-112",
+  "hex": "#FEFFE0",
+  "line": null
+ },
+ {
+  "name": "Mandarina",
+  "code": "VI-706",
+  "hex": "#FB813B",
+  "line": null
+ },
+ {
+  "name": "Azul milano",
+  "code": "VI-717",
+  "hex": "#627FDC",
+  "line": null
+ },
+ {
+  "name": "Verde primaveral",
+  "code": "VI-770",
+  "hex": "#67CE04",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "VI-1501",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Blanco almendra",
+  "code": "VI-154",
+  "hex": "#F6F6C6",
+  "line": null
+ },
+ {
+  "name": "Blanco hueso",
+  "code": "VI-162",
+  "hex": "#FEFFE0",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "VI-703",
+  "hex": "#FFFF00",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "VI-705",
+  "hex": "#F41000",
+  "line": null
+ },
+ {
+  "name": "Magenta",
+  "code": "VI-710",
+  "hex": "#C41E78",
+  "line": null
+ },
+ {
+  "name": "Violeta",
+  "code": "VI-711",
+  "hex": "#8000FF",
+  "line": null
+ },
+ {
+  "name": "Azul mediterráneo",
+  "code": "VI-713",
+  "hex": "#13308A",
+  "line": null
+ },
+ {
+  "name": "Verde pino",
+  "code": "VI-719",
+  "hex": "#3C5A40",
+  "line": null
+ },
+ {
+  "name": "Verde oscuro",
+  "code": "VI-720",
+  "hex": "#143E4A",
+  "line": null
+ },
+ {
+  "name": "Ocre",
+  "code": "VI-721",
+  "hex": "#DB841B",
+  "line": null
+ },
+ {
+  "name": "Rojo colonial",
+  "code": "VI-723",
+  "hex": "#900D09",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "VI-730",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "VI-766",
+  "hex": "#FA581A",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "VI-201",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Crema claro",
+  "code": "VI-203",
+  "hex": "#FBF9AF",
+  "line": null
+ },
+ {
+  "name": "Blanco almendra",
+  "code": "VI-204",
+  "hex": "#F4F7C1",
+  "line": null
+ },
+ {
+  "name": "Curuba",
+  "code": "VI-205",
+  "hex": "#FDF8B9",
+  "line": null
+ },
+ {
+  "name": "Palo de rosa",
+  "code": "VI-206",
+  "hex": "#EED9AD",
+  "line": null
+ },
+ {
+  "name": "Melon",
+  "code": "VI-208",
+  "hex": "#FBF7BD",
+  "line": null
+ },
+ {
+  "name": "Champaña",
+  "code": "VI-209",
+  "hex": "#FAF4E9",
+  "line": null
+ },
+ {
+  "name": "Blanco hueso",
+  "code": "VI-212",
+  "hex": "#F7F5CE",
+  "line": null
+ },
+ {
+  "name": "Azul cielo",
+  "code": "VI-215",
+  "hex": "#C6DEF3",
+  "line": null
+ },
+ {
+  "name": "Verde porcelana",
+  "code": "VI-216",
+  "hex": "#CAE7CB",
+  "line": null
+ },
+ {
+  "name": "Verde ceda",
+  "code": "VI-217",
+  "hex": "#D5E6AF",
+  "line": null
+ },
+ {
+  "name": "Lila",
+  "code": "VI-223",
+  "hex": "#F4DAF2",
+  "line": null
+ },
+ {
+  "name": "Blanco tipo 3",
+  "code": "VI-301",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "AC-101",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Rojo vivo",
+  "code": "AC-105",
+  "hex": "#FE0000",
+  "line": null
+ },
+ {
+  "name": "Azul profundo",
+  "code": "AC-113",
+  "hex": "#020181",
+  "line": null
+ },
+ {
+  "name": "Verde amazonas",
+  "code": "AC-120",
+  "hex": "#284F34",
+  "line": null
+ },
+ {
+  "name": "Amarillo tostado",
+  "code": "AC-121",
+  "hex": "#EDAB1F",
+  "line": null
+ },
+ {
+  "name": "Rojo colonial",
+  "code": "AC-123",
+  "hex": "#A1473C",
+  "line": null
+ },
+ {
+  "name": "Ladrillo",
+  "code": "AC-125",
+  "hex": "#A06547",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "AC-130",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "IP-801",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "IP-810",
+  "hex": "#A9ACB5",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "PC-901",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "PC-903",
+  "hex": "#F0D900",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "PC-905",
+  "hex": "#BD1818",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "PC-910",
+  "hex": "#C2C2C2",
+  "line": null
+ },
+ {
+  "name": "Azul",
+  "code": "PC-913",
+  "hex": "#05519F",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "PC-919",
+  "hex": "#148E59",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "BC-101",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "AE-651",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "ES-301",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo claro",
+  "code": "ES-302",
+  "hex": "#FFFF00",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "ES-303",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "ES-304",
+  "hex": "#F03805",
+  "line": null
+ },
+ {
+  "name": "Rojo fiesta",
+  "code": "ES-305",
+  "hex": "#B81602",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "ES-310",
+  "hex": "#81808C",
+  "line": null
+ },
+ {
+  "name": "Vinotinto",
+  "code": "ES-311",
+  "hex": "#600705",
+  "line": null
+ },
+ {
+  "name": "Marfil",
+  "code": "ES-312",
+  "hex": "#FDE277",
+  "line": null
+ },
+ {
+  "name": "Azul real",
+  "code": "ES-314",
+  "hex": "#00063A",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "ES-401",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "ES-403",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "ES-404",
+  "hex": "#F03805",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "ES-405",
+  "hex": "#D80100",
+  "line": null
+ },
+ {
+  "name": "Mandarina",
+  "code": "ES-406",
+  "hex": "#F28500",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "SF-501",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "SF-503",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "SF-505",
+  "hex": "#D80100",
+  "line": null
+ },
+ {
+  "name": "Azul Tonner",
+  "code": "SF-513",
+  "hex": "#310070",
+  "line": null
+ },
+ {
+  "name": "Azul Español",
+  "code": "SF-514",
+  "hex": "#07194D",
+  "line": null
+ },
+ {
+  "name": "Verde esmeralda",
+  "code": "SF-516",
+  "hex": "#1B5422",
+  "line": null
+ },
+ {
+  "name": "Verde Tonner",
+  "code": "SF-520",
+  "hex": "#009366",
+  "line": null
+ },
+ {
+  "name": "Analoc Champaña",
+  "code": "SF-528",
+  "hex": "#867F5E",
+  "line": null
+ },
+ {
+  "name": "Gold Tonner",
+  "code": "SF-529",
+  "hex": "#DCBD7A",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "SF-530",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Aluminio",
+  "code": "SF-531",
+  "hex": "#9FA2B0",
+  "line": null
+ },
+ {
+  "name": "Verde John D",
+  "code": "SF-556",
+  "hex": "#1B8000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "ES-101",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "ES-103",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Rojo fiesta",
+  "code": "ES-105",
+  "hex": "#B81602",
+  "line": null
+ },
+ {
+  "name": "Azul Español",
+  "code": "ES-114",
+  "hex": "#07194D",
+  "line": null
+ },
+ {
+  "name": "Verde esmeralda",
+  "code": "ES-116",
+  "hex": "#1B5422",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "ES-130",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Aluminio",
+  "code": "ES-131",
+  "hex": "#9FA2B0",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "ES-801",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "ES-803",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "ES-804",
+  "hex": "#F03805",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "ES-805",
+  "hex": "#D80100",
+  "line": null
+ },
+ {
+  "name": "Azul",
+  "code": "ES-814",
+  "hex": "#05519F",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "ES-816",
+  "hex": "#148E59",
+  "line": null
+ },
+ {
+  "name": "Caoba",
+  "code": "ES-827",
+  "hex": "#582405",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "ES-830",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "EA-201",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Azul",
+  "code": "EA-213",
+  "hex": "#0000FF",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "EA-217",
+  "hex": "#1E633F",
+  "line": null
+ },
+ {
+  "name": "Ocre",
+  "code": "EA-221",
+  "hex": "#B18502",
+  "line": null
+ },
+ {
+  "name": "Rojo claro",
+  "code": "EA-223",
+  "hex": "#9F360D",
+  "line": null
+ },
+ {
+  "name": "Rojo oscuro",
+  "code": "EA-226",
+  "hex": "#9F2509",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "EA-227",
+  "hex": "#81808C",
+  "line": null
+ },
+ {
+  "name": "Negro chasis",
+  "code": "EA-230",
+  "hex": "#2B0F04",
+  "line": null
+ },
+ {
+  "name": "Negro industrial",
+  "code": "EA-280",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "EA-290",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "EA-291",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "EA-293",
+  "hex": "#D21A18",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "EA-294",
+  "hex": "#FF8201",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "EA-296",
+  "hex": "#24AC65",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "EA-297",
+  "hex": "#A5A3B5",
+  "line": null
+ },
+ {
+  "name": "Ocre",
+  "code": "EA-299",
+  "hex": "#CC9800",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "EP-203",
+  "hex": "#FFF316",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "EP-205",
+  "hex": "#FF160A",
+  "line": null
+ },
+ {
+  "name": "Gris basalto",
+  "code": "EP-210",
+  "hex": "#E4E4E4",
+  "line": null
+ },
+ {
+  "name": "Azul",
+  "code": "EP-213",
+  "hex": "#0070D4",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "EP-216",
+  "hex": "#1EA33D",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "EP-230",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "EP-251",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Azul mediano",
+  "code": "EP-254",
+  "hex": "#0000CC",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "EP-277",
+  "hex": "#A1A8AE",
+  "line": null
+ },
+ {
+  "name": "Champaña",
+  "code": "SF-528",
+  "hex": "#867F5E",
+  "line": null
+ },
+ {
+  "name": "Negro mate",
+  "code": "SF-580",
+  "hex": "#252525",
+  "line": null
+ },
+ {
+  "name": "Negro mate",
+  "code": "ES-180",
+  "hex": "#252525",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "PT-801",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "PT-803",
+  "hex": "#FDCC00",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "PT-805",
+  "hex": "#B81602",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "PT-810",
+  "hex": "#BFBFBF",
+  "line": null
+ },
+ {
+  "name": "Azul",
+  "code": "PT-813",
+  "hex": "#0070D4",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "PT-820",
+  "hex": "#1EA33D",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "PT-830",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "EP-227",
+  "hex": "#BFBFBF",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "WP-401",
+  "hex": "#4F7C3A",
+  "line": null
+ },
+ {
+  "name": "Verde zinc",
+  "code": "CZ-450",
+  "hex": "#6F8F55",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "FZ-460",
+  "hex": "#9C9C9C",
+  "line": null
+ },
+ {
+  "name": "Royal Marrón",
+  "code": "LN-109",
+  "hex": "#452D00",
+  "line": null
+ },
+ {
+  "name": "Green Gold Tonner",
+  "code": "LN-116",
+  "hex": "#5F8A42",
+  "line": null
+ },
+ {
+  "name": "Magenta",
+  "code": "LN-160",
+  "hex": "#861859",
+  "line": null
+ },
+ {
+  "name": "Violeta Puro",
+  "code": "LN-161",
+  "hex": "#7F00FF",
+  "line": null
+ },
+ {
+  "name": "Aluminio fino brillante",
+  "code": "LN-181",
+  "hex": "#CBCBCB",
+  "line": null
+ },
+ {
+  "name": "Aluminio medio brillante",
+  "code": "LN-183",
+  "hex": "#B6B6B6",
+  "line": null
+ },
+ {
+  "name": "Amarillo oro",
+  "code": "LN-189",
+  "hex": "#EFB810",
+  "line": null
+ },
+ {
+  "name": "Negro mate",
+  "code": "LN-270",
+  "hex": "#252525",
+  "line": null
+ },
+ {
+  "name": "Marrón índigo limpio",
+  "code": "LN-411",
+  "hex": "#E1B384",
+  "line": null
+ },
+ {
+  "name": "Negro mezcla",
+  "code": "LN-430",
+  "hex": "#262626",
+  "line": null
+ },
+ {
+  "name": "Transparente",
+  "code": "LN-450",
+  "hex": "#FEFFF7",
+  "line": null
+ },
+ {
+  "name": "Blanco concentración",
+  "code": "LN-451",
+  "hex": "#FFFF00",
+  "line": null
+ },
+ {
+  "name": "Amarillo limón",
+  "code": "LN-452",
+  "hex": "#FFCD05",
+  "line": null
+ },
+ {
+  "name": "Amarillo medio",
+  "code": "LN-453",
+  "hex": "#FE7900",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "LN-456",
+  "hex": "#EC022D",
+  "line": null
+ },
+ {
+  "name": "Rojo toloudine",
+  "code": "LN-458",
+  "hex": "#EC022D",
+  "line": null
+ },
+ {
+  "name": "Azul Tonner",
+  "code": "LN-463",
+  "hex": "#0D1023",
+  "line": null
+ },
+ {
+  "name": "Verde Tonner",
+  "code": "LN-470",
+  "hex": "#163D1D",
+  "line": null
+ },
+ {
+  "name": "Amarillo oxido",
+  "code": "LN-471",
+  "hex": "#C6953D",
+  "line": null
+ },
+ {
+  "name": "Rojo oxido",
+  "code": "LN-473",
+  "hex": "#891D03",
+  "line": null
+ },
+ {
+  "name": "Gold Tonner",
+  "code": "LN-479",
+  "hex": "#DCBD7A",
+  "line": null
+ },
+ {
+  "name": "Negro concentración",
+  "code": "LN-480",
+  "hex": "#020202",
+  "line": null
+ },
+ {
+  "name": "Aluminio Grano fino",
+  "code": "LN-481",
+  "hex": "#C0C0C0",
+  "line": null
+ },
+ {
+  "name": "Aluminio Grano grueso",
+  "code": "LN-482",
+  "hex": "#AEAEAE",
+  "line": null
+ },
+ {
+  "name": "Rojo Ferrari",
+  "code": "LN-498",
+  "hex": "#CC0000",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "FL-330",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "FL-517",
+  "hex": "#485727",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "FL-551",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris claro",
+  "code": "FL-560",
+  "hex": "#D8DBE4",
+  "line": null
+ },
+ {
+  "name": "Ocre",
+  "code": "FL-571",
+  "hex": "#C06E29",
+  "line": null
+ },
+ {
+  "name": "Rojo claro",
+  "code": "FL-573",
+  "hex": "#A73023",
+  "line": null
+ },
+ {
+  "name": "Pardo",
+  "code": "FL-575",
+  "hex": "#755C49",
+  "line": null
+ },
+ {
+  "name": "Rojo oscuro",
+  "code": "FL-576",
+  "hex": "#5C0B0C",
+  "line": null
+ },
+ {
+  "name": "Gris oscuro",
+  "code": "FL-577",
+  "hex": "#676463",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "FL-580",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanca",
+  "code": "LN-501",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "LN-510",
+  "hex": "#A1A8AE",
+  "line": null
+ },
+ {
+  "name": "Roja",
+  "code": "LN-523",
+  "hex": "#BA2025",
+  "line": null
+ },
+ {
+  "name": "Blanca",
+  "code": "LN-901",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "LN-910",
+  "hex": "#A1A8AE",
+  "line": null
+ },
+ {
+  "name": "Roja",
+  "code": "LN-923",
+  "hex": "#BA2025",
+  "line": null
+ },
+ {
+  "name": "Negra",
+  "code": "LN-930",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Ultra white",
+  "code": "PR-101",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "PR-768",
+  "hex": "#BA2025",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "LA-601",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo medio",
+  "code": "LA-603",
+  "hex": "#FFCD05",
+  "line": null
+ },
+ {
+  "name": "Rojo escarlata",
+  "code": "LA-607",
+  "hex": "#EE1010",
+  "line": null
+ },
+ {
+  "name": "Rojo permanente",
+  "code": "LA-608",
+  "hex": "#931A1D",
+  "line": null
+ },
+ {
+  "name": "Marrón índigo",
+  "code": "LA-611",
+  "hex": "#44101B",
+  "line": null
+ },
+ {
+  "name": "Azul Tonner",
+  "code": "LA-613",
+  "hex": "#0D1023",
+  "line": null
+ },
+ {
+  "name": "Verde Tonner",
+  "code": "LA-620",
+  "hex": "#163D1D",
+  "line": null
+ },
+ {
+  "name": "Siena dorado",
+  "code": "LA-629",
+  "hex": "#F8C87C",
+  "line": null
+ },
+ {
+  "name": "Negro para entremezclas",
+  "code": "LA-630",
+  "hex": "#262626",
+  "line": null
+ },
+ {
+  "name": "Aluminio grano fino",
+  "code": "LA-631",
+  "hex": "#C0C0C0",
+  "line": null
+ },
+ {
+  "name": "Aluminio grano grueso",
+  "code": "LA-632",
+  "hex": "#AEAEAE",
+  "line": null
+ },
+ {
+  "name": "Amarillo dorado",
+  "code": "LA-639",
+  "hex": "#F9CE1D",
+  "line": null
+ },
+ {
+  "name": "Gris claro",
+  "code": "FA-677",
+  "hex": "#D8DBE4",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "MA-626",
+  "hex": "#BA2025",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "PU-701",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo claro",
+  "code": "PU-702",
+  "hex": "#F9FF0D",
+  "line": null
+ },
+ {
+  "name": "Amarillo medio",
+  "code": "PU-703",
+  "hex": "#FFCD05",
+  "line": null
+ },
+ {
+  "name": "Rojo escarlata",
+  "code": "PU-705",
+  "hex": "#EE1010",
+  "line": null
+ },
+ {
+  "name": "Naranja",
+  "code": "PU-706",
+  "hex": "#FE7900",
+  "line": null
+ },
+ {
+  "name": "Magenta",
+  "code": "PU-710",
+  "hex": "#861859",
+  "line": null
+ },
+ {
+  "name": "Azul Tonner",
+  "code": "PU-713",
+  "hex": "#0D1023",
+  "line": null
+ },
+ {
+  "name": "Verde Tonner",
+  "code": "PU-720",
+  "hex": "#163D1D",
+  "line": null
+ },
+ {
+  "name": "Ocre",
+  "code": "PU-721",
+  "hex": "#D49946",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "PU-730",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Aluminio fino",
+  "code": "PU-731",
+  "hex": "#C0C0C0",
+  "line": null
+ },
+ {
+  "name": "Aluminio medio",
+  "code": "PU-732",
+  "hex": "#B6B6B6",
+  "line": null
+ },
+ {
+  "name": "Amarillo limón",
+  "code": "PU-752",
+  "hex": "#FFFF00",
+  "line": null
+ },
+ {
+  "name": "Violeta azuloso",
+  "code": "PU-761",
+  "hex": "#594E9D",
+  "line": null
+ },
+ {
+  "name": "Gold Tonner",
+  "code": "PU-779",
+  "hex": "#DCBD7A",
+  "line": null
+ },
+ {
+  "name": "Rojo Ferrari",
+  "code": "PU-798",
+  "hex": "#CC0000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "FP-501",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "FP-527",
+  "hex": "#6E7B8E",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "FP-530",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "MC-501",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "MC-503",
+  "hex": "#FFCC00",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "MC-527",
+  "hex": "#6E7B8E",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "MC-530",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "FM-801",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Gris",
+  "code": "FM-810",
+  "hex": "#A9ACB5",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "FM-830",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Verde",
+  "code": "MP-717",
+  "hex": "#53C2B5",
+  "line": null
+ },
+ {
+  "name": "Roja",
+  "code": "MP-726",
+  "hex": "#9C1C1F",
+  "line": null
+ },
+ {
+  "name": "Amarillo limón",
+  "code": "PE-802",
+  "hex": "#FFFF00",
+  "line": null
+ },
+ {
+  "name": "Amarillo medio",
+  "code": "PE-804",
+  "hex": "#FFCD05",
+  "line": null
+ },
+ {
+  "name": "Rojo Ferrari",
+  "code": "PE-805",
+  "hex": "#CC0000",
+  "line": null
+ },
+ {
+  "name": "Magenta limpio",
+  "code": "PE-810",
+  "hex": "#A01C6B",
+  "line": null
+ },
+ {
+  "name": "Violeta rojizo",
+  "code": "PE-811",
+  "hex": "#930153",
+  "line": null
+ },
+ {
+  "name": "Azul entonador",
+  "code": "PE-813",
+  "hex": "#0D1023",
+  "line": null
+ },
+ {
+  "name": "Rojo limpio",
+  "code": "PE-825",
+  "hex": "#E70408",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "PE-830",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Aluminio fino",
+  "code": "PE-831",
+  "hex": "#C0C0C0",
+  "line": null
+ },
+ {
+  "name": "Blanco",
+  "code": "PE-851",
+  "hex": "#FEFFF7",
+  "line": null
+ },
+ {
+  "name": "Negro mezcla azuloso",
+  "code": "PE-860",
+  "hex": "#262626",
+  "line": null
+ },
+ {
+  "name": "Negro intenso alto Jetn",
+  "code": "PE-880",
+  "hex": "#1D1D1B",
+  "line": null
+ },
+ {
+  "name": "Aluminio brillante fino",
+  "code": "PE-891",
+  "hex": "#CBCBCB",
+  "line": null
+ },
+ {
+  "name": "Aluminio brillante medio",
+  "code": "PE-892",
+  "hex": "#C4C4C4",
+  "line": null
+ },
+ {
+  "name": "Aluminio brillante grueso",
+  "code": "PE-893",
+  "hex": "#B8B8B8",
+  "line": null
+ },
+ {
+  "name": "Aluminio lenticular fino",
+  "code": "PE-896",
+  "hex": "#C2C2C2",
+  "line": null
+ },
+ {
+  "name": "Aluminio lenticular medio",
+  "code": "PE-897",
+  "hex": "#B2B2B2",
+  "line": null
+ },
+ {
+  "name": "Blanca (no amarillenta)",
+  "code": "LC-701",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Caramelo",
+  "code": "LC-759",
+  "hex": "#59150C",
+  "line": null
+ },
+ {
+  "name": "Miel",
+  "code": "LC-779",
+  "hex": "#952C17",
+  "line": null
+ },
+ {
+  "name": "Sellador Cat. Industrial",
+  "code": "LC-735",
+  "hex": "#E4E4E4",
+  "line": null
+ },
+ {
+  "name": "Sellador Cat. Premium",
+  "code": "LC-740",
+  "hex": "#FFFDF1",
+  "line": null
+ },
+ {
+  "name": "Sellador Ocre",
+  "code": "LC-721",
+  "hex": "#C06E29",
+  "line": null
+ },
+ {
+  "name": "Sellador Pardo",
+  "code": "LC-725",
+  "hex": "#755C49",
+  "line": null
+ },
+ {
+  "name": "Sellador Wengue",
+  "code": "LC-728",
+  "hex": "#341F19",
+  "line": null
+ },
+ {
+  "name": "Sellador Negro",
+  "code": "LC-730",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Sellador Blanco",
+  "code": "LC-751",
+  "hex": "#FFFFFF",
+  "line": null
+ },
+ {
+  "name": "Sellador Ocre Rojizo",
+  "code": "LC-771",
+  "hex": "#BB3A0A",
+  "line": null
+ },
+ {
+  "name": "Sellador Rojo Oxido",
+  "code": "LC-773",
+  "hex": "#891D03",
+  "line": null
+ },
+ {
+  "name": "Sellador Rojo Canela",
+  "code": "LC-775",
+  "hex": "#82332E",
+  "line": null
+ },
+ {
+  "name": "Sellador Caoba",
+  "code": "LC-777",
+  "hex": "#582405",
+  "line": null
+ },
+ {
+  "name": "Amarillo",
+  "code": "TM-703",
+  "hex": "#F18E32",
+  "line": null
+ },
+ {
+  "name": "Rojo",
+  "code": "TM-705",
+  "hex": "#DC232E",
+  "line": null
+ },
+ {
+  "name": "Rojo Inglés",
+  "code": "TM-708",
+  "hex": "#842114",
+  "line": null
+ },
+ {
+  "name": "Caramelo",
+  "code": "TM-709",
+  "hex": "#59150C",
+  "line": null
+ },
+ {
+  "name": "Miel",
+  "code": "TM-729",
+  "hex": "#952C17",
+  "line": null
+ },
+ {
+  "name": "Negro",
+  "code": "TM-730",
+  "hex": "#000000",
+  "line": null
+ },
+ {
+  "name": "Caoba",
+  "code": "TM-757",
+  "hex": "#582405",
+  "line": null
+ },
+ {
+  "name": "Nogal",
+  "code": "TM-773",
+  "hex": "#7F351E",
+  "line": null
+ },
+ {
+  "name": "Tabaco",
+  "code": "TM-776",
+  "hex": "#5E1D19",
+  "line": null
+ },
+ {
+  "name": "Wengue",
+  "code": "TM-778",
+  "hex": "#341F19",
+  "line": null
+ },
+ {
+  "name": "Chocolate",
+  "code": "TM-780",
+  "hex": "#683921",
+  "line": null
+ },
+ {
+  "name": "Pegante ligeramente rosado 50%",
+  "code": "MA-050",
+  "hex": "#F3C7C7",
+  "line": null
+ }
+]
