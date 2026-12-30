@@ -1,35 +1,22 @@
-import { useState, type FormEvent } from 'react'
+import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 
-import { useAuth } from '../../auth/useAuth'
-import type { LoginInput } from '../../auth/auth.types'
-import { AuthShell } from './authScreenUtils'
-import { getRedirectPath } from './redirectPath'
+import { useAuth } from '../../auth/auth.context'
+import { AuthShell } from './AuthShell'
 import { PasswordField } from './PasswordField'
+import { getRedirectPath } from './redirectPath'
+import { useFormAction } from './useFormAction'
 
 export default function LoginScreen() {
   const auth = useAuth()
   const navigate = useNavigate()
   const location = useLocation()
-  const [values, setValues] = useState<LoginInput>({ email: '', password: '' })
-  const [errorMessage, setErrorMessage] = useState('')
-  const redirectPath = getRedirectPath(location.state)
-
-  const loginWith = async (input: LoginInput) => {
-    setErrorMessage('')
-
-    try {
-      await auth.login(input)
-      navigate(redirectPath, { replace: true })
-    } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'No se pudo iniciar sesión.')
-    }
-  }
-
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-    await loginWith(values)
-  }
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const { error, isSubmitting, submit } = useFormAction(async () => {
+    await auth.login({ email, password })
+    navigate(getRedirectPath(location.state), { replace: true })
+  })
 
   return (
     <AuthShell
@@ -38,26 +25,28 @@ export default function LoginScreen() {
       description="Inicia sesión para guardar favoritos y usar funciones personalizadas."
       showHeaderLogo={false}
     >
-      <form className="auth-card" onSubmit={handleSubmit}>
+      <form className="auth-card" onSubmit={submit}>
         <label>
           <span>Correo</span>
           <input
             type="email"
             autoComplete="email"
-            value={values.email}
-            onChange={(event) => setValues((current) => ({ ...current, email: event.target.value }))}
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
             required
           />
         </label>
         <PasswordField
           label="Contraseña"
           autoComplete="current-password"
-          value={values.password}
-          onChange={(password) => setValues((current) => ({ ...current, password }))}
+          value={password}
+          onChange={setPassword}
           required
         />
-        {errorMessage ? <p className="auth-error">{errorMessage}</p> : null}
-        <button type="submit">Entrar</button>
+        {error ? <p className="auth-error">{error}</p> : null}
+        <button type="submit" disabled={isSubmitting}>
+          {isSubmitting ? 'Entrando...' : 'Entrar'}
+        </button>
       </form>
 
       <footer className="auth-footer">
@@ -65,7 +54,7 @@ export default function LoginScreen() {
           Olvidé mi contraseña
         </Link>
         <Link to="/register" state={location.state}>
-          Crear cuenta cliente
+          Crear cuenta
         </Link>
         <Link to="/">Seguir como invitado</Link>
       </footer>

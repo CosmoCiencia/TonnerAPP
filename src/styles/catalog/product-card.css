@@ -2,20 +2,24 @@
   min-width: 0;
   overflow: hidden;
   border: 0;
-  background: #e7eef9;
+  background: #ffffff;
   text-align: left;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--tn-r-m);
+  box-shadow: var(--tn-shadow);
 }
 
 .catalog-product-card__image {
   display: grid;
-  height: 156px;
+  height: 164px;
   place-items: center;
-  background: #eaf0fb;
+  background: linear-gradient(180deg, #ffffff, var(--tn-tint));
 }
 
 .catalog-product-card__image img {
   width: 90%;
-  height: 138px;
+  height: 146px;
   object-fit: contain;
 }
 
@@ -23,36 +27,40 @@
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  padding: 8px 7px 0;
+  padding: 10px 10px 0;
+  gap: 6px;
 }
 
 .catalog-product-card h2 {
   margin: 0;
-  color: #234f9f;
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1.1;
+  color: var(--tn-title);
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.2;
   letter-spacing: 0;
 }
 
 .catalog-product-card__body span {
   display: block;
-  margin-top: 1px;
-  color: #48618f;
-  font-size: 8px;
-  font-weight: 700;
+  margin-top: 2px;
+  color: var(--tn-ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
 }
 
 .catalog-product-card__body button {
   border: 0;
-  padding: 0;
+  padding: 10px;
   background: transparent;
-  color: #2d59c7;
+  color: var(--tn-blue);
+  flex: 0 0 auto;
+  margin: -10px;
 }
 
 .catalog-product-card__body svg {
-  width: 17px;
-  height: 17px;
+  width: 21px;
+  height: 21px;
   fill: transparent;
   stroke-width: 1.7;
 }
@@ -65,15 +73,21 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 5px;
-  padding: 5px 7px 0;
+  padding: 9px 10px 0;
+  margin-top: auto;
 }
 
 .catalog-product-card__pills span {
-  height: 12px;
+  height: 15px;
   border-radius: 999px;
   box-shadow:
     inset 0 0 0 1px rgba(45, 89, 199, 0.16),
     0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+.catalog-product-card__pills .catalog-product-card__pills-empty {
+  background: transparent;
+  box-shadow: none;
 }
 
 .catalog-product-card__pills-empty {
@@ -81,20 +95,21 @@
   display: grid;
   place-items: center;
   background: #fff;
-  color: #48618f;
-  font-size: 7px;
-  font-weight: 800;
-  text-transform: uppercase;
+  color: var(--tn-ink);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: none;
 }
 
 .catalog-product-card__cta {
-  width: calc(100% - 14px);
-  height: 20px;
-  margin: 5px 7px 8px;
+  width: calc(100% - 20px);
+  height: 40px;
+  margin: 9px 10px 10px;
   border: 0;
-  border-radius: 3px;
-  background: #1f4fb8;
-  color: #fff;
-  font-size: 8px;
+  border-radius: 999px;
+  background: var(--tn-tint);
+  color: var(--tn-blue);
+  font-size: 13px;
   font-weight: 800;
+  flex: 0 0 auto;
 }

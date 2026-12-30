@@ -1,0 +1,461 @@
+/* Carga, transiciones y respuesta al toque. Las franjas usan los colores del logo. */
+:root {
+  --stripe-orange: #ff7a00;
+  --stripe-red: #ee1c25;
+  --stripe-purple: #a02a8e;
+  --stripe-blue: #0b5bd0;
+  --stripes: linear-gradient(
+    180deg,
+    var(--stripe-orange) 0 25%,
+    var(--stripe-red) 25% 50%,
+    var(--stripe-purple) 50% 75%,
+    var(--stripe-blue) 75% 100%
+  );
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tonner-shell {
+  overflow-x: clip;
+}
+
+/* Portada: el logo se pinta y las capas de color suben una tras otra */
+.tonner-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  overflow: hidden;
+}
+
+.tonner-splash__coat {
+  position: absolute;
+  inset: 0 -12% -14%;
+  border-radius: 0 0 50% 50% / 0 0 13% 13%;
+  will-change: transform;
+}
+
+.tonner-splash__coat--blue { background: var(--stripe-blue); }
+.tonner-splash__coat--purple { background: var(--stripe-purple); }
+.tonner-splash__coat--red { background: var(--stripe-red); }
+.tonner-splash__coat--orange { background: var(--stripe-orange); }
+
+.tonner-splash__cover {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1.8rem;
+  padding-bottom: 14vh;
+  background: #ffffff;
+}
+
+.tonner-splash__cover img {
+  width: min(70vw, 19rem);
+  height: auto;
+  animation: tonnerPaintIn 0.85s 0.1s cubic-bezier(0.6, 0, 0.25, 1) backwards;
+  mask-image: linear-gradient(100deg, #000 0 44%, transparent 56%);
+  mask-position: 0 0;
+  mask-size: 240% 100%;
+  mask-repeat: no-repeat;
+}
+
+.tonner-splash__stroke {
+  width: min(44vw, 11rem);
+  height: 8px;
+  border-radius: 999px;
+  background: var(--stripes);
+  transform-origin: left;
+  animation: tonnerStroke 1.05s 0.35s cubic-bezier(0.6, 0, 0.25, 1) backwards;
+}
+
+.tonner-splash.is-leaving { pointer-events: none; }
+.tonner-splash.is-leaving .tonner-splash__coat { animation: tonnerLift 0.62s cubic-bezier(0.7, 0, 0.3, 1) forwards; }
+.tonner-splash.is-leaving .tonner-splash__coat--orange { animation-delay: 0.07s; }
+.tonner-splash.is-leaving .tonner-splash__coat--red { animation-delay: 0.14s; }
+.tonner-splash.is-leaving .tonner-splash__coat--purple { animation-delay: 0.21s; }
+.tonner-splash.is-leaving .tonner-splash__coat--blue { animation-delay: 0.28s; }
+
+/* La primera pantalla espera a que se levante la portada para entrar */
+.is-booting .tonner-screen,
+.is-booting .tonner-screen * {
+  animation-play-state: paused !important;
+}
+
+/* Cambio de pantalla */
+.tonner-screen {
+  --from: 34px;
+  min-height: 100dvh;
+  animation: tonnerScreen 0.38s var(--ease-out) backwards;
+}
+
+.tonner-screen[data-direction='back'] { --from: -34px; }
+
+.tonner-topbar-stroke {
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  height: 5px;
+  background: var(--stripes);
+  opacity: 0;
+  pointer-events: none;
+  animation: tonnerSweep 0.72s cubic-bezier(0.6, 0, 0.3, 1);
+}
+
+.is-booting .tonner-topbar-stroke { animation: none; }
+
+.tonner-route-fallback {
+  display: grid;
+  width: min(100%, 430px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: #ffffff;
+  place-items: center;
+}
+
+.tonner-error {
+  display: grid;
+  width: min(100%, 430px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  align-content: center;
+  gap: 0.75rem;
+  padding: var(--tonner-topbar-height) 1.5rem 6rem;
+  background: var(--tn-paper);
+  color: var(--tn-ink);
+  text-align: center;
+}
+
+.tonner-error h1 {
+  color: var(--tn-title);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.tonner-error button {
+  min-height: 48px;
+  margin-top: 0.5rem;
+  border-radius: var(--tn-r-s);
+  background: var(--tn-blue);
+  color: #fff;
+  font-weight: 700;
+}
+
+.tonner-loader {
+  width: 7rem;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--stripes);
+  opacity: 0;
+  animation: tonnerLoader 1.1s 0.15s ease-in-out infinite;
+}
+
+/* Barra de abajo: la marca se desliza de un botón al otro */
+.tonner-nav-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  width: 20%;
+  justify-items: center;
+  pointer-events: none;
+  transform: translateX(calc(var(--slot) * 100%));
+  transition: transform 0.42s var(--ease-out), opacity 0.2s ease;
+}
+
+.tonner-nav-marker::after {
+  width: 1.9rem;
+  height: 4px;
+  border-radius: 0 0 4px 4px;
+  background: var(--stripes);
+  content: '';
+}
+
+.tonner-nav-marker.is-hidden { opacity: 0; }
+
+.hub-bottom-nav__icon { transition: transform 0.32s var(--ease-out); }
+.hub-bottom-nav__item.is-active .hub-bottom-nav__icon { transform: translateY(-1px) scale(1.08); }
+
+.hub-bottom-nav__item:focus-visible {
+  outline: 3px solid var(--stripe-orange);
+  outline-offset: -4px;
+}
+
+.hub-notifications {
+  transform-origin: 90% 0;
+  animation: tonnerPop 0.24s var(--ease-out);
+}
+
+/* Inicio */
+.home-hero__photo { animation: tonnerFade 0.9s ease backwards; }
+.home-hero__copy,
+.home-search,
+.home-card,
+.home-social-links { animation: tonnerRise 0.55s var(--ease-out) backwards; }
+.home-search { animation-delay: 0.05s; }
+.home-card:nth-child(1) { animation-delay: 0.1s; }
+.home-card:nth-child(2) { animation-delay: 0.16s; }
+.home-card:nth-child(3) { animation-delay: 0.22s; }
+.home-card:nth-child(4) { animation-delay: 0.28s; }
+.home-social-links { animation-delay: 0.34s; }
+
+.home-search-results { animation: tonnerPop 0.24s var(--ease-out); }
+
+/* Portafolio */
+.catalog-hero__banner { animation: tonnerFade 0.45s ease backwards; }
+.catalog-hero__copy { animation: tonnerRise 0.45s var(--ease-out) backwards; }
+.catalog-hero__dots span { transition: width 0.3s var(--ease-out), background 0.3s ease; }
+.catalog-hero__dots span.is-active { width: 20px; }
+.catalog-tabs button { transition: background 0.22s ease, border-color 0.22s ease, transform 0.18s ease; }
+
+.catalog-product-card {
+  cursor: pointer;
+  animation: tonnerRise 0.45s var(--ease-out) backwards;
+  transition: transform 0.18s ease;
+}
+
+.catalog-product-card:nth-child(2) { animation-delay: 0.05s; }
+.catalog-product-card:nth-child(3) { animation-delay: 0.1s; }
+.catalog-product-card:nth-child(4) { animation-delay: 0.15s; }
+.catalog-product-card:nth-child(n + 5) { animation-delay: 0.2s; }
+.catalog-product-card:active { transform: scale(0.97); }
+
+.catalog-product-card__image img {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.35s ease, transform 0.45s var(--ease-out);
+}
+
+.catalog-product-card__image img.is-ready {
+  opacity: 1;
+  transform: none;
+}
+
+.catalog-product-card__body button.is-active svg,
+.catalog-store-card__favorite.is-active svg { animation: tonnerBeat 0.38s var(--ease-out); }
+
+.catalog-skeleton { animation: tonnerFade 0.25s 0.15s ease backwards; }
+
+.catalog-skeleton__card {
+  display: grid;
+  height: 236px;
+  align-content: start;
+  gap: 9px;
+  background: var(--tn-tint);
+}
+
+.catalog-skeleton__image { height: 156px; }
+
+.catalog-skeleton__line {
+  width: 70%;
+  height: 11px;
+  margin-left: 8px;
+  border-radius: 999px;
+}
+
+.catalog-skeleton__line.is-short { width: 42%; }
+
+.catalog-skeleton--stores {
+  display: grid;
+  gap: 12px;
+}
+
+.catalog-skeleton__store {
+  height: 112px;
+  border-radius: var(--tn-r-s);
+}
+
+.catalog-skeleton__image,
+.catalog-skeleton__line,
+.catalog-skeleton__store {
+  background: linear-gradient(100deg, #dbe5f7 30%, #f3f7ff 48%, #dbe5f7 66%) 0 0 / 240% 100%;
+  animation: tonnerShimmer 1.3s linear infinite;
+}
+
+/* Ficha del producto */
+.catalog-detail__hero { animation: tonnerFade 0.3s ease backwards; }
+.catalog-detail__hero img { animation: tonnerCan 0.6s 0.05s var(--ease-out) backwards; }
+.catalog-detail__body { animation: tonnerRise 0.5s 0.12s var(--ease-out) backwards; }
+
+/* Calculadora */
+.calculator-page button { transition: background 0.2s ease, color 0.2s ease, transform 0.16s ease; }
+.calculator-page button:active { transform: scale(0.97); }
+.calculator-measure { animation: tonnerRise 0.32s var(--ease-out) backwards; }
+.calculator-result { animation: tonnerRise 0.5s var(--ease-out) backwards; }
+
+/* Tonner Paint */
+.paint-preview:has(img) { min-height: 0; }
+
+.paint-empty {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  place-items: center;
+}
+
+.paint-coat {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent, var(--paint-tone) 88%, var(--stripe-orange) 98.6% 100%);
+  opacity: 0.62;
+  animation: tonnerCoat 1.7s cubic-bezier(0.5, 0, 0.4, 1) infinite;
+}
+
+.paint-sources {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 18px 4px;
+}
+
+.paint-sources button {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid var(--tn-blue);
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--tn-blue);
+  font-size: 14px;
+  font-weight: 800;
+  transition: transform 0.16s ease;
+}
+
+.paint-sources button:active,
+.paint-apply-panel:active { transform: scale(0.97); }
+.paint-sources button:disabled { opacity: 0.5; }
+.paint-sources svg { width: 18px; height: 18px; }
+.paint-apply-panel { transition: transform 0.16s ease, opacity 0.2s ease; }
+.swatch { transition: transform 0.24s var(--ease-out); }
+.color-card.active .swatch { transform: scale(1.12); }
+
+@property --split {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 50%;
+}
+
+.paint-compare {
+  position: relative;
+  overflow: hidden;
+  transition: --split 0.9s var(--ease-out);
+}
+
+.paint-compare.is-dragging { transition: none; }
+
+.paint-compare > img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(72dvh, 620px);
+}
+
+.paint-compare > .paint-compare__before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+
+.paint-compare__tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: rgba(2, 11, 29, 0.74);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.paint-compare__tag.is-after {
+  right: 10px;
+  left: auto;
+}
+
+.paint-compare__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 3px;
+  margin-left: -1.5px;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(2, 8, 23, 0.4);
+}
+
+.paint-compare__line span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--tn-blue);
+  box-shadow: var(--tn-shadow-up);
+  place-items: center;
+  transform: translate(-50%, -50%);
+}
+
+.paint-compare input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: ew-resize;
+  opacity: 0;
+  touch-action: pan-y;
+}
+
+.paint-compare:has(input:focus-visible) {
+  outline: 3px solid var(--stripe-orange);
+  outline-offset: -3px;
+}
+
+@keyframes tonnerPaintIn { from { mask-position: 100% 0; } to { mask-position: 0 0; } }
+@keyframes tonnerStroke { from { transform: scaleX(0); } }
+@keyframes tonnerLift { to { transform: translateY(-104%); } }
+@keyframes tonnerScreen { from { opacity: 0; transform: translateX(var(--from)); } }
+@keyframes tonnerFade { from { opacity: 0; } }
+@keyframes tonnerRise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes tonnerPop { from { opacity: 0; transform: translateY(-6px) scale(0.96); } }
+@keyframes tonnerCan { from { opacity: 0; transform: translateY(46px) scale(0.9); } }
+@keyframes tonnerBeat { 40% { transform: scale(1.35); } }
+@keyframes tonnerShimmer { from { background-position: 100% 0; } to { background-position: -20% 0; } }
+@keyframes tonnerCoat { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+
+@keyframes tonnerSweep {
+  0% { clip-path: inset(0 100% 0 0); opacity: 1; }
+  50% { clip-path: inset(0 0 0 0); opacity: 1; }
+  100% { clip-path: inset(0 0 0 100%); opacity: 1; }
+}
+
+@keyframes tonnerLoader {
+  0% { clip-path: inset(0 100% 0 0 round 999px); opacity: 1; }
+  50% { clip-path: inset(0 0 0 0 round 999px); opacity: 1; }
+  100% { clip-path: inset(0 0 0 100% round 999px); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .tonner-loader { opacity: 1; }
+}

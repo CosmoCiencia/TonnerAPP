@@ -1,82 +1,72 @@
 # TonnerApp
 
-Nueva app unificada del ecosistema Tonner.
+App de Pinturas Tonner para Android, iOS y web: portafolio, puntos de venta, Tonner Paint, calculadora de
+vinilos y cuentas. Es una sola base de código en React y TypeScript; Capacitor la empaqueta para las tiendas.
 
-Estado inicial:
-- Home/shell tomado desde `Tonnerhub`.
-- Splash, home, perfil, navegación inferior y tarjetas principales ya viven aquí.
-- Los módulos existentes siguen intactos en sus carpetas originales.
-
-Plan de migración:
-1. Home: Hub.
-2. Portafolio y puntos de venta: migrar desde `Tonner Catalog`.
-3. Tonner Paint: migrar desde `TonnerPaint/ui`.
-4. Herramientas de pintura: mantener Tonner Paint como módulo principal.
-5. Manager: decidir si queda como admin interno protegido o app separada.
-
-Comandos:
+## Empezar
 
 ```bash
 npm install
-npm run dev
-npm run build
+cp .env.example .env   # y completar las claves
+npm run dev            # http://localhost:5192
 ```
 
-Puerto local por defecto: `5192`.
+| Comando | Qué hace |
+| --- | --- |
+| `npm run check` | Revisa tipos, estilo de código y pruebas, y compila. Correrlo antes de cada commit. |
+| `npm test` | Solo las pruebas. |
+| `npm run respaldo` | Actualiza los datos que la app muestra sin internet. Correrlo antes de cada versión. |
+| `npm run android` / `npm run ios` | Compila, sincroniza y abre Android Studio o Xcode. |
 
-Para preparar una compilación iOS, siempre sincroniza el build web antes de abrir Xcode:
-
-```bash
-npm run cap:sync:ios
-npx cap open ios
-```
-
-El comando verifica que Supabase y TonnerPaint hayan quedado incorporados en
-`ios/App/App/public`. Si falta alguna variable, se detiene antes de generar la
-compilación para evitar enviar una app sin inicio de sesión.
-
-La corrección del mapa queda preparada para Android `1.0.13` (código `14`) e iOS
-`1.0.3` (compilación `17`). Sincroniza los assets antes de compilar. Si esas
-compilaciones ya se usaron en las tiendas, incrementa su número antes del envío.
-
-Si usas Xcode Cloud, configura en el workflow estas variables de entorno:
+## Cómo está organizado
 
 ```text
-VITE_SUPABASE_URL
-VITE_SUPABASE_ANON_KEY
-VITE_TONNER_PAINT_API_URL
+src/
+  app/          Armazón: rutas, barras, portada, enlaces de afuera y pantalla de error
+  auth/         Sesión y perfil. Nada más habla con el servicio de cuentas
+  favorites/    Favoritos: el dato compartido y su pantalla
+  modules/      Una carpeta por sección, con su pantalla y su lógica
+    home/  catalog/  distributors/  paint/  calculator/  profile/  auth/
+  services/     Piezas comunes: datos en vivo, contenido, textos y lo que se guarda en el celular
+  data/         Líneas, términos legales y respaldo sin internet
+  styles/       Estilos. index.css fija el orden; tokens.css tiene los colores, esquinas y sombras
+supabase/       Migraciones y funciones de la base
+backend/        Servidor de Tonner Paint
+tests/          Pruebas
 ```
 
-El script `ci_scripts/ci_post_clone.sh` sincroniza automáticamente los assets
-web antes de compilar.
+Tres reglas que mantienen el orden:
 
-Variables de entorno:
+1. **Los datos llegan por `createLiveData`** (`services/liveData.ts`). Consulta la base, comparte la respuesta cinco
+   minutos y, si falla, usa el respaldo.
+2. **Lo que se guarda en el celular pasa por `services/deviceStorage.ts`.** Al cerrar o borrar la cuenta se sabe qué
+   limpiar.
+3. **Los colores, esquinas y sombras salen de `styles/tokens.css`.** No escribir azules nuevos.
 
-```bash
-VITE_GOOGLE_MAPS_API_KEY=
-```
+## Datos
 
-Si `VITE_GOOGLE_MAPS_API_KEY` existe, puntos de venta usa Google Maps. Si no existe,
-la carga falla o la clave se rechaza, usa Leaflet con el mapa estándar de OpenStreetMap.
-La carga de Google tiene un límite de 10 segundos antes de pasar al respaldo.
+Los productos, puntos de venta, colores y banners se administran en Tonner Manager y la app los lee de Supabase. Esos
+cambios se ven sin publicar una versión nueva.
 
-El respaldo usa `https://tile.openstreetmap.org/{z}/{x}/{y}.png`, sin clave CARTO,
-con atribución visible, caché normal del navegador y sin descargas masivas ni modo
-offline. Las apps móviles se identifican con `appendUserAgent` en Capacitor.
-Consulta la [política del proveedor](https://operations.osmfoundation.org/policies/tiles/).
+- Un color sin línea se muestra en los materiales cuyos productos lo usan. Si ningún producto lo usa, sale en todos.
+- Un punto de venta sin coordenadas válidas aparece en Lista, no en el mapa.
+- Las fichas técnicas que falta confirmar con Tonner están en `docs/fichas-por-confirmar/`, fuera de la app para no
+  hacerla más pesada. El detalle está en `docs/catalog-datasheets-review.md`.
+- Las migraciones de `supabase/migrations/` se aplican a mano y en orden. **La 026 y la 027 están escritas y probadas,
+  pero sin aplicar.**
 
-Las coordenadas faltantes, fuera de rango o `0,0` no generan pines ni afectan el
-encuadre. Esos distribuidores permanecen en Lista y su botón Ruta busca por nombre,
-dirección y ciudad. Completa sus coordenadas reales en TonnerManager para que
-aparezcan en el mapa; no se sustituyen por ubicaciones aproximadas.
+## Mapa
 
-Para comprobar la validación de coordenadas y enlaces de ruta:
+Con `VITE_GOOGLE_MAPS_API_KEY` usa Google Maps. Sin la clave, o si Google no responde en 10 segundos, usa Leaflet con
+OpenStreetMap, sin descargas masivas y con la atribución visible, como pide su
+[política](https://operations.osmfoundation.org/policies/tiles/).
 
-```bash
-npm run test:maps
-```
+## Publicar en las tiendas
 
-Un despliegue web publica la corrección del mapa en la web. Android e iOS incluyen
-el código y la URL del mapa en el paquete, por lo que necesitan una versión nueva
-en las tiendas. Los datos de distribuidores, productos y fichas técnicas siguen
-consultándose en Supabase sin publicar versiones nuevas por cada cambio.
+1. `npm run respaldo` y `npm run check`.
+2. Subir el número de versión en `android/app/build.gradle` y en Xcode. El último preparado es Android `1.0.13`
+   (código 14) e iOS `1.0.3` (compilación 17).
+3. `npm run android` o `npm run ios`. En iOS, el comando se detiene si falta la conexión con Supabase o Tonner Paint.
+
+En Xcode Cloud hay que configurar `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` y `VITE_TONNER_PAINT_API_URL`. El
+script `ci_scripts/ci_post_clone.sh` sincroniza la app antes de compilar.

@@ -1,10 +1,11 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
-import { useAuth } from '../../auth/useAuth'
-import { AuthShell } from './authScreenUtils'
+import { useAuth } from '../../auth/auth.context'
+import { AuthShell } from './AuthShell'
 
 export function PendingApprovalScreen() {
   const auth = useAuth()
+  const navigate = useNavigate()
 
   return (
     <AuthShell
@@ -15,7 +16,7 @@ export function PendingApprovalScreen() {
       <section className="auth-card auth-status-card">
         <strong>{auth.user?.fullName ?? 'Usuario Tonner'}</strong>
         <span>{auth.user?.email}</span>
-        <button type="button" onClick={auth.logout}>
+        <button type="button" onClick={() => void auth.logout().then(() => navigate('/', { replace: true }))}>
           Cerrar sesión
         </button>
       </section>
@@ -30,31 +31,12 @@ export function AccessDeniedScreen() {
     <AuthShell
       eyebrow="Acceso restringido"
       title="Sin permisos"
-      description="Tu rol actual no tiene acceso a esta sección."
+      description="Tu cuenta no tiene acceso a esta sección."
     >
       <section className="auth-card auth-status-card">
-        <strong>{auth.role}</strong>
-        <span>{auth.user?.email ?? 'Invitado'}</span>
+        <strong>{auth.user?.fullName ?? 'Invitado'}</strong>
+        {auth.user?.email ? <span>{auth.user.email}</span> : null}
         <Link to="/">Volver al inicio</Link>
-      </section>
-    </AuthShell>
-  )
-}
-
-export function InternalToolsScreen() {
-  const auth = useAuth()
-
-  return (
-    <AuthShell
-      eyebrow="Empresa"
-      title="Herramientas privadas"
-      description="Área reservada para distribuidores, internos y administradores."
-    >
-      <section className="auth-card auth-status-card">
-        <strong>{auth.user?.fullName}</strong>
-        <span>Rol autorizado: {auth.role}</span>
-        <span>Permisos: {auth.permissions.join(', ')}</span>
-        <Link to="/profile">Volver al perfil</Link>
       </section>
     </AuthShell>
   )

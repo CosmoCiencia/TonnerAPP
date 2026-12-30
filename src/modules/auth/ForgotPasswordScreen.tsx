@@ -1,31 +1,19 @@
-import { useState, type FormEvent } from 'react'
+import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 
 import { sendPasswordRecoveryEmail } from '../../auth/auth.service'
-import { AuthShell } from './authScreenUtils'
+import { AuthShell } from './AuthShell'
+import { useFormAction } from './useFormAction'
 
 export default function ForgotPasswordScreen() {
   const location = useLocation()
   const [email, setEmail] = useState('')
-  const [errorMessage, setErrorMessage] = useState('')
-  const [successMessage, setSuccessMessage] = useState('')
-  const [isSubmitting, setIsSubmitting] = useState(false)
-
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-    setErrorMessage('')
-    setSuccessMessage('')
-    setIsSubmitting(true)
-
-    try {
-      await sendPasswordRecoveryEmail(email)
-      setSuccessMessage('Si el correo está registrado, recibirás un enlace para cambiar tu contraseña.')
-    } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'No se pudo enviar el enlace de recuperación.')
-    } finally {
-      setIsSubmitting(false)
-    }
-  }
+  const [isSent, setIsSent] = useState(false)
+  const { error, isSubmitting, submit } = useFormAction(async () => {
+    setIsSent(false)
+    await sendPasswordRecoveryEmail(email)
+    setIsSent(true)
+  })
 
   return (
     <AuthShell
@@ -34,7 +22,7 @@ export default function ForgotPasswordScreen() {
       description="Escribe tu correo y te enviaremos un enlace seguro para crear una contraseña nueva."
       showHeaderLogo={false}
     >
-      <form className="auth-card" onSubmit={handleSubmit}>
+      <form className="auth-card" onSubmit={submit}>
         <label>
           <span>Correo</span>
           <input
@@ -45,8 +33,10 @@ export default function ForgotPasswordScreen() {
             required
           />
         </label>
-        {errorMessage ? <p className="auth-error">{errorMessage}</p> : null}
-        {successMessage ? <p className="auth-success">{successMessage}</p> : null}
+        {error ? <p className="auth-error">{error}</p> : null}
+        {isSent ? (
+          <p className="auth-success">Si el correo está registrado, recibirás un enlace para cambiar tu contraseña.</p>
+        ) : null}
         <button type="submit" disabled={isSubmitting}>
           {isSubmitting ? 'Enviando...' : 'Enviar enlace'}
         </button>

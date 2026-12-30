@@ -10,14 +10,7 @@ type PasswordFieldProps = {
   required?: boolean
 }
 
-export function PasswordField({
-  label,
-  value,
-  onChange,
-  autoComplete,
-  minLength,
-  required,
-}: PasswordFieldProps) {
+export function PasswordField({ label, value, onChange, autoComplete, minLength, required }: PasswordFieldProps) {
   const [isVisible, setIsVisible] = useState(false)
   const inputType = isVisible ? 'text' : 'password'
 

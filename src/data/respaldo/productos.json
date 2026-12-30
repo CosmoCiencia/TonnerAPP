@@ -1,0 +1,3211 @@
+[
+ {
+  "id": "tonertex",
+  "name": "TONERTEX",
+  "line": "arquitectonica",
+  "segment": "Vinilos",
+  "description": "Pintura vinil-acrílica diluible con agua de acabado mate, alto cubrimiento, resistencia a la intemperie y excelente lavabilidad con una amplia gama de colores: blancos, colores pasteles y concentrados.",
+  "characteristics": [
+   "Uso en ambientes interior y exterior",
+   "Alta resistencia a la intemperie",
+   "Acabado mate",
+   "Alto rendimiento",
+   "Alto cubrimiento",
+   "Excelente retención de color",
+   "Bajo contenido de VOC",
+   "Bajo salpique",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Superficies interiores",
+   "Superficies exteriores",
+   "Superficies de madera",
+   "Superficies de cemento",
+   "Superficies de asbesto-cemento"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "VI-101",
+    "name": "Blanco super lavable"
+   },
+   {
+    "hex": "#4e5754",
+    "code": "VI-110",
+    "name": "Gris basalto"
+   },
+   {
+    "hex": "#fffff9",
+    "code": "VI-111",
+    "name": "Blanco arena"
+   },
+   {
+    "hex": "#feffe0",
+    "code": "VI-112",
+    "name": "Blanco hueso"
+   },
+   {
+    "hex": "#fb813b",
+    "code": "VI-706",
+    "name": "Mandarina"
+   },
+   {
+    "hex": "#627fdc",
+    "code": "VI-717",
+    "name": "Azul milano"
+   },
+   {
+    "hex": "#67ce04",
+    "code": "VI-770",
+    "name": "Verde primaveral"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "VI-1501",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#f6f6c6",
+    "code": "VI-154",
+    "name": "Blanco almendra"
+   },
+   {
+    "hex": "#feffe0",
+    "code": "VI-162",
+    "name": "Blanco hueso"
+   },
+   {
+    "hex": "#ffff00",
+    "code": "VI-703",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#f41000",
+    "code": "VI-705",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#c41e78",
+    "code": "VI-710",
+    "name": "Magenta"
+   },
+   {
+    "hex": "#8000ff",
+    "code": "VI-711",
+    "name": "Violeta"
+   },
+   {
+    "hex": "#13308a",
+    "code": "VI-713",
+    "name": "Azul mediterráneo"
+   },
+   {
+    "hex": "#3c5a40",
+    "code": "VI-719",
+    "name": "Verde pino"
+   },
+   {
+    "hex": "#143e4a",
+    "code": "VI-720",
+    "name": "Verde oscuro"
+   },
+   {
+    "hex": "#db841b",
+    "code": "VI-721",
+    "name": "Ocre"
+   },
+   {
+    "hex": "#900d09",
+    "code": "VI-723",
+    "name": "Rojo colonial"
+   },
+   {
+    "hex": "#000000",
+    "code": "VI-730",
+    "name": "Negro"
+   },
+   {
+    "hex": "#fa581a",
+    "code": "VI-766",
+    "name": "Naranja"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Balde 2.5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/tonertex.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 02. TONERTEX TIPO 1.pdf"
+ },
+ {
+  "id": "vinilton",
+  "name": "VINILTON",
+  "line": "arquitectonica",
+  "segment": "Vinilos",
+  "description": "Pintura vinil-acrílica diluible con agua de acabado mate, muy buen cubrimiento y lavabilidad.",
+  "characteristics": [
+   "Uso en ambientes interior y exterior",
+   "Acabado mate",
+   "Alto cubrimiento",
+   "Excelente retención de color",
+   "Alto rendimiento",
+   "Bajo contenido de VOC",
+   "Bajo salpique",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Decoración de muros",
+   "Superficies de madera",
+   "Superficies de cemento",
+   "Superficies de asbesto-cemento"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "VI-201",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fbf9af",
+    "code": "VI-203",
+    "name": "Crema claro"
+   },
+   {
+    "hex": "#f4f7c1",
+    "code": "VI-204",
+    "name": "Blanco almendra"
+   },
+   {
+    "hex": "#fdf8b9",
+    "code": "VI-205",
+    "name": "Curuba"
+   },
+   {
+    "hex": "#eed9ad",
+    "code": "VI-206",
+    "name": "Palo de rosa"
+   },
+   {
+    "hex": "#fbf7bd",
+    "code": "VI-208",
+    "name": "Melon"
+   },
+   {
+    "hex": "#faf4e9",
+    "code": "VI-209",
+    "name": "Champaña"
+   },
+   {
+    "hex": "#f7f5ce",
+    "code": "VI-212",
+    "name": "Blanco hueso"
+   },
+   {
+    "hex": "#c6def3",
+    "code": "VI-215",
+    "name": "Azul cielo"
+   },
+   {
+    "hex": "#cae7cb",
+    "code": "VI-216",
+    "name": "Verde porcelana"
+   },
+   {
+    "hex": "#d5e6af",
+    "code": "VI-217",
+    "name": "Verde ceda"
+   },
+   {
+    "hex": "#f4daf2",
+    "code": "VI-223",
+    "name": "Lila"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Balde 2.5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/vinilton.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 03. VINILTON TIPO 2.pdf"
+ },
+ {
+  "id": "tonerama",
+  "name": "TONERAMA",
+  "line": "arquitectonica",
+  "segment": "Vinilos",
+  "description": "Pintura vinílica diluible con agua de acabado mate y muy buen cubrimiento.",
+  "characteristics": [
+   "Acabado mate",
+   "Alto cubrimiento",
+   "Excelente retención de color",
+   "Alto rendimiento",
+   "Bajo contenido de VOC",
+   "Bajo salpique",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Decoración de muros",
+   "Superficies de madera",
+   "Superficies de cemento",
+   "Superficies de asbesto-cemento"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "VI-301",
+    "name": "Blanco tipo 3"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Balde 2.5 galones",
+   "Galón"
+  ],
+  "image_url": "/products/tonerama.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 04. TONERAMA TIPO 3.pdf"
+ },
+ {
+  "id": "ultrarmor",
+  "name": "Ultra Armor",
+  "line": "arquitectonica",
+  "segment": "Acrílicos",
+  "description": "Pintura 100% acrílica diluible con agua, de alto cubrimiento y muy alta durabilidad.",
+  "characteristics": [
+   "Alta resistencia a la intemperie",
+   "Alta durabilidad",
+   "Alto cubrimiento",
+   "Excelente retención de color",
+   "Bajo contenido de VOC",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Fachadas exteriores",
+   "Superficies expuestas a la intemperie"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "AC-101",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fe0000",
+    "code": "AC-105",
+    "name": "Rojo vivo"
+   },
+   {
+    "hex": "#020181",
+    "code": "AC-113",
+    "name": "Azul profundo"
+   },
+   {
+    "hex": "#284f34",
+    "code": "AC-120",
+    "name": "Verde amazonas"
+   },
+   {
+    "hex": "#edab1f",
+    "code": "AC-121",
+    "name": "Amarillo tostado"
+   },
+   {
+    "hex": "#a1473c",
+    "code": "AC-123",
+    "name": "Rojo colonial"
+   },
+   {
+    "hex": "#a06547",
+    "code": "AC-125",
+    "name": "Ladrillo"
+   },
+   {
+    "hex": "#000000",
+    "code": "AC-130",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón"
+  ],
+  "image_url": "/products/ultra-armor.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 01. ACRÍLICO PARA EXTERIORES.pdf"
+ },
+ {
+  "id": "permakrill",
+  "name": "Permakill",
+  "line": "arquitectonica",
+  "segment": "Acrílicos",
+  "description": "Producto acrílico que evita la penetración de la humedad y filtraciones en cubiertas y terrazas.",
+  "characteristics": [
+   "Alta resistencia a la intemperie",
+   "Alta durabilidad",
+   "Gran capacidad de adhesión"
+  ],
+  "uses": [
+   "Cubiertas",
+   "Terrazas",
+   "Canaletas",
+   "Placas de concreto"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "IP-801",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#a9acb5",
+    "code": "IP-810",
+    "name": "Gris"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Balde 2.5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/permakill.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 13.  IMPERMEABILIZANTE ACRILICO V2.pdf"
+ },
+ {
+  "id": "pintura-para-canchas",
+  "name": "PINTURA PARA CANCHAS",
+  "line": "arquitectonica",
+  "segment": "Acrílicos",
+  "description": "Producto de excelente calidad elaborado a partir de resinas acrílicas base agua modificadas para ser utilizadas en interiores y exteriores. Alta resistencia al desgaste, a la abrasión y a la intemperie. Excelente durabilidad y acabado antideslizante.",
+  "characteristics": [
+   "Antideslizante",
+   "Alta resistencia a la intemperie",
+   "Alta durabilidad",
+   "Alto cubrimiento",
+   "Uso en canchas cerradas o abiertas",
+   "Excelente retención de color",
+   "Alto rendimiento",
+   "Bajo salpique",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Canchas deportivas",
+   "Escenarios deportivos",
+   "Senderos peatonales",
+   "Ciclo rutas",
+   "Superficies de concreto",
+   "Superficies de madera",
+   "Superficies de asfalto"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "PC-901",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#f0d900",
+    "code": "PC-903",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#bd1818",
+    "code": "PC-905",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#c2c2c2",
+    "code": "PC-910",
+    "name": "Gris"
+   },
+   {
+    "hex": "#05519f",
+    "code": "PC-913",
+    "name": "Azul"
+   },
+   {
+    "hex": "#148e59",
+    "code": "PC-919",
+    "name": "Verde"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón"
+  ],
+  "image_url": "/products/pintura-para-canchas.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 14. PINTURA PARA CANCHAS.pdf"
+ },
+ {
+  "id": "banos-y-cocinas",
+  "name": "BAÑOS Y COCINAS",
+  "line": "arquitectonica",
+  "segment": "Acrílicos",
+  "description": "Pintura elaborada con resinas acrílicas diluible con agua, de acabado semibrillante, alto cubrimiento y excelente lavabilidad. Alta resistencia a la humedad, vapor, grasa, manchas y formación de hongos.",
+  "characteristics": [
+   "Alta resistencia a la humedad",
+   "Resistencia a vapor y grasa",
+   "Resistencia a manchas y hongos",
+   "Alta durabilidad",
+   "Alto cubrimiento",
+   "Alto rendimiento",
+   "Bajo salpique",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Paredes interiores",
+   "Techos de cocinas",
+   "Techos de baños",
+   "Áreas de ducha"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "BC-101",
+    "name": "Blanco"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/banos-y-cocinas.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 15.BC-101 BAÑOS Y COCINA.pdf"
+ },
+ {
+  "id": "esmalte-acrilico",
+  "name": "Esmalte Acrílico",
+  "line": "arquitectonica",
+  "segment": "Acrílicos",
+  "description": "Esmalte ecológico multisuperficie 100% acrílico diluible con agua para ambientes interiores y exteriores de acabado semibrillante.",
+  "characteristics": [
+   "Alta resistencia a la intemperie",
+   "Buena flexibilidad",
+   "Alta durabilidad",
+   "Alto cubrimiento",
+   "Uso en ambientes interior y exterior",
+   "Alto rendimiento",
+   "Bajo contenido de VOC",
+   "Libre de plomo y cromo",
+   "Diluible con agua"
+  ],
+  "uses": [
+   "Metal",
+   "Madera",
+   "Concreto",
+   "PVC",
+   "Muebles",
+   "Puertas",
+   "Ventanas",
+   "Superficies metálicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "AE-651",
+    "name": "Blanco"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/esmalte-acrilico.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT.16 ESMALTE ACRILICO BLANCO SEMIBRILLANTE.pdf"
+ },
+ {
+  "id": "esmalton",
+  "name": "ESMALTON",
+  "line": "arquitectonica",
+  "segment": "Esmaltes",
+  "description": "Producto de secamiento al aire elaborado con resinas alquídicas y pigmentos seleccionados, disponible en acabado brillante y mate.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Acabado brillante y mate",
+   "Secado rápido",
+   "Excelente acabado",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Excelente adherencia",
+   "Diluible con varsol"
+  ],
+  "uses": [
+   "Muebles",
+   "Puertas",
+   "Paredes",
+   "Divisiones arquitectónicas",
+   "Superficies metálicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "ES-301",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#ffff00",
+    "code": "ES-302",
+    "name": "Amarillo claro"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "ES-303",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#f03805",
+    "code": "ES-304",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#b81602",
+    "code": "ES-305",
+    "name": "Rojo fiesta"
+   },
+   {
+    "hex": "#81808c",
+    "code": "ES-310",
+    "name": "Gris"
+   },
+   {
+    "hex": "#600705",
+    "code": "ES-311",
+    "name": "Vinotinto"
+   },
+   {
+    "hex": "#fde277",
+    "code": "ES-312",
+    "name": "Marfil"
+   },
+   {
+    "hex": "#00063a",
+    "code": "ES-314",
+    "name": "Azul real"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón",
+   "Octavo de galón",
+   "Dieciseisavo de galón"
+  ],
+  "image_url": "/products/esmalton.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 08. ESMALTON .pdf"
+ },
+ {
+  "id": "special-xxi",
+  "name": "Especial XXI",
+  "line": "arquitectonica",
+  "segment": "Esmaltes",
+  "description": "Producto de secamiento al aire elaborado con resinas alquídicas y pigmentos seleccionados, de acabado brillante y excelente durabilidad.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Acabado brillante",
+   "Secado rápido",
+   "Excelente acabado",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Excelente adherencia",
+   "Diluible con varsol"
+  ],
+  "uses": [
+   "Decoración de muebles",
+   "Puertas",
+   "Paredes",
+   "Divisiones arquitectónicas",
+   "Superficies metálicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "ES-401",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "ES-403",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#f03805",
+    "code": "ES-404",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#d80100",
+    "code": "ES-405",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#f28500",
+    "code": "ES-406",
+    "name": "Mandarina"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/especial-xxi.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 11. SPECIAL XXI.pdf"
+ },
+ {
+  "id": "secado-flash-arquitectonica",
+  "name": "Secado Flash",
+  "line": "arquitectonica",
+  "segment": "Esmaltes",
+  "description": "Producto elaborado con resinas alquídicas modificadas de excelente calidad y pigmentos de color seleccionados. Es de secamiento extra rápido, excelente brillo y durabilidad.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Excelente retención del color",
+   "Secado ultra rápido",
+   "Uso en ambientes interiores y exteriores",
+   "Alta durabilidad",
+   "Diluible con xilol",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alto cubrimiento",
+   "No compatible con esmaltes alquídicos o sintéticos"
+  ],
+  "uses": [
+   "Protección de objetos metálicos",
+   "Puertas metálicas",
+   "Ventanas metálicas",
+   "Rejas",
+   "Maquinaria industrial",
+   "Estructuras metálicas",
+   "Superficies metálicas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "SF-501",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "SF-503",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#d80100",
+    "code": "SF-505",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#310070",
+    "code": "SF-513",
+    "name": "Azul Tonner"
+   },
+   {
+    "hex": "#07194d",
+    "code": "SF-514",
+    "name": "Azul Español"
+   },
+   {
+    "hex": "#1b5422",
+    "code": "SF-516",
+    "name": "Verde esmeralda"
+   },
+   {
+    "hex": "#009366",
+    "code": "SF-520",
+    "name": "Verde Tonner"
+   },
+   {
+    "hex": "#867f5e",
+    "code": "SF-528",
+    "name": "Analoc Champaña"
+   },
+   {
+    "hex": "#dcbd7a",
+    "code": "SF-529",
+    "name": "Gold Tonner"
+   },
+   {
+    "hex": "#000000",
+    "code": "SF-530",
+    "name": "Negro"
+   },
+   {
+    "hex": "#9fa2b0",
+    "code": "SF-531",
+    "name": "Aluminio"
+   },
+   {
+    "hex": "#1b8000",
+    "code": "SF-556",
+    "name": "Verde John D"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/secado-flash.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "esmalton-3-en-1",
+  "name": "Esmalton 3 en 1",
+  "line": "arquitectonica",
+  "segment": "Esmaltes",
+  "description": "Producto de secamiento al aire elaborado con resinas alquídicas y pigmentos de color seleccionados, de acabado brillante, excelente calidad, flexibilidad, retención de color y alta durabilidad, con inhibidor de óxido y anticorrosivo. Está diseñado para acondicionar, proteger y decorar superficies en un solo paso.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Acabado brillante",
+   "Inhibidor de óxido",
+   "Excelente acabado",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Excelente adherencia",
+   "Diluible con varsol"
+  ],
+  "uses": [
+   "Decoración de muebles",
+   "Puertas",
+   "Paredes",
+   "Divisiones arquitectónicas",
+   "Superficies metálicas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "ES-101",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "ES-103",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#b81602",
+    "code": "ES-105",
+    "name": "Rojo fiesta"
+   },
+   {
+    "hex": "#07194d",
+    "code": "ES-114",
+    "name": "Azul Español"
+   },
+   {
+    "hex": "#1b5422",
+    "code": "ES-116",
+    "name": "Verde esmeralda"
+   },
+   {
+    "hex": "#000000",
+    "code": "ES-130",
+    "name": "Negro"
+   },
+   {
+    "hex": "#9fa2b0",
+    "code": "ES-131",
+    "name": "Aluminio"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/esmalton-3-en-1.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 10. ESMALTON 3 EN 1.pdf"
+ },
+ {
+  "id": "pantonner",
+  "name": "PANTONNER",
+  "line": "arquitectonica",
+  "segment": "Esmaltes",
+  "description": "Producto fabricado con resinas alquídicas y pigmentos de color seleccionados de acabado brillante, óptima flexibilidad, excelente retención de color y durabilidad. Pintura adecuada para uso en la industria y el hogar.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Acabado brillante",
+   "Inhibidor de óxido",
+   "Excelente acabado",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Excelente adherencia",
+   "Diluible con varsol"
+  ],
+  "uses": [
+   "Decoración de muebles",
+   "Puertas",
+   "Paredes",
+   "Divisiones arquitectónicas",
+   "Superficies metálicas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "ES-801",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "ES-803",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#f03805",
+    "code": "ES-804",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#d80100",
+    "code": "ES-805",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#05519f",
+    "code": "ES-814",
+    "name": "Azul"
+   },
+   {
+    "hex": "#148e59",
+    "code": "ES-816",
+    "name": "Verde"
+   },
+   {
+    "hex": "#582405",
+    "code": "ES-827",
+    "name": "Caoba"
+   },
+   {
+    "hex": "#000000",
+    "code": "ES-830",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/pantonner.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 12. ESMALTE SINTETICO PANTONNER.pdf"
+ },
+ {
+  "id": "anticorrosivo-base-mate",
+  "name": "ANTICORROSIVO BASE MATE",
+  "line": "arquitectonica",
+  "segment": "ANTICORROSIVOS",
+  "description": "Producto elaborado con resinas alquídicas de excelente calidad y pigmentos anticorrosivos seleccionados. Formulado especialmente para la protección de superficies metálicas en ambientes interiores y exteriores.",
+  "characteristics": [
+   "Uso en ambientes interiores y exteriores",
+   "Acabado mate",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Inhibidor de óxido",
+   "Alto rendimiento",
+   "Excelente lijabilidad",
+   "Diluible con varsol",
+   "Buena flexibilidad"
+  ],
+  "uses": [
+   "Estructuras de hierro y acero",
+   "Marcos y puertas de hierro",
+   "Tanques metálicos",
+   "Tuberías",
+   "Superficies metálicas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "EA-201",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#0000ff",
+    "code": "EA-213",
+    "name": "Azul"
+   },
+   {
+    "hex": "#1e633f",
+    "code": "EA-217",
+    "name": "Verde"
+   },
+   {
+    "hex": "#b18502",
+    "code": "EA-221",
+    "name": "Ocre"
+   },
+   {
+    "hex": "#9f360d",
+    "code": "EA-223",
+    "name": "Rojo claro"
+   },
+   {
+    "hex": "#9f2509",
+    "code": "EA-226",
+    "name": "Rojo oscuro"
+   },
+   {
+    "hex": "#81808c",
+    "code": "EA-227",
+    "name": "Gris"
+   },
+   {
+    "hex": "#2b0f04",
+    "code": "EA-230",
+    "name": "Negro chasis"
+   },
+   {
+    "hex": "#000000",
+    "code": "EA-280",
+    "name": "Negro industrial"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/anticorrosivo-base-mate.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 05. ANTICORROSIVO V5.pdf"
+ },
+ {
+  "id": "anticorrosivo-2-en-1-satinado",
+  "name": "2 EN 1 ANTICORROSIVO SATINADO",
+  "line": "arquitectonica",
+  "segment": "ANTICORROSIVOS",
+  "description": "Producto elaborado con resinas alquídicas de excelente calidad y pigmentos anticorrosivos seleccionados con acabado satinado. Formulado especialmente para la protección de superficies metálicas en ambientes interiores y exteriores.",
+  "characteristics": [
+   "Uso en ambientes interiores y exteriores",
+   "Acabado satinado",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Inhibidor de óxido",
+   "Alto rendimiento",
+   "Excelente lijabilidad",
+   "Diluible con varsol",
+   "Buena flexibilidad"
+  ],
+  "uses": [
+   "Estructuras de hierro y acero",
+   "Marcos y puertas de hierro",
+   "Tanques metálicos",
+   "Tuberías",
+   "Superficies metálicas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#000000",
+    "code": "EA-290",
+    "name": "Negro"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "EA-291",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#d21a18",
+    "code": "EA-293",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#ff8201",
+    "code": "EA-294",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#24ac65",
+    "code": "EA-296",
+    "name": "Verde"
+   },
+   {
+    "hex": "#a5a3b5",
+    "code": "EA-297",
+    "name": "Gris"
+   },
+   {
+    "hex": "#cc9800",
+    "code": "EA-299",
+    "name": "Ocre"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/2-en-1-anticorrosivo-satinado.webp",
+  "datasheet_url": "/datasheets/arquitectonica/FT 06. ANTICORROSIVO SATINADO V4.pdf"
+ },
+ {
+  "id": "epoxico",
+  "name": "Esmalte Epóxico",
+  "line": "industrial",
+  "segment": "Esmaltes",
+  "description": "Primer Epóxico-Poliamida es un recubrimiento con muy buena resistencia a la corrosión. Excelente secamiento, muy buena adherencia y flexibilidad. Se presenta en dos componentes: Componente A (Primer Epóxico) y Componente B EP-200 (Catalizador Epóxico Tonner®), los cuales se mezclan en partes iguales para aplicación.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Alta dureza",
+   "Secado rápido",
+   "Uso interior y exterior",
+   "Alta durabilidad",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alto cubrimiento"
+  ],
+  "uses": [
+   "Protección de superficies metálicas ferrosas y no ferrosas",
+   "Tanques y tuberías",
+   "Estructuras metálicas",
+   "Maquinaria y equipos industriales",
+   "Puentes",
+   "Pisos de talleres",
+   "Paredes de centros hospitalarios y odontológicos"
+  ],
+  "colors": [
+   {
+    "code": "EP-200",
+    "name": "Catalizador"
+   },
+   {
+    "hex": "#fff316",
+    "code": "EP-203",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#ff160a",
+    "code": "EP-205",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#e4e4e4",
+    "code": "EP-210",
+    "name": "Gris basalto"
+   },
+   {
+    "hex": "#0070d4",
+    "code": "EP-213",
+    "name": "Azul"
+   },
+   {
+    "hex": "#1ea33d",
+    "code": "EP-216",
+    "name": "Verde"
+   },
+   {
+    "hex": "#000000",
+    "code": "EP-230",
+    "name": "Negro"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "EP-251",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#0000cc",
+    "code": "EP-254",
+    "name": "Azul mediano"
+   },
+   {
+    "hex": "#a1a8ae",
+    "code": "EP-277",
+    "name": "Gris"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/esmalte-epoxico.webp",
+  "datasheet_url": "/datasheets/industrial/FT 02. ESMALTE EPÓXICO - CATALIZADOR.pdf"
+ },
+ {
+  "id": "secado-flash",
+  "name": "Secado Flash",
+  "line": "industrial",
+  "segment": "Esmaltes",
+  "description": "Producto elaborado con resinas alquídicas modificadas de excelente calidad y pigmentos seleccionados. Ofrece secamiento extra rápido, excelente brillo y alta durabilidad.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Excelente retención del color",
+   "Secado ultra rápido",
+   "Uso interior y exterior",
+   "Alta durabilidad",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alto cubrimiento"
+  ],
+  "uses": [
+   "Protección de objetos metálicos",
+   "Puertas y ventanas",
+   "Rejas",
+   "Maquinaria industrial",
+   "Estructuras metálicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "SF-501",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "SF-503",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#d80100",
+    "code": "SF-505",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#310070",
+    "code": "SF-513",
+    "name": "Azul Tonner"
+   },
+   {
+    "hex": "#07194d",
+    "code": "SF-514",
+    "name": "Azul Español"
+   },
+   {
+    "hex": "#1b5422",
+    "code": "SF-516",
+    "name": "Verde esmeralda"
+   },
+   {
+    "hex": "#009366",
+    "code": "SF-520",
+    "name": "Verde Tonner"
+   },
+   {
+    "hex": "#867f5e",
+    "code": "SF-528",
+    "name": "Champaña"
+   },
+   {
+    "hex": "#dcbd7a",
+    "code": "SF-529",
+    "name": "Gold Tonner"
+   },
+   {
+    "hex": "#000000",
+    "code": "SF-530",
+    "name": "Negro"
+   },
+   {
+    "hex": "#9fa2b0",
+    "code": "SF-531",
+    "name": "Aluminio"
+   },
+   {
+    "hex": "#1b8000",
+    "code": "SF-556",
+    "name": "Verde John D"
+   },
+   {
+    "hex": "#252525",
+    "code": "SF-580",
+    "name": "Negro mate"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/secado-flash.webp",
+  "datasheet_url": "/datasheets/industrial/FT 04. ESMALTE SECADO FLASH.pdf"
+ },
+ {
+  "id": "esmalton-3en1",
+  "name": "Esmalton 3 en 1",
+  "line": "industrial",
+  "segment": "Esmaltes",
+  "description": "Esmalte alquídico de secado al aire con inhibidor de óxido que acondiciona, protege y decora superficies metálicas en un solo paso.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Acabado brillante",
+   "Inhibidor de óxido",
+   "Excelente acabado",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Excelente adherencia"
+  ],
+  "uses": [
+   "Decoración de muebles",
+   "Puertas",
+   "Paredes",
+   "Divisiones arquitectónicas",
+   "Superficies metálicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "ES-101",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "ES-103",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#b81602",
+    "code": "ES-105",
+    "name": "Rojo fiesta"
+   },
+   {
+    "hex": "#07194d",
+    "code": "ES-114",
+    "name": "Azul Español"
+   },
+   {
+    "hex": "#1b5422",
+    "code": "ES-116",
+    "name": "Verde esmeralda"
+   },
+   {
+    "hex": "#000000",
+    "code": "ES-130",
+    "name": "Negro"
+   },
+   {
+    "hex": "#9fa2b0",
+    "code": "ES-131",
+    "name": "Aluminio"
+   },
+   {
+    "hex": "#252525",
+    "code": "ES-180",
+    "name": "Negro mate"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/esmalton-3-en-1.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "trafico-pesado",
+  "name": "Tráfico Pesado",
+  "line": "industrial",
+  "segment": "Demarcación",
+  "description": "Pintura acrílica de rápido secamiento con excelente adherencia y alta resistencia a la abrasión, humedad e intemperie.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Alta dureza",
+   "Secado rápido",
+   "Uso interior y exterior",
+   "Alta durabilidad",
+   "Acabado mate",
+   "Alto rendimiento"
+  ],
+  "uses": [
+   "Demarcación vial",
+   "Calles",
+   "Canchas deportivas",
+   "Pisos de bodegas",
+   "Parqueaderos"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "PT-801",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#fdcc00",
+    "code": "PT-803",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#b81602",
+    "code": "PT-805",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#bfbfbf",
+    "code": "PT-810",
+    "name": "Gris"
+   },
+   {
+    "hex": "#0070d4",
+    "code": "PT-813",
+    "name": "Azul"
+   },
+   {
+    "hex": "#1ea33d",
+    "code": "PT-820",
+    "name": "Verde"
+   },
+   {
+    "hex": "#000000",
+    "code": "PT-830",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Cuñete",
+   "Galón"
+  ],
+  "image_url": "/products/trafico-pesado.webp",
+  "datasheet_url": "/datasheets/industrial/FT 05. PINTURA TRÁFICO VS3.pdf"
+ },
+ {
+  "id": "primer-epoxico",
+  "name": "Primer Epóxico",
+  "line": "industrial",
+  "segment": "Primer",
+  "description": "Recubrimiento epóxico-poliamida con excelente resistencia a la corrosión, alta adherencia y gran capacidad de relleno.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Alta capacidad de relleno",
+   "Secado rápido",
+   "Acabado mate",
+   "Excelente calidad",
+   "Alto rendimiento",
+   "Alto cubrimiento"
+  ],
+  "uses": [
+   "Protección de superficies metálicas",
+   "Tanques",
+   "Tuberías",
+   "Estructuras metálicas",
+   "Maquinaria industrial"
+  ],
+  "colors": [
+   {
+    "hex": "#bfbfbf",
+    "code": "EP-227",
+    "name": "Gris"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/primer-epoxico.webp",
+  "datasheet_url": "/datasheets/industrial/FT 03. PRIMER EPÓXICO.pdf"
+ },
+ {
+  "id": "wash-primer",
+  "name": "Wash Primer",
+  "line": "industrial",
+  "segment": "Primer",
+  "description": "Imprimante anticorrosivo de dos componentes diseñado para mejorar la adherencia de recubrimientos sobre superficies metálicas. Contiene agentes fosfatizantes que generan una excelente base para sistemas de pintura industrial.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Protección anticorrosiva",
+   "Secado rápido",
+   "Base ideal para sistemas de pintura",
+   "Alta durabilidad",
+   "Excelente rendimiento"
+  ],
+  "uses": [
+   "Preparación de superficies metálicas",
+   "Estructuras metálicas",
+   "Carrocerías",
+   "Tanques",
+   "Equipos industriales"
+  ],
+  "colors": [
+   {
+    "hex": "#4f7c3a",
+    "code": "WP-401",
+    "name": "Verde"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/wash-primer.webp",
+  "datasheet_url": "/datasheets/industrial/FT 07. WASH PRIMER COMPONENTE A Y B.pdf"
+ },
+ {
+  "id": "primer-cromato-zinc",
+  "name": "Primer Cromato de Zinc",
+  "line": "industrial",
+  "segment": "Primer",
+  "description": "Imprimante anticorrosivo formulado con cromato de zinc para brindar alta protección contra la oxidación en superficies metálicas expuestas a ambientes agresivos.",
+  "characteristics": [
+   "Alta resistencia a la corrosión",
+   "Excelente adherencia",
+   "Secado rápido",
+   "Uso industrial",
+   "Excelente durabilidad",
+   "Buen poder de cubrimiento"
+  ],
+  "uses": [
+   "Protección de estructuras metálicas",
+   "Puentes",
+   "Torres",
+   "Maquinaria industrial",
+   "Tanques metálicos"
+  ],
+  "colors": [
+   {
+    "hex": "#6f8f55",
+    "code": "CZ-450",
+    "name": "Verde zinc"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/primer-cromato-de-zinc.webp",
+  "datasheet_url": "/datasheets/industrial/FT 06. PRIMER CROMATO DE ZINC.pdf"
+ },
+ {
+  "id": "primer-fosfato-zinc",
+  "name": "Primer Fosfato de Zinc",
+  "line": "industrial",
+  "segment": "Primer",
+  "description": "Imprimante anticorrosivo formulado con fosfato de zinc que protege superficies metálicas contra la oxidación y mejora la adherencia de recubrimientos finales.",
+  "characteristics": [
+   "Excelente protección anticorrosiva",
+   "Alta adherencia",
+   "Secado rápido",
+   "Uso interior y exterior",
+   "Alta durabilidad",
+   "Buen rendimiento"
+  ],
+  "uses": [
+   "Protección de estructuras metálicas",
+   "Equipos industriales",
+   "Puertas metálicas",
+   "Rejas",
+   "Maquinaria"
+  ],
+  "colors": [
+   {
+    "hex": "#9c9c9c",
+    "code": "FZ-460",
+    "name": "Gris"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/primer-fosfato-de-zinc.webp",
+  "datasheet_url": "/datasheets/industrial/FT 10. PRIMER FOSFATO DE ZINC V3.pdf"
+ },
+ {
+  "id": "primer-plasticos",
+  "name": "Primer para Plásticos",
+  "line": "industrial",
+  "segment": "Primer",
+  "description": "Imprimante especializado para mejorar la adherencia de pinturas sobre superficies plásticas difíciles como PVC, ABS y policarbonato.",
+  "characteristics": [
+   "Alta adherencia en plásticos",
+   "Secado rápido",
+   "Excelente base para acabados",
+   "Alta durabilidad",
+   "Buen rendimiento"
+  ],
+  "uses": [
+   "Superficies plásticas",
+   "Piezas automotrices",
+   "Equipos industriales",
+   "Componentes plásticos",
+   "Elementos decorativos"
+  ],
+  "colors": [
+   {
+    "code": "PP-470",
+    "name": "Transparente"
+   }
+  ],
+  "presentations": [
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/primer-para-plasticos.webp",
+  "datasheet_url": "/datasheets/industrial/FT 08. PRIMER PARA PLÁSTICOS.pdf"
+ },
+ {
+  "id": "automotiva",
+  "name": "AUTOMOTIVA",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Acabado)",
+  "description": "Formulado con materias primas de óptima calidad como resina nitrocelulósica, pigmentos activos, disolventes y aditivos seleccionados para obtener un acabado con buen brillo, adherencia, dureza, flexibilidad y resistencia a la intemperie.",
+  "characteristics": [
+   "Excelente acabado",
+   "Alta durabilidad",
+   "Alto en sólidos",
+   "Uso en ambientes interiores y exteriores",
+   "Alta adherencia",
+   "Alto rendimiento",
+   "Excelente retención del color",
+   "Acabado brillante",
+   "Secado rápido",
+   "Diluible con TH-100"
+  ],
+  "uses": [
+   "Repinte de automóviles",
+   "Repinte de camiones",
+   "Repinte de motocicletas",
+   "Repinte de bicicletas",
+   "Industria metalmecánica en general"
+  ],
+  "colors": [
+   {
+    "hex": "#452d00",
+    "code": "LN-109",
+    "name": "Royal Marrón"
+   },
+   {
+    "hex": "#5f8a42",
+    "code": "LN-116",
+    "name": "Green Gold Tonner"
+   },
+   {
+    "hex": "#861859",
+    "code": "LN-160",
+    "name": "Magenta"
+   },
+   {
+    "hex": "#7f00ff",
+    "code": "LN-161",
+    "name": "Violeta Puro"
+   },
+   {
+    "hex": "#cbcbcb",
+    "code": "LN-181",
+    "name": "Aluminio fino brillante"
+   },
+   {
+    "hex": "#b6b6b6",
+    "code": "LN-183",
+    "name": "Aluminio medio brillante"
+   },
+   {
+    "hex": "#efb810",
+    "code": "LN-189",
+    "name": "Amarillo oro"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/automativa.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 05. LACAS NITROCELULÓSICAS DE ACABADO.pdf"
+ },
+ {
+  "id": "automotiva-industrial",
+  "name": "AUTOMOTIVA INDUSTRIAL",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Acabado)",
+  "description": "Formulado con materias primas de óptima calidad como resina nitrocelulósica, pigmentos activos, disolventes y aditivos seleccionados para obtener un acabado con buen brillo, adherencia, dureza, flexibilidad y resistencia a la intemperie.",
+  "characteristics": [
+   "Excelente acabado",
+   "Alta durabilidad",
+   "Uso en ambientes interiores y exteriores",
+   "Alta adherencia",
+   "Alto rendimiento",
+   "Excelente retención del color",
+   "Acabado brillante y mate",
+   "Secado rápido",
+   "Diluible con TH-100"
+  ],
+  "uses": [
+   "Repinte de automóviles",
+   "Repinte de camiones",
+   "Repinte de motocicletas",
+   "Repinte de bicicletas",
+   "Industria metalmecánica en general"
+  ],
+  "colors": [
+   {
+    "hex": "#252525",
+    "code": "LN-270",
+    "name": "Negro mate"
+   },
+   {
+    "hex": "#e1b384",
+    "code": "LN-411",
+    "name": "Marrón índigo limpio"
+   },
+   {
+    "hex": "#262626",
+    "code": "LN-430",
+    "name": "Negro mezcla"
+   },
+   {
+    "hex": "#fefff7",
+    "code": "LN-450",
+    "name": "Transparente"
+   },
+   {
+    "hex": "#ffff00",
+    "code": "LN-451",
+    "name": "Blanco concentración"
+   },
+   {
+    "hex": "#ffcd05",
+    "code": "LN-452",
+    "name": "Amarillo limón"
+   },
+   {
+    "hex": "#fe7900",
+    "code": "LN-453",
+    "name": "Amarillo medio"
+   },
+   {
+    "hex": "#ec022d",
+    "code": "LN-456",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#ec022d",
+    "code": "LN-458",
+    "name": "Rojo toloudine"
+   },
+   {
+    "hex": "#0d1023",
+    "code": "LN-463",
+    "name": "Azul Tonner"
+   },
+   {
+    "hex": "#163d1d",
+    "code": "LN-470",
+    "name": "Verde Tonner"
+   },
+   {
+    "hex": "#c6953d",
+    "code": "LN-471",
+    "name": "Amarillo oxido"
+   },
+   {
+    "hex": "#891d03",
+    "code": "LN-473",
+    "name": "Rojo oxido"
+   },
+   {
+    "hex": "#dcbd7a",
+    "code": "LN-479",
+    "name": "Gold Tonner"
+   },
+   {
+    "hex": "#020202",
+    "code": "LN-480",
+    "name": "Negro concentración"
+   },
+   {
+    "hex": "#c0c0c0",
+    "code": "LN-481",
+    "name": "Aluminio Grano fino"
+   },
+   {
+    "hex": "#aeaeae",
+    "code": "LN-482",
+    "name": "Aluminio Grano grueso"
+   },
+   {
+    "hex": "#cc0000",
+    "code": "LN-498",
+    "name": "Rojo Ferrari"
+   }
+  ],
+  "presentations": [
+   "Tambor",
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/automotiva-industrial.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 06. LACAS AUTOMOTIVAS INDUSTRIALES.pdf"
+ },
+ {
+  "id": "fondo-nitro",
+  "name": "FONDO NITRO",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Base)",
+  "description": "Formulado con materias primas de óptima calidad como resina nitrocelulósica, pigmentos activos, disolventes y aditivos seleccionados. Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Provee sobre la superficie a repintar una muy buena adherencia de la laca de acabado final.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Buena flexibilidad",
+   "Alto en sólidos",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Libre de plomo y cromatos",
+   "Alta dureza",
+   "Diluible con TH-100"
+  ],
+  "uses": [
+   "Repintado de automóviles",
+   "Repintado de camiones",
+   "Repintado de motocicletas",
+   "Repintado de bicicletas",
+   "Industria metalmecánica en general",
+   "Puede ser usado como primer antes de la aplicación de lacas nitrocelulósicas"
+  ],
+  "colors": [
+   {
+    "hex": "#000000",
+    "code": "FL-330",
+    "name": "Negro"
+   },
+   {
+    "hex": "#485727",
+    "code": "FL-517",
+    "name": "Verde"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón"
+  ],
+  "image_url": "/products/fondo-nitro.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "fondo-nitro-industrial",
+  "name": "FONDO NITRO INDUSTRIAL",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Base)",
+  "description": "Formulado con materias primas de óptima calidad como resina nitrocelulósica, pigmentos activos, disolventes y aditivos seleccionados. Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Provee sobre la superficie a repintar una muy buena adherencia de la laca de acabado final.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Buena flexibilidad",
+   "Fácil aplicación",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Libre de plomo y cromatos",
+   "Alta dureza",
+   "Diluible con TH-100"
+  ],
+  "uses": [
+   "Repintado de automóviles",
+   "Repintado de camiones",
+   "Repintado de motocicletas",
+   "Repintado de bicicletas",
+   "Industria metalmecánica en general",
+   "Puede ser usado como primer antes de la aplicación de lacas nitrocelulósicas"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "FL-551",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#d8dbe4",
+    "code": "FL-560",
+    "name": "Gris claro"
+   },
+   {
+    "hex": "#c06e29",
+    "code": "FL-571",
+    "name": "Ocre"
+   },
+   {
+    "hex": "#a73023",
+    "code": "FL-573",
+    "name": "Rojo claro"
+   },
+   {
+    "hex": "#755c49",
+    "code": "FL-575",
+    "name": "Pardo"
+   },
+   {
+    "hex": "#5c0b0c",
+    "code": "FL-576",
+    "name": "Rojo oscuro"
+   },
+   {
+    "hex": "#676463",
+    "code": "FL-577",
+    "name": "Gris oscuro"
+   },
+   {
+    "hex": "#000000",
+    "code": "FL-580",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/fondo-nitro-industrial.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 02. FONDOS INDUSTRIALES NITROCELULOSICOS.pdf"
+ },
+ {
+  "id": "masilla-nitro",
+  "name": "MASILLA NITRO",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Masilla)",
+  "description": "Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Excelente poder de relleno, resistencia al cuarteo y al rechupe.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "No se agrieta",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Excelente lijabilidad",
+   "Alta dureza"
+  ],
+  "uses": [
+   "Rellenar pequeñas imperfecciones",
+   "Corregir rayones",
+   "Corregir desniveles",
+   "Corregir abolladuras no profundas",
+   "Superficies metálicas",
+   "Superficies de madera"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "LN-501",
+    "name": "Blanca"
+   },
+   {
+    "hex": "#a1a8ae",
+    "code": "LN-510",
+    "name": "Gris"
+   },
+   {
+    "hex": "#ba2025",
+    "code": "LN-523",
+    "name": "Roja"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/masilla-nitro.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "masilla-industrial-nitro",
+  "name": "MASILLA INDUSTRIAL NITRO",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Masilla)",
+  "description": "Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Excelente poder de relleno, resistencia al cuarteo y al rechupe.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "No se agrieta",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Excelente lijabilidad",
+   "Alta dureza"
+  ],
+  "uses": [
+   "Rellenar imperfecciones",
+   "Corregir rayones",
+   "Corregir desniveles",
+   "Corregir abolladuras",
+   "Superficies metálicas",
+   "Superficies de madera"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "LN-901",
+    "name": "Blanca"
+   },
+   {
+    "hex": "#a1a8ae",
+    "code": "LN-910",
+    "name": "Gris"
+   },
+   {
+    "hex": "#ba2025",
+    "code": "LN-923",
+    "name": "Roja"
+   },
+   {
+    "hex": "#000000",
+    "code": "LN-930",
+    "name": "Negra"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón",
+   "Octavo de galón"
+  ],
+  "image_url": "/products/masilla-industrial-nitro.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "pasta-para-pulir",
+  "name": "PASTA PARA PULIR",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Pasta)",
+  "description": "Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Excelente poder de relleno, resistencia al cuarteo y al rechupe.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Secado rápido",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Excelente para brillar y restaurar"
+  ],
+  "uses": [
+   "Eliminar suciedad",
+   "Desmanchar superficies",
+   "Brillar pintura",
+   "Polichar superficies metálicas o de madera",
+   "Brilla metal en cobre o bronce"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "PR-101",
+    "name": "Ultra white"
+   },
+   {
+    "hex": "#ba2025",
+    "code": "PR-768",
+    "name": "Rojo"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón",
+   "Octavo de galón"
+  ],
+  "image_url": "/products/pasta-para-pulir.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "removedor",
+  "name": "REMOVEDOR",
+  "line": "automotriz",
+  "segment": "Segmento Nitro (Pasta)",
+  "description": "El removedor de pintura Tonner consiste en una suspensión parafinada de solventes activos de muy alto poder de disolución y agentes removedores especiales.",
+  "characteristics": [
+   "Alto rendimiento",
+   "Alto poder de remoción",
+   "Secado rápido",
+   "Uso en ambientes interiores y exteriores",
+   "Fácil aplicación",
+   "Producto económico"
+  ],
+  "uses": [
+   "Remover pinturas",
+   "Remover barnices",
+   "Remover lacas",
+   "Aplicación sobre todo tipo de superficies"
+  ],
+  "colors": [
+   {
+    "code": "TO-800",
+    "name": "Removedor"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/removedor.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "laca-acrilica",
+  "name": "LACA ACRÍLICA",
+  "line": "automotriz",
+  "segment": "Segmento Acrílico",
+  "description": "Producto elaborado con resina acrílica y materias primas de óptima calidad. Tiene excelente retención de color y brillo, buena resistencia a la intemperie y alto rendimiento con menor número de manos de aplicación.",
+  "characteristics": [
+   "Excelente acabado",
+   "Acabado brillante",
+   "Alto cubrimiento",
+   "Excelente retención del color",
+   "Alto rendimiento",
+   "Secado rápido",
+   "Alta durabilidad",
+   "Alta dureza",
+   "Diluible con TH-600"
+  ],
+  "uses": [
+   "Repinte de automóviles",
+   "Repinte de camiones",
+   "Repinte de motocicletas",
+   "Repinte de bicicletas",
+   "Industria metalmecánica"
+  ],
+  "colors": [
+   {
+    "code": "LA-600",
+    "name": "Transparente"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "LA-601",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#ffcd05",
+    "code": "LA-603",
+    "name": "Amarillo medio"
+   },
+   {
+    "hex": "#ee1010",
+    "code": "LA-607",
+    "name": "Rojo escarlata"
+   },
+   {
+    "hex": "#931a1d",
+    "code": "LA-608",
+    "name": "Rojo permanente"
+   },
+   {
+    "hex": "#44101b",
+    "code": "LA-611",
+    "name": "Marrón índigo"
+   },
+   {
+    "hex": "#0d1023",
+    "code": "LA-613",
+    "name": "Azul Tonner"
+   },
+   {
+    "hex": "#163d1d",
+    "code": "LA-620",
+    "name": "Verde Tonner"
+   },
+   {
+    "hex": "#f8c87c",
+    "code": "LA-629",
+    "name": "Siena dorado"
+   },
+   {
+    "hex": "#262626",
+    "code": "LA-630",
+    "name": "Negro para entremezclas"
+   },
+   {
+    "hex": "#c0c0c0",
+    "code": "LA-631",
+    "name": "Aluminio grano fino"
+   },
+   {
+    "hex": "#aeaeae",
+    "code": "LA-632",
+    "name": "Aluminio grano grueso"
+   },
+   {
+    "hex": "#f9ce1d",
+    "code": "LA-639",
+    "name": "Amarillo dorado"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/laca-acrilica.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 10. LACAS ACRÍLICAS.pdf"
+ },
+ {
+  "id": "fondo-acrilico",
+  "name": "FONDO ACRÍLICO",
+  "line": "automotriz",
+  "segment": "Segmento Acrílico (Base)",
+  "description": "Formulada con materias primas de óptima calidad. Producto de gran desempeño, rápido secamiento y fácil aplicación, excelente lijabilidad y rendimiento. Provee sobre la superficie una muy buena adherencia de la laca de acabado final.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Excelente lijabilidad",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta durabilidad",
+   "Alta dureza",
+   "Libre de plomo y cromo"
+  ],
+  "uses": [
+   "Repinte de automóviles",
+   "Repinte de camiones",
+   "Repinte de motocicletas",
+   "Repinte de bicicletas",
+   "Industria metalmecánica"
+  ],
+  "colors": [
+   {
+    "hex": "#d8dbe4",
+    "code": "FA-677",
+    "name": "Gris claro"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/fondo-acrilico.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "masilla-acrilica",
+  "name": "MASILLA ACRÍLICA",
+  "line": "automotriz",
+  "segment": "Segmento Acrílico (Masilla)",
+  "description": "Producto de gran desempeño, rápido secamiento y fácil aplicación, no se desprende ni se agrieta, excelente lijabilidad y rendimiento. Excelente poder de relleno, resistencia al cuarteo y al rechupe.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Excelente lijabilidad",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta durabilidad",
+   "Alta dureza",
+   "Libre de plomo y cromo"
+  ],
+  "uses": [
+   "Rellenar imperfecciones",
+   "Corregir rayones",
+   "Corregir desniveles",
+   "Corregir abolladuras no profundas",
+   "Superficies metálicas",
+   "Superficies de madera"
+  ],
+  "colors": [
+   {
+    "hex": "#ba2025",
+    "code": "MA-626",
+    "name": "Rojo"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/masilla-acrilica.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "poliuretano",
+  "name": "POLIURETANO",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Acabado)",
+  "description": "Producto de acabado de sistema poliuretano, de gran desempeño, alto cubrimiento, muy buen secado, alto contenido de sólidos, excelente nivelación, muy buena durabilidad y alta resistencia química y mecánica.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Uso en ambientes interiores y exteriores",
+   "Secado rápido",
+   "Acabado brillante",
+   "Alto rendimiento",
+   "Excelente adherencia",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Diluible con TH-700"
+  ],
+  "uses": [
+   "Repintado de automóviles",
+   "Sistema poliuretano de dos componentes",
+   "Aplicaciones automotrices de alto brillo"
+  ],
+  "colors": [
+   {
+    "code": "PU-700",
+    "name": "Barniz Transparente"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "PU-701",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#f9ff0d",
+    "code": "PU-702",
+    "name": "Amarillo claro"
+   },
+   {
+    "hex": "#ffcd05",
+    "code": "PU-703",
+    "name": "Amarillo medio"
+   },
+   {
+    "hex": "#ee1010",
+    "code": "PU-705",
+    "name": "Rojo escarlata"
+   },
+   {
+    "hex": "#fe7900",
+    "code": "PU-706",
+    "name": "Naranja"
+   },
+   {
+    "hex": "#861859",
+    "code": "PU-710",
+    "name": "Magenta"
+   },
+   {
+    "code": "PU-711",
+    "name": "Marrón índigo"
+   },
+   {
+    "hex": "#0d1023",
+    "code": "PU-713",
+    "name": "Azul Tonner"
+   },
+   {
+    "hex": "#163d1d",
+    "code": "PU-720",
+    "name": "Verde Tonner"
+   },
+   {
+    "hex": "#d49946",
+    "code": "PU-721",
+    "name": "Ocre"
+   },
+   {
+    "hex": "#000000",
+    "code": "PU-730",
+    "name": "Negro"
+   },
+   {
+    "hex": "#c0c0c0",
+    "code": "PU-731",
+    "name": "Aluminio fino"
+   },
+   {
+    "hex": "#b6b6b6",
+    "code": "PU-732",
+    "name": "Aluminio medio"
+   },
+   {
+    "hex": "#ffff00",
+    "code": "PU-752",
+    "name": "Amarillo limón"
+   },
+   {
+    "hex": "#594e9d",
+    "code": "PU-761",
+    "name": "Violeta azuloso"
+   },
+   {
+    "hex": "#dcbd7a",
+    "code": "PU-779",
+    "name": "Gold Tonner"
+   },
+   {
+    "hex": "#cc0000",
+    "code": "PU-798",
+    "name": "Rojo Ferrari"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/poliuretano.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 14. POLIURETANO LÍNEA  700.pdf"
+ },
+ {
+  "id": "fondo-poliuretano-2k",
+  "name": "FONDO POLIURETANO 2K",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Base)",
+  "description": "Producto de gran desempeño, rápido secamiento, alto contenido de sólidos, muy buen poder de relleno y excelente lijabilidad. Tres productos en uno: fondo, relleno y aislador de sistemas.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Excelente lijabilidad",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Alta dureza",
+   "Alta durabilidad",
+   "Diluible con TH-500"
+  ],
+  "uses": [
+   "Aplicación directa sobre metal",
+   "Fondo relleno",
+   "Sellador de superficie",
+   "Aislador de sistemas",
+   "Aplicación en madera MDF y aglomerados"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "FP-501",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#6e7b8e",
+    "code": "FP-527",
+    "name": "Gris"
+   },
+   {
+    "hex": "#000000",
+    "code": "FP-530",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/fondo-poliuretano-2k.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 12. FONDO POLIURETANO 2K.pdf"
+ },
+ {
+  "id": "primer-monocomponente",
+  "name": "PRIMER MONOCOMPONENTE",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Base)",
+  "description": "Formulado con materias primas de óptima calidad como resinas, pigmentos, disolventes y aditivos seleccionados. Prepara la superficie para un excelente acabado.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Excelente lijabilidad",
+   "Secado rápido",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Alta dureza",
+   "Libre de plomo y cromatos",
+   "Diluible con TH-100"
+  ],
+  "uses": [
+   "Repintado automotriz",
+   "Repintado de camiones",
+   "Repintado de motocicletas",
+   "Repintado de bicicletas",
+   "Industria metalmecánica"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "MC-501",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#ffcc00",
+    "code": "MC-503",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#6e7b8e",
+    "code": "MC-527",
+    "name": "Gris"
+   },
+   {
+    "hex": "#000000",
+    "code": "MC-530",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/primer-monocomponente.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 11. PRIMER MONOCOMPONENTE AUTOMOTRIZ.pdf"
+ },
+ {
+  "id": "monocomponente-acrilico",
+  "name": "Monocomponente Acrílico",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Base)",
+  "description": "Primer o fondo para secado al aire de un componente formulado con resinas acrílicas de alta calidad. Excelente adherencia y buen aspecto al acabado final.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Buen acabado final",
+   "Buena flexibilidad",
+   "Resistente a impactos",
+   "Buena cobertura",
+   "Excelente lijabilidad",
+   "Secado rápido"
+  ],
+  "uses": [
+   "Superficies metálicas ferrosas",
+   "Repinte automotriz",
+   "Base para colores claros",
+   "Retoques puntuales"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "FM-801",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#a9acb5",
+    "code": "FM-810",
+    "name": "Gris"
+   },
+   {
+    "hex": "#000000",
+    "code": "FM-830",
+    "name": "Negro"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/mono-componente-acrilico.webp",
+  "datasheet_url": "/datasheets/automotriz/FT19. PRIMER ACRILICOMONOCOMPONENTE BLANCO.pdf"
+ },
+ {
+  "id": "masilla-rapida",
+  "name": "Masilla Rápida",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Masilla)",
+  "description": "Producto de gran desempeño, secado extra rápido y fácil aplicación. Excelente poder de relleno y adherencia.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Excelente lijabilidad",
+   "Secado rápido",
+   "Excelente adherencia",
+   "Alto rendimiento",
+   "Alta capacidad de relleno",
+   "Alta durabilidad",
+   "Alta dureza"
+  ],
+  "uses": [
+   "Rellenar imperfecciones",
+   "Corregir rayones",
+   "Corregir desniveles",
+   "Corregir abolladuras"
+  ],
+  "colors": [
+   {
+    "hex": "#53c2b5",
+    "code": "MP-717",
+    "name": "Verde"
+   },
+   {
+    "hex": "#9c1c1f",
+    "code": "MP-726",
+    "name": "Roja"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/masilla-rapida.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 16. MASILLAS RÁPIDAS.pdf"
+ },
+ {
+  "id": "endurecedor-poliuretano",
+  "name": "ENDURECEDOR POLIURETANO",
+  "line": "automotriz",
+  "segment": "Segmento Poliuretano (Endurecedor)",
+  "description": "Es un producto elaborado con isocianatos de tipo alifático y solventes de excelente calidad. ENDURECEDOR POLIURETANO TONNER (PU-800) promueve la reacción de curado cuando se mezcla con Poliuretano de colores y Barniz Poliuretano Tonner. ENDURECEDOR POLIURETANO TONNER (PU-810) promueve la reacción de curado cuando se mezcla con Fondo Poliuretano 2K Tonner.",
+  "characteristics": [
+   "Promueve la reacción de curado",
+   "Alta compatibilidad con sistemas poliuretano",
+   "Excelente calidad de solventes"
+  ],
+  "uses": [
+   "Repintado de automóviles",
+   "Sistema poliuretano de dos componentes",
+   "Mezcla con poliuretano de colores",
+   "Mezcla con barniz poliuretano",
+   "Mezcla con fondo poliuretano 2K"
+  ],
+  "colors": [
+   {
+    "code": "PU-800",
+    "name": "Endurecedor Poliuretano"
+   },
+   {
+    "code": "PU-810",
+    "name": "Endurecedor Fondo 2K"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón",
+   "Dieciseisavo de galón"
+  ],
+  "image_url": "/products/endurecedor-poliuretano.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 13. ENDURECEDOR POLIURETANO.pdf"
+ },
+ {
+  "id": "poliester",
+  "name": "Poliéster",
+  "line": "automotriz",
+  "segment": "Segmento Poliéster",
+  "description": "Producto elaborado con resina poliéster y materias primas de óptima calidad, excelente acabado, rápido secado al aire, alta dureza, excelente adherencia sobre fondos PUR o epóxico, excelente flexibilidad, alta resistencia al exterior, no amarillenta y excelente retención del color.",
+  "characteristics": [
+   "Alto cubrimiento",
+   "Uso en ambientes interiores y exteriores",
+   "Secado rápido",
+   "Acabado brillante",
+   "Alto rendimiento",
+   "Excelente adherencia",
+   "Excelente retención del color",
+   "Alta durabilidad",
+   "Diluible con TH-700"
+  ],
+  "uses": [
+   "Repintado de automóviles",
+   "Sistemas bicapa y tricapa",
+   "Bases de color plano",
+   "Bases de efecto perlado o metalizado",
+   "Sistema Basecoat / Clearcoat"
+  ],
+  "colors": [
+   {
+    "code": "PE-800",
+    "name": "Transparente"
+   },
+   {
+    "hex": "#ffff00",
+    "code": "PE-802",
+    "name": "Amarillo limón"
+   },
+   {
+    "hex": "#ffcd05",
+    "code": "PE-804",
+    "name": "Amarillo medio"
+   },
+   {
+    "hex": "#cc0000",
+    "code": "PE-805",
+    "name": "Rojo Ferrari"
+   },
+   {
+    "hex": "#a01c6b",
+    "code": "PE-810",
+    "name": "Magenta limpio"
+   },
+   {
+    "hex": "#930153",
+    "code": "PE-811",
+    "name": "Violeta rojizo"
+   },
+   {
+    "hex": "#0d1023",
+    "code": "PE-813",
+    "name": "Azul entonador"
+   },
+   {
+    "hex": "#e70408",
+    "code": "PE-825",
+    "name": "Rojo limpio"
+   },
+   {
+    "hex": "#000000",
+    "code": "PE-830",
+    "name": "Negro"
+   },
+   {
+    "hex": "#c0c0c0",
+    "code": "PE-831",
+    "name": "Aluminio fino"
+   },
+   {
+    "hex": "#fefff7",
+    "code": "PE-851",
+    "name": "Blanco"
+   },
+   {
+    "hex": "#262626",
+    "code": "PE-860",
+    "name": "Negro mezcla azuloso"
+   },
+   {
+    "hex": "#1d1d1b",
+    "code": "PE-880",
+    "name": "Negro intenso alto Jetn"
+   },
+   {
+    "hex": "#cbcbcb",
+    "code": "PE-891",
+    "name": "Aluminio brillante fino"
+   },
+   {
+    "hex": "#c4c4c4",
+    "code": "PE-892",
+    "name": "Aluminio brillante medio"
+   },
+   {
+    "hex": "#b8b8b8",
+    "code": "PE-893",
+    "name": "Aluminio brillante grueso"
+   },
+   {
+    "hex": "#c2c2c2",
+    "code": "PE-896",
+    "name": "Aluminio lenticular fino"
+   },
+   {
+    "hex": "#b2b2b2",
+    "code": "PE-897",
+    "name": "Aluminio lenticular medio"
+   }
+  ],
+  "presentations": [
+   "Tambor",
+   "Galón"
+  ],
+  "image_url": "/products/polieston.webp",
+  "datasheet_url": "/datasheets/automotriz/FT 15. POLIESTER AUTOMOTRIZ.pdf"
+ },
+ {
+  "id": "PU-740",
+  "name": "Uretablex (Sellador y Barniz)",
+  "line": "maderas",
+  "segment": "Poliuretano",
+  "description": "Sistema de acabado poliuretano de dos componentes que proporciona alta resistencia química y física. Ofrece excelente resistencia al rayado, humedad y cambios de temperatura.",
+  "characteristics": [
+   "Alta dureza",
+   "Acabados mate y brillante",
+   "Secado rápido",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Alta durabilidad",
+   "Fácil aplicación"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en muebles",
+   "Aplicación en puertas",
+   "Aplicación en maderas en general"
+  ],
+  "colors": [
+   {
+    "code": "PU-740",
+    "name": "Sellador Madera"
+   },
+   {
+    "code": "PU-750",
+    "name": "Barniz Brillante"
+   },
+   {
+    "code": "PU-770",
+    "name": "Barniz Semi Mate"
+   },
+   {
+    "code": "PU-850",
+    "name": "Endurecedor"
+   }
+  ],
+  "presentations": [
+   "Galón"
+  ],
+  "image_url": "/products/uretablex.webp",
+  "datasheet_url": "/datasheets/maderas/FT 01. SELLADOR - BARNIZ POLIURETANO - ENDURECEDOR.pdf"
+ },
+ {
+  "id": "LM-700",
+  "name": "Laca Transparente Brillante",
+  "line": "maderas",
+  "segment": "Nitrocelulósico",
+  "description": "Laca nitrocelulósica formulada con resinas, disolventes y aditivos de alta calidad. Ofrece secado rápido, excelente adherencia y acabado brillante duradero.",
+  "characteristics": [
+   "Alta dureza",
+   "Acabado brillante",
+   "Secado rápido",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Excelente adherencia",
+   "Alta transparencia",
+   "Alta durabilidad"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en cualquier tipo de madera"
+  ],
+  "colors": [
+   {
+    "code": "LM-700",
+    "name": "Transparente Brillante"
+   },
+   {
+    "code": "LM-750",
+    "name": "Transparente Brillante Industrial"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/laca-transparante-brillante.webp",
+  "datasheet_url": "/datasheets/maderas/FT 03. LACA TRANSPARENTE BRILLANTE.pdf"
+ },
+ {
+  "id": "LM-770",
+  "name": "Laca Transparente Mate",
+  "line": "maderas",
+  "segment": "Nitrocelulósico",
+  "description": "Laca nitrocelulósica de secado rápido que proporciona un acabado mate uniforme con excelente adherencia y resistencia.",
+  "characteristics": [
+   "Alta dureza",
+   "Acabado mate",
+   "Secado rápido",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Excelente adherencia",
+   "Alta transparencia",
+   "Alta durabilidad"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en cualquier tipo de madera"
+  ],
+  "colors": [
+   {
+    "code": "LM-770",
+    "name": "Transparente Mate"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/laca-transparente-mate.webp",
+  "datasheet_url": "/datasheets/maderas/FT 04. LACA TRANSPARENTE MATE.pdf"
+ },
+ {
+  "id": "LM-730",
+  "name": "Sellador Nitro",
+  "line": "maderas",
+  "segment": "Nitrocelulósico (Sellador)",
+  "description": "Sellador nitrocelulósico de un componente que puede diluirse con Thinner Extrafino Tonner® (TH-100) para facilitar su aplicación. Permite secado rápido y lijado en poco tiempo.",
+  "characteristics": [
+   "Alta dureza",
+   "Acabados mate y brillante",
+   "Secado rápido",
+   "Excelente acabado",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Alta durabilidad",
+   "Fácil aplicación"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en cualquier tipo de madera",
+   "Especialmente en maderas no resinosas"
+  ],
+  "colors": [
+   {
+    "code": "LM-730",
+    "name": "Sellador Industrial"
+   },
+   {
+    "code": "LM-740",
+    "name": "Sell. 40% Sólidos"
+   },
+   {
+    "code": "LM-742",
+    "name": "Sell. 42% Sólidos"
+   },
+   {
+    "code": "LM-745",
+    "name": "Sell. 45% Sólidos"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/sellador-nitro.webp",
+  "datasheet_url": "/datasheets/maderas/FT 05. SELLADORES NITRO.pdf"
+ },
+ {
+  "id": "LC-750",
+  "name": "Laca Catalizada",
+  "line": "maderas",
+  "segment": "Catalizado",
+  "description": "Sistema de acabado de dos componentes compuesto por Laca Catalizada Tonner® (Componente A) y Catalizador Tonner® LC-700 (Componente B). Proporciona excelente brillo, dureza y sellamiento rápido de la madera.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Acabados brillante y mate",
+   "Secado rápido",
+   "Alta dureza",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Alta durabilidad",
+   "Excelente calidad"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en muebles",
+   "Aplicación en puertas",
+   "Aplicación en maderas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "code": "LC-701",
+    "name": "Blanca (no amarillenta)"
+   },
+   {
+    "code": "LC-750",
+    "name": "Transparente"
+   },
+   {
+    "code": "LC-760",
+    "name": "Laca Brillante"
+   },
+   {
+    "code": "LC-770",
+    "name": "Laca Brillante (no amarillenta)"
+   },
+   {
+    "code": "LC-780",
+    "name": "Laca Mate"
+   },
+   {
+    "code": "LC-785",
+    "name": "Laca Semi Mate"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón",
+   "PET"
+  ],
+  "image_url": "/products/laca-catalizada.webp",
+  "datasheet_url": "/datasheets/maderas/FT 07. LACA CATALIZADA BRILLANTE.pdf"
+ },
+ {
+  "id": "LC-759",
+  "name": "Laca Catalizada Industrial",
+  "line": "maderas",
+  "segment": "Catalizado",
+  "description": "Sistema catalizado de alto desempeño formulado con materias primas de alta calidad que proporciona acabados de gran dureza, brillo y excelente sellamiento de la madera.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Acabado brillante",
+   "Secado rápido",
+   "Alta dureza",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Alta durabilidad",
+   "Excelente calidad"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en muebles",
+   "Aplicación en puertas",
+   "Aplicación en maderas en general"
+  ],
+  "colors": [
+   {
+    "hex": "#59150c",
+    "code": "LC-759",
+    "name": "Caramelo"
+   },
+   {
+    "hex": "#952c17",
+    "code": "LC-779",
+    "name": "Miel"
+   },
+   {
+    "code": "LC-785",
+    "name": "Transparente"
+   },
+   {
+    "code": "LC-880",
+    "name": "Laca Brillante"
+   },
+   {
+    "code": "LC-885",
+    "name": "Laca Semi Mate"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón",
+   "PET"
+  ],
+  "image_url": "/products/laca-latalizada-industrial.webp",
+  "datasheet_url": "/datasheets/maderas/FT 11. LACA CATALIZADA INDUSTRIAL COLORES.pdf"
+ },
+ {
+  "id": "LC-735",
+  "name": "Sellador Catalizado",
+  "line": "maderas",
+  "segment": "Catalizado (Sellador)",
+  "description": "Sistema de sellador catalizado compuesto por Sellador Catalizado Tonner® (Componente A) y Catalizador Tonner® LC-700 (Componente B). Garantiza un sellamiento rápido y excelente acondicionamiento de la madera antes del acabado final.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Excelente acabado",
+   "Secado rápido",
+   "Alta dureza",
+   "Excelente lijabilidad",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Alta durabilidad"
+  ],
+  "uses": [
+   "Uso interior",
+   "Preparación de superficies de madera",
+   "Aplicación en muebles",
+   "Aplicación en puertas",
+   "Base antes del acabado final"
+  ],
+  "colors": [
+   {
+    "hex": "#e4e4e4",
+    "code": "LC-735",
+    "name": "Sellador Cat. Industrial"
+   },
+   {
+    "hex": "#fffdf1",
+    "code": "LC-740",
+    "name": "Sellador Cat. Premium"
+   },
+   {
+    "hex": "#c06e29",
+    "code": "LC-721",
+    "name": "Sellador Ocre"
+   },
+   {
+    "hex": "#755c49",
+    "code": "LC-725",
+    "name": "Sellador Pardo"
+   },
+   {
+    "hex": "#341f19",
+    "code": "LC-728",
+    "name": "Sellador Wengue"
+   },
+   {
+    "hex": "#000000",
+    "code": "LC-730",
+    "name": "Sellador Negro"
+   },
+   {
+    "hex": "#ffffff",
+    "code": "LC-751",
+    "name": "Sellador Blanco"
+   },
+   {
+    "hex": "#bb3a0a",
+    "code": "LC-771",
+    "name": "Sellador Ocre Rojizo"
+   },
+   {
+    "hex": "#891d03",
+    "code": "LC-773",
+    "name": "Sellador Rojo Oxido"
+   },
+   {
+    "hex": "#82332e",
+    "code": "LC-775",
+    "name": "Sellador Rojo Canela"
+   },
+   {
+    "hex": "#582405",
+    "code": "LC-777",
+    "name": "Sellador Caoba"
+   }
+  ],
+  "presentations": [
+   "Cuñete de 5 galones",
+   "Galón",
+   "Cuarto de galón",
+   "PET"
+  ],
+  "image_url": "/products/sellador-catalizado.webp",
+  "datasheet_url": "/datasheets/maderas/FT 09. SELLADOR CATALIZADO.pdf"
+ },
+ {
+  "id": "LC-700",
+  "name": "Catalizador",
+  "line": "maderas",
+  "segment": "Catalizado (Catalizador)",
+  "description": "Catalizador Tonner® elaborado con solventes y solución ácida diseñado para activar el proceso de curado en lacas y selladores catalizados.",
+  "characteristics": [
+   "Activador de curado",
+   "Alta compatibilidad con sistemas catalizados",
+   "Fácil mezcla",
+   "Alta eficiencia de reacción"
+  ],
+  "uses": [
+   "Promover reacción de curado",
+   "Uso con lacas catalizadas",
+   "Uso con selladores catalizados"
+  ],
+  "colors": [
+   {
+    "code": "LC-700",
+    "name": "Catalizador"
+   }
+  ],
+  "presentations": [
+   "Garrafa por 1000 CC",
+   "Unidad por 200 CC",
+   "Unidad por 50 CC"
+  ],
+  "image_url": "/products/catalizador.webp",
+  "datasheet_url": "/datasheets/maderas/FT 14. CATALIZADOR LC-700.pdf"
+ },
+ {
+  "id": "TM-703",
+  "name": "Tintes para Madera",
+  "line": "maderas",
+  "segment": "Tintes",
+  "description": "Tintes base alcohol formulados con altas concentraciones de colorantes que proporcionan excelente rendimiento y un acabado uniforme en superficies de madera.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Acabado mate",
+   "Secado rápido",
+   "Alto cubrimiento",
+   "Alto rendimiento",
+   "Alta transparencia",
+   "Excelente nivelación",
+   "Alta durabilidad",
+   "Fácil aplicación"
+  ],
+  "uses": [
+   "Uso interior",
+   "Aplicación en madera natural",
+   "Aplicación en MDF",
+   "Aplicación en aglomerados"
+  ],
+  "colors": [
+   {
+    "hex": "#f18e32",
+    "code": "TM-703",
+    "name": "Amarillo"
+   },
+   {
+    "hex": "#dc232e",
+    "code": "TM-705",
+    "name": "Rojo"
+   },
+   {
+    "hex": "#842114",
+    "code": "TM-708",
+    "name": "Rojo Inglés"
+   },
+   {
+    "hex": "#59150c",
+    "code": "TM-709",
+    "name": "Caramelo"
+   },
+   {
+    "hex": "#952c17",
+    "code": "TM-729",
+    "name": "Miel"
+   },
+   {
+    "hex": "#000000",
+    "code": "TM-730",
+    "name": "Negro"
+   },
+   {
+    "hex": "#582405",
+    "code": "TM-757",
+    "name": "Caoba"
+   },
+   {
+    "hex": "#7f351e",
+    "code": "TM-773",
+    "name": "Nogal"
+   },
+   {
+    "hex": "#5e1d19",
+    "code": "TM-776",
+    "name": "Tabaco"
+   },
+   {
+    "hex": "#341f19",
+    "code": "TM-778",
+    "name": "Wengue"
+   },
+   {
+    "hex": "#683921",
+    "code": "TM-780",
+    "name": "Chocolate"
+   }
+  ],
+  "presentations": [
+   "Galón",
+   "Garrafa de 1000 CC",
+   "Unidad por 200 CC"
+  ],
+  "image_url": "/products/tintes-para-madera.webp",
+  "datasheet_url": "/datasheets/maderas/FT 15. TINTES PARA MADERA.pdf"
+ },
+ {
+  "id": "MA-028",
+  "name": "Maderbond",
+  "line": "maderas",
+  "segment": "Pegantes",
+  "description": "Adhesivo acuoso basado en resina sintética PVA diseñado para la industria de la carpintería. Permite uniones fuertes y duraderas en diferentes aplicaciones de madera.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Producto económico",
+   "Secado rápido",
+   "Bajo contenido de VOC",
+   "Alto rendimiento",
+   "Diluible con agua",
+   "Buena flexibilidad",
+   "Alta durabilidad",
+   "Fácil aplicación"
+  ],
+  "uses": [
+   "Ensamble de madera",
+   "Pegue de listones",
+   "Pegue de espigos",
+   "Aplicaciones generales de carpintería"
+  ],
+  "colors": [
+   {
+    "code": "MA-028",
+    "name": "Industrial Blanco 28%"
+   },
+   {
+    "code": "MA-030",
+    "name": "Industrial Blanco 30%"
+   }
+  ],
+  "presentations": [
+   "Tambor",
+   "Cuñete de 5 galones",
+   "Balde de 2.5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/maderbond.webp",
+  "datasheet_url": null
+ },
+ {
+  "id": "MA-050",
+  "name": "Maderbond Experto",
+  "line": "maderas",
+  "segment": "Pegantes",
+  "description": "Adhesivo acuoso basado en resina sintética PVA con alto contenido de sólidos y aditivos especiales que brindan alta adhesión y secado rápido. Diseñado para la industria del mueble y la madera.",
+  "characteristics": [
+   "Excelente adherencia",
+   "Producto económico",
+   "Secado rápido",
+   "Bajo contenido de VOC",
+   "Alto rendimiento",
+   "Diluible con agua",
+   "Buena flexibilidad",
+   "Alta durabilidad",
+   "Fácil aplicación"
+  ],
+  "uses": [
+   "Ensamble de madera",
+   "Pegue de espigos",
+   "Laminación",
+   "Enchape de madera",
+   "Aplicación en maderas blandas y duras"
+  ],
+  "colors": [
+   {
+    "hex": "#f3c7c7",
+    "code": "MA-050",
+    "name": "Pegante ligeramente rosado 50%"
+   }
+  ],
+  "presentations": [
+   "Tambor",
+   "Cuñete de 5 galones",
+   "Balde de 2.5 galones",
+   "Galón",
+   "Cuarto de galón"
+  ],
+  "image_url": "/products/maderbond-experto.webp",
+  "datasheet_url": null
+ }
+]

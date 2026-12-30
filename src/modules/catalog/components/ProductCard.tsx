@@ -1,38 +1,37 @@
-import { Heart } from 'lucide-react';
-import type { Product } from '../types';
-import { getOptimizedImageSrc } from '../../../services/imageAssets';
+import { useState } from 'react'
+import { Heart } from 'lucide-react'
 
-interface ProductCardProps {
-  product: Product;
-  isFavorite?: boolean;
-  onToggleFavorite?: (product: Product) => void;
-  onViewDetails?: (product: Product) => void;
-}
+import { useFavorites } from '../../../favorites/favorites.context'
+import type { Product } from '../types'
 
-export default function ProductCard({
-  product,
-  isFavorite = false,
-  onToggleFavorite,
-  onViewDetails,
-}: ProductCardProps) {
-  const productImage = product.image || product.image_url;
-  const optimizedProductImage = productImage ? getOptimizedImageSrc(productImage) : '';
-  const productColors = product.colors?.length ? product.colors : (product.tones ?? []);
-  const previewColors = productColors.filter((color) => color.hex).slice(0, 3);
-  const subtitle = product.segment || product.subline || product.category || product.presentations?.[0] || '';
+const PREVIEW_COLORS = 3
+
+export default function ProductCard({ product, onOpen }: { product: Product; onOpen: (product: Product) => void }) {
+  const { favorites, toggleFavorite } = useFavorites()
+  const [imageReady, setImageReady] = useState(false)
+  const isFavorite = favorites.products.has(product.id)
+  const previewColors = product.colors.filter((color) => color.hex).slice(0, PREVIEW_COLORS)
 
   return (
-    <article className="catalog-product-card" onClick={() => onViewDetails?.(product)}>
+    <article className="catalog-product-card" onClick={() => onOpen(product)}>
       <div className="catalog-product-card__image">
-        {optimizedProductImage ? (
-          <img src={optimizedProductImage} alt={product.name} loading="lazy" decoding="async" />
+        {product.image_url ? (
+          <img
+            src={product.image_url}
+            alt={product.name}
+            className={imageReady ? 'is-ready' : ''}
+            loading="lazy"
+            decoding="async"
+            onLoad={() => setImageReady(true)}
+            onError={() => setImageReady(true)}
+          />
         ) : null}
       </div>
 
       <div className="catalog-product-card__body">
         <div>
           <h2>{product.name}</h2>
-          <span>{subtitle}</span>
+          <span>{product.segment || product.presentations[0] || ''}</span>
         </div>
 
         <button
@@ -41,8 +40,8 @@ export default function ProductCard({
           aria-label="Favorito"
           aria-pressed={isFavorite}
           onClick={(event) => {
-            event.stopPropagation();
-            onToggleFavorite?.(product);
+            event.stopPropagation()
+            toggleFavorite('products', product.id)
           }}
         >
           <Heart />
@@ -53,8 +52,8 @@ export default function ProductCard({
         {previewColors.length ? (
           previewColors.map((color) => (
             <span
-              key={`${product.id}-${color.code || color.name}`}
-              title={`${color.code ? `${color.code} · ` : ''}${color.name}`}
+              key={`${color.code}-${color.name}`}
+              title={[color.code, color.name].filter(Boolean).join(' · ')}
               style={{ backgroundColor: color.hex }}
             />
           ))
@@ -64,8 +63,8 @@ export default function ProductCard({
       </div>
 
       <button type="button" className="catalog-product-card__cta">
-        VER PRODUCTO
+        Ver producto
       </button>
     </article>
-  );
+  )
 }

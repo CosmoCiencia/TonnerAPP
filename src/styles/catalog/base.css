@@ -1,0 +1,16 @@
+.catalog-app {
+  width: min(100%, 430px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: #fff;
+  color: var(--tn-blue);
+  overflow-x: hidden;
+  padding-top: var(--tonner-topbar-height);
+  box-shadow: none;
+}
+
+.catalog-app .catalog-home,
+.catalog-app .catalog-detail,
+.catalog-app .catalog-stores {
+  padding-bottom: calc(4.85rem + env(safe-area-inset-bottom));
+}

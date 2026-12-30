@@ -1,0 +1,16 @@
+/* El orden importa: lo de abajo manda sobre lo de arriba. */
+@import './reset.css';
+@import './tokens.css';
+@import './shell.css';
+@import './home.css';
+@import './auth.css';
+@import './catalog/base.css';
+@import './catalog/home.css';
+@import './catalog/product-card.css';
+@import './catalog/product-detail.css';
+@import './catalog/stores.css';
+@import './catalog/store-map.css';
+@import './catalog/store-card.css';
+@import './calculator.css';
+@import './paint.css';
+@import './motion.css';

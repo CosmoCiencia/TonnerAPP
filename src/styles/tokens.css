@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 500 800;
+}
+
+@font-face {
+  font-family: 'Sora';
+  src: url('/fonts/sora.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 600 800;
+}
+
+/* La familia: estos son los únicos azules, esquinas y sombras de la app. */
+:root {
+  --tn-blue: #2d59c7;
+  --tn-title: #143777;
+  --tn-ink: #3d5385;
+  --tn-tint: #e9effa;
+  --tn-line: #d5dff2;
+  --tn-paper: #f3f6fc;
+  --tn-band: linear-gradient(180deg, #0c3da1, #0a3690);
+  --tn-sky: linear-gradient(180deg, #0c3da1 0%, #073389 48%, #041c50 100%);
+  --tn-r-s: 12px;
+  --tn-r-m: 18px;
+  --tn-r-l: 26px;
+  --tn-shadow: 0 6px 18px rgba(12, 40, 104, 0.1);
+  --tn-shadow-up: 0 14px 34px rgba(4, 20, 60, 0.26);
+  --tonner-safe-area-top: env(safe-area-inset-top, 0px);
+  --tonner-safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --tonner-topbar-content-height: 3.45rem;
+  --tonner-topbar-height: calc(var(--tonner-topbar-content-height) + var(--tonner-safe-area-top));
+  --tonner-topbar-control-center: calc(var(--tonner-safe-area-top) + 1.725rem);
+  --tonner-nav-height: calc(3.9rem + var(--tonner-safe-area-bottom));
+  font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #0f172a;
+  background-color: #082b68;
+}

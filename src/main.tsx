@@ -1,13 +1,20 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
-import './index.css'
-import App from './App.tsx'
+
+import './styles/index.css'
+import AppShell from './app/AppShell'
+import { AuthProvider } from './auth/AuthProvider'
+import { FavoritesProvider } from './favorites/FavoritesProvider'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <AuthProvider>
+        <FavoritesProvider>
+          <AppShell />
+        </FavoritesProvider>
+      </AuthProvider>
     </BrowserRouter>
   </StrictMode>,
 )

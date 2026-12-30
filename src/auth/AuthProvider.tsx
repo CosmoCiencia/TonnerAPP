@@ -1,128 +1,64 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 
+import { clearLegacyData, clearUserData } from '../services/deviceStorage'
+import { AuthContext, type AuthContextValue } from './auth.context'
 import {
-  PASSWORD_RECOVERY_LINK_EVENT,
   deleteOwnAccount,
-  getSession,
   onAuthStateChange,
+  openRecoverySession,
   signIn,
   signOut,
   signUp,
   updatePassword,
 } from './auth.service'
-import { AuthContext, type AuthContextValue } from './auth.context'
 import type { AuthState, AuthUser } from './auth.types'
+import { updateProfileFullName } from './profile.service'
 
-const PASSWORD_RECOVERY_STORAGE_KEY = 'tonnerapp-password-recovery'
-const HUB_PROFILE_STORAGE_KEY = 'tonnerapp-hub-profile'
-const FAVORITES_STORAGE_KEY = 'tonnerapp-favorites-v1'
-const LEGACY_FAVORITES_STORAGE_KEY = 'tonnerapp-favorite-products'
-
-function clearLocalUserData(userId: string) {
-  window.localStorage.removeItem(`tonnerapp-profile-${userId}`)
-  window.localStorage.removeItem(HUB_PROFILE_STORAGE_KEY)
-  window.localStorage.removeItem(FAVORITES_STORAGE_KEY)
-  window.localStorage.removeItem(LEGACY_FAVORITES_STORAGE_KEY)
-}
-
-function loadPasswordRecoveryState() {
-  return window.sessionStorage.getItem(PASSWORD_RECOVERY_STORAGE_KEY) === 'true'
-}
+const RECOVERY_KEY = 'tonnerapp-password-recovery'
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<AuthUser | null>(null)
   const [status, setStatus] = useState<AuthState['status']>('loading')
-  const [isPasswordRecovery, setIsPasswordRecovery] = useState(loadPasswordRecoveryState)
-
-  const setPasswordRecovery = (isActive: boolean) => {
-    setIsPasswordRecovery(isActive)
-
-    if (isActive) {
-      window.sessionStorage.setItem(PASSWORD_RECOVERY_STORAGE_KEY, 'true')
-    } else {
-      window.sessionStorage.removeItem(PASSWORD_RECOVERY_STORAGE_KEY)
-    }
-  }
+  const [isPasswordRecovery, setIsPasswordRecovery] = useState(
+    () => window.sessionStorage.getItem(RECOVERY_KEY) === 'true',
+  )
 
   useEffect(() => {
-    let isMounted = true
+    clearLegacyData()
 
-    const handlePasswordRecoveryLink = () => {
-      if (isMounted) {
-        setPasswordRecovery(true)
-      }
-    }
-
-    window.addEventListener(PASSWORD_RECOVERY_LINK_EVENT, handlePasswordRecoveryLink)
-
-    getSession()
-      .then((sessionUser) => {
-        if (!isMounted) return
-        setUser(sessionUser)
-        setStatus(sessionUser ? 'authenticated' : 'guest')
-      })
-      .catch((error) => {
-        if (!isMounted) return
-        console.error(error)
-        setUser(null)
-        setStatus('guest')
-      })
-
-    const unsubscribe = onAuthStateChange((event, sessionUser) => {
-      if (event === 'PASSWORD_RECOVERY') {
-        setPasswordRecovery(true)
-      }
-
-      setUser(sessionUser)
-      setStatus(sessionUser ? 'authenticated' : 'guest')
+    return onAuthStateChange((event, nextUser) => {
+      if (event === 'PASSWORD_RECOVERY') setIsPasswordRecovery(true)
+      setUser(nextUser)
+      setStatus(nextUser ? 'authenticated' : 'guest')
     })
-
-    return () => {
-      isMounted = false
-      window.removeEventListener(PASSWORD_RECOVERY_LINK_EVENT, handlePasswordRecoveryLink)
-      unsubscribe()
-    }
   }, [])
 
   useEffect(() => {
-    const tonnerWindow = window as Window & {
-      __TONNER_CONTEXT__?: {
-        user_id?: string
-        cup_user_type?: string
-      }
-    }
-
-    tonnerWindow.__TONNER_CONTEXT__ = {
-      ...tonnerWindow.__TONNER_CONTEXT__,
-      user_id: user?.id,
-      cup_user_type: user?.cupUserType,
-    }
-  }, [user])
+    if (isPasswordRecovery) window.sessionStorage.setItem(RECOVERY_KEY, 'true')
+    else window.sessionStorage.removeItem(RECOVERY_KEY)
+  }, [isPasswordRecovery])
 
   const value = useMemo<AuthContextValue>(() => {
-    const authState: AuthState = {
-      status,
-      user,
-      role: user?.role ?? 'guest',
-      permissions: user?.permissions ?? [],
-      isPasswordRecovery,
+    const enter = (nextUser: AuthUser) => {
+      setIsPasswordRecovery(false)
+      setUser(nextUser)
+      setStatus('authenticated')
+      return nextUser
+    }
+    const leave = () => {
+      setIsPasswordRecovery(false)
+      setUser(null)
+      setStatus('guest')
     }
 
     return {
-      ...authState,
-      async login(input) {
-        const nextUser = await signIn(input)
-        setPasswordRecovery(false)
-        setUser(nextUser)
-        setStatus('authenticated')
-        return nextUser
-      },
-      async registerCustomer(input) {
-        const nextUser = await signUp(input)
-        setPasswordRecovery(false)
-        setUser(nextUser)
-        setStatus('authenticated')
-        return nextUser
+      status,
+      user,
+      isPasswordRecovery,
+      login: async (input) => enter(await signIn(input)),
+      registerCustomer: async (input) => enter(await signUp(input)),
+      async openRecoveryLink(url) {
+        if (await openRecoverySession(url)) setIsPasswordRecovery(true)
       },
       async completePasswordRecovery(password) {
         if (!isPasswordRecovery) {
@@ -130,25 +66,24 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         }
 
         await updatePassword(password)
-        setPasswordRecovery(false)
+        setIsPasswordRecovery(false)
+      },
+      async updateFullName(fullName) {
+        if (!user) throw new Error('Inicia sesión para guardar tus datos.')
+
+        await updateProfileFullName(user.id, fullName)
+        setUser({ ...user, fullName })
       },
       async deleteAccount() {
-        if (!user?.id) {
-          throw new Error('Debes iniciar sesión para eliminar tu cuenta.')
-        }
+        if (!user) throw new Error('Debes iniciar sesión para eliminar tu cuenta.')
 
-        const deletedUserId = user.id
         await deleteOwnAccount()
-        clearLocalUserData(deletedUserId)
-        setPasswordRecovery(false)
-        setUser(null)
-        setStatus('guest')
+        clearUserData(user.id)
+        leave()
       },
       async logout() {
         await signOut()
-        setPasswordRecovery(false)
-        setUser(null)
-        setStatus('guest')
+        leave()
       },
     }
   }, [isPasswordRecovery, status, user])

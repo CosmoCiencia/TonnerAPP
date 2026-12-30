@@ -1,31 +1,19 @@
-export type UserRole = 'guest' | 'customer' | 'distributor' | 'internal' | 'admin'
-
-export type Permission =
-  | 'cup.play'
-  | 'cup.admin'
-  | 'catalog.manage'
-  | 'content.manage'
-  | 'distributor.tools'
-  | 'internal.tools'
-
-export type ProfileStatus = 'active' | 'pending' | 'blocked'
-export type CupUserType = 'public' | 'internal' | 'distributor'
+export type UserRole = 'customer' | 'distributor' | 'internal' | 'admin'
+export type AccountStatus = 'active' | 'pending' | 'blocked'
+export type AccountType = 'public' | 'internal' | 'distributor'
 
 export type AuthUser = {
   id: string
   email: string
   fullName: string
-  cupUserType: CupUserType
-  role: Exclude<UserRole, 'guest'>
-  status: ProfileStatus
-  permissions: Permission[]
+  accountType: AccountType
+  role: UserRole
+  status: AccountStatus
 }
 
 export type AuthState = {
   status: 'loading' | 'guest' | 'authenticated'
   user: AuthUser | null
-  role: UserRole
-  permissions: Permission[]
   isPasswordRecovery: boolean
 }
 
@@ -36,6 +24,4 @@ export type LoginInput = {
 
 export type RegisterInput = LoginInput & {
   fullName: string
-  participantType: CupUserType
-  accessCode?: string
 }

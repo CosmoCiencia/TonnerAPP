@@ -1,0 +1,334 @@
+.home {
+  --home-gap: 1.15rem;
+  position: relative;
+  display: flex;
+  width: min(100%, 430px);
+  min-height: 100dvh;
+  flex-direction: column;
+  margin: 0 auto;
+  overflow-x: clip;
+  padding: var(--tonner-topbar-height) 0 calc(var(--tonner-nav-height) + 0.4rem);
+  background: var(--tn-sky);
+  isolation: isolate;
+}
+
+/* La foto de arriba se funde con el azul del menú */
+.home-hero {
+  padding: 1.35rem var(--home-gap) 1rem;
+}
+
+.home-hero__photo {
+  position: absolute;
+  top: calc(var(--tonner-topbar-height) - 3rem);
+  right: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 18.5rem;
+  object-fit: cover;
+  object-position: 100% 50%;
+  opacity: 0.75;
+  mask-image: linear-gradient(180deg, #000 35%, transparent 92%), linear-gradient(90deg, rgba(0, 0, 0, 0.22) 20%, #000 80%);
+  mask-composite: intersect;
+}
+
+.home-hero__copy p {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.home-hero__copy h1 {
+  margin-top: 0.15rem;
+  color: #fff;
+  font-family: 'Sora', 'Manrope', sans-serif;
+  font-size: clamp(1.4rem, 6.6vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.home-search {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 3.1rem;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 var(--home-gap);
+  border-radius: var(--tn-r-m);
+  padding: 0 1.1rem;
+  background: #fff;
+  box-shadow: var(--tn-shadow-up);
+}
+
+.home-search:focus-within {
+  outline: 3px solid var(--stripe-orange);
+}
+
+.home-search svg {
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  color: var(--tn-blue);
+}
+
+.home-search input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--tn-title);
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.home-search input::placeholder {
+  color: var(--tn-ink);
+  opacity: 1;
+}
+
+.home-search-results {
+  display: grid;
+  gap: 0.58rem;
+  margin: 0.7rem var(--home-gap) 0;
+  border-radius: var(--tn-r-m);
+  padding: 0.7rem;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: var(--tn-shadow);
+}
+
+.home-search-result {
+  display: grid;
+  min-height: 4.35rem;
+  grid-template-columns: 3.6rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.72rem;
+  border: 0;
+  border-radius: var(--tn-r-s);
+  padding: 0.5rem 0.65rem;
+  background: var(--tn-tint);
+  text-align: left;
+}
+
+.home-search-result img {
+  width: 3.4rem;
+  height: 3.4rem;
+  object-fit: contain;
+}
+
+.home-search-result span {
+  display: grid;
+  min-width: 0;
+  gap: 0.18rem;
+}
+
+.home-search-result strong {
+  overflow: hidden;
+  color: var(--tn-blue);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.home-search-result small {
+  overflow: hidden;
+  color: var(--tn-ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.home-search-empty {
+  display: grid;
+  gap: 0.2rem;
+  border-radius: var(--tn-r-s);
+  padding: 0.85rem;
+  background: var(--tn-tint);
+  text-align: center;
+}
+
+.home-search-empty strong {
+  color: var(--tn-blue);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.home-search-empty span {
+  color: var(--tn-ink);
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+/* El menú: cuatro opciones del mismo peso que llenan el alto de la pantalla */
+.home-cards {
+  display: grid;
+  flex: 1 1 auto;
+  grid-auto-rows: clamp(
+    6.8rem,
+    calc((100dvh - 23.4rem - var(--tonner-safe-area-top) - var(--tonner-safe-area-bottom)) / 4),
+    9rem
+  );
+  align-content: start;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+  padding: 0 var(--home-gap);
+}
+
+.home-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--tn-r-m);
+  background: #f4f6fa;
+  text-align: left;
+  box-shadow: var(--tn-shadow-up);
+  isolation: isolate;
+  transition: transform 0.18s ease;
+}
+
+.home-card:active {
+  transform: scale(0.97);
+}
+
+.home-card:focus-visible {
+  outline: 3px solid var(--stripe-orange);
+  outline-offset: 3px;
+}
+
+.home-card img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-card--portfolio img {
+  object-position: 50% 0;
+}
+
+.home-card--stores img,
+.home-card--paint img {
+  object-position: 50% 10%;
+}
+
+/* Un velo claro del lado del texto deja las cuatro opciones parejas */
+.home-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #f7f9fd 0%, rgba(247, 249, 253, 0.94) 36%, rgba(247, 249, 253, 0) 62%);
+  content: '';
+}
+
+.home-card--paint::after {
+  background: linear-gradient(277deg, #f7f9fd 47.5%, rgba(247, 249, 253, 0) 49.5%);
+}
+
+.home-card__copy {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.15rem;
+  display: grid;
+  width: 47%;
+  align-content: center;
+  gap: 0.25rem;
+}
+
+.home-card--paint .home-card__copy {
+  right: 0.9rem;
+  left: auto;
+  width: 41%;
+}
+
+.home-card strong {
+  color: var(--tn-title);
+  font-family: 'Sora', 'Manrope', sans-serif;
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.home-card small {
+  color: var(--tn-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.home-social-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  width: min(100%, 12.5rem);
+  margin: 0.5rem auto 0;
+}
+
+.home-social-link {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  justify-self: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  text-decoration: none;
+  transform: translateZ(0);
+  transition: transform 0.18s ease;
+}
+
+.home-social-link:active {
+  transform: scale(0.97);
+}
+
+.home-social-link:focus-visible {
+  outline: 3px solid var(--stripe-orange);
+  outline-offset: 3px;
+}
+
+.home-social-link svg {
+  position: relative;
+  width: 1.4rem;
+  height: 1.4rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.75;
+}
+
+.home-social-link--facebook svg,
+.home-social-link--linkedin svg,
+.home-social-link--tiktok svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+.home-social-link span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 350px) {
+  .home-card strong { font-size: 1.02rem; }
+  .home-card small { font-size: 0.78rem; }
+}

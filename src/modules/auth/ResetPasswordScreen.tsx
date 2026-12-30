@@ -1,47 +1,22 @@
-import { useState, type FormEvent } from 'react'
+import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
-import { useAuth } from '../../auth/useAuth'
-import { AuthShell } from './authScreenUtils'
+import { useAuth } from '../../auth/auth.context'
+import { AuthShell } from './AuthShell'
 import { PasswordField } from './PasswordField'
+import { useFormAction } from './useFormAction'
 
 export default function ResetPasswordScreen() {
   const auth = useAuth()
   const navigate = useNavigate()
   const [password, setPassword] = useState('')
   const [passwordConfirmation, setPasswordConfirmation] = useState('')
-  const [errorMessage, setErrorMessage] = useState('')
-  const [isSubmitting, setIsSubmitting] = useState(false)
+  const { error, isSubmitting, submit } = useFormAction(async () => {
+    if (password !== passwordConfirmation) throw new Error('Las contraseñas no coinciden.')
 
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-    setErrorMessage('')
-
-    if (password.length < 6) {
-      setErrorMessage('La contraseña debe tener mínimo 6 caracteres.')
-      return
-    }
-
-    if (password !== passwordConfirmation) {
-      setErrorMessage('Las contraseñas no coinciden.')
-      return
-    }
-
-    setIsSubmitting(true)
-
-    try {
-      await auth.completePasswordRecovery(password)
-      navigate('/profile', { replace: true })
-    } catch (error) {
-      setErrorMessage(
-        error instanceof Error
-          ? error.message
-          : 'No se pudo actualizar la contraseña. Abre de nuevo el enlace de recuperación.',
-      )
-    } finally {
-      setIsSubmitting(false)
-    }
-  }
+    await auth.completePasswordRecovery(password)
+    navigate('/profile', { replace: true })
+  })
 
   if (auth.status === 'loading') {
     return (
@@ -79,7 +54,7 @@ export default function ResetPasswordScreen() {
       description="Crea una contraseña nueva para volver a entrar a tu cuenta."
       showHeaderLogo={false}
     >
-      <form className="auth-card" onSubmit={handleSubmit}>
+      <form className="auth-card" onSubmit={submit}>
         <PasswordField
           label="Contraseña nueva"
           autoComplete="new-password"
@@ -96,7 +71,7 @@ export default function ResetPasswordScreen() {
           onChange={setPasswordConfirmation}
           required
         />
-        {errorMessage ? <p className="auth-error">{errorMessage}</p> : null}
+        {error ? <p className="auth-error">{error}</p> : null}
         <button type="submit" disabled={isSubmitting}>
           {isSubmitting ? 'Guardando...' : 'Guardar contraseña'}
         </button>
