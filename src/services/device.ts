@@ -78,6 +78,8 @@ export async function shareImage({ title, text, image, fileName }: Shared & { im
     }
   } catch (error) {
     if (isCancelled(error)) return
+    // En el celular no hay descarga que valga: mejor decir que no se pudo.
+    if (Capacitor.isNativePlatform()) return showToast('No se pudo compartir la imagen. Intenta de nuevo.')
   }
 
   const link = document.createElement('a')
@@ -103,10 +105,10 @@ export async function hasLocationPermission() {
 
 /** Ubicación aproximada del celular. Si no se puede, falla con un mensaje que se le puede mostrar a la persona. */
 export async function getPosition(): Promise<Position> {
-  const { Geolocation } = await import('@capacitor/geolocation')
   let isDenied = false
 
   try {
+    const { Geolocation } = await import('@capacitor/geolocation')
     if (Capacitor.isNativePlatform()) {
       const { location, coarseLocation } = await Geolocation.requestPermissions()
       isDenied = location !== 'granted' && coarseLocation !== 'granted'
@@ -120,7 +122,10 @@ export async function getPosition(): Promise<Position> {
       return { lat: coords.latitude, lng: coords.longitude }
     }
   } catch (error) {
-    isDenied = (error as { code?: number }).code === 1 || /denied|permission/i.test(String((error as Error).message))
+    const { code, message } = error as { code?: number | string; message?: string }
+    // «No quiso prender la ubicación» no es lo mismo que «no dio permiso».
+    const isTurnedOff = /enable location/i.test(String(message))
+    isDenied = !isTurnedOff && (code === 1 || /denied|permission/i.test(String(message)))
   }
 
   throw new Error(

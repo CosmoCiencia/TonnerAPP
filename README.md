@@ -67,8 +67,8 @@ OpenStreetMap, sin descargas masivas y con la atribución visible, como pide su
 
 ## Permisos del celular
 
-La app pide la ubicación solo cuando la persona toca «Ver los más cercanos a mí» en Puntos de venta, y no la guarda
-ni la manda a ninguna parte: la usa en el momento para ordenar la lista. Al publicar, hay que declararlo así en la
+La app pide el permiso de ubicación solo cuando la persona toca «Ver los más cercanos a mí» en Puntos de venta. Si ya
+lo dio, al abrir Puntos de venta la lee sola para ordenar la lista. No la guarda ni la manda a ninguna parte. Al publicar, hay que declararlo así en la
 ficha de privacidad de Google Play y de App Store.
 
 ## Publicar en las tiendas

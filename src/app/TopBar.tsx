@@ -48,12 +48,12 @@ export default function TopBar() {
         <button
           type="button"
           className="hub-header__bell"
-          aria-label="Notificaciones"
+          aria-label={hasNews ? 'Notificaciones. Hay novedades' : 'Notificaciones'}
           aria-expanded={isOpen}
           onClick={toggleNotifications}
         >
           <img src="/icons/campana.webp" alt="" className="hub-header__bell-icon" />
-          {hasNews ? <span className="hub-header__bell-dot" aria-label="Hay novedades" /> : null}
+          {hasNews ? <span className="hub-header__bell-dot" aria-hidden="true" /> : null}
         </button>
         <span key={location.pathname} className="tonner-topbar-stroke" aria-hidden="true" />
         {isOpen ? (

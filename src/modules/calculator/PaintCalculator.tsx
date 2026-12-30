@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { Minus, Plus, Share2, X } from 'lucide-react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 
@@ -70,6 +70,9 @@ export default function PaintCalculator() {
   // La cuenta sale apenas las medidas están completas, sin botón.
   const problem = getProblem()
   const hasResult = !problem && Boolean(product)
+  // Con las medidas buenas solo puede faltar el vinilo: o está llegando o no llegó.
+  const missingVinyl = products ? 'No pudimos traer los vinilos. Revisa tu conexión.' : 'Buscando los vinilos…'
+  const waitingText = problem ? (problem.isError ? 'Revisa las medidas.' : problem.text) : missingVinyl
 
   useEffect(() => {
     if (hasResult) buzz()
@@ -91,9 +94,12 @@ export default function PaintCalculator() {
   }
 
   // «Ir» en el teclado del celular: lo cierra y baja a la cuenta completa.
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  // Sin botón de enviar el formulario no se envía solo, así que se escucha la tecla.
+  const handleEnter = (event: KeyboardEvent<HTMLFormElement>) => {
+    if (event.key !== 'Enter' || !(event.target instanceof HTMLInputElement)) return
+
     event.preventDefault()
-    if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+    event.target.blur()
     resultRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -199,7 +205,13 @@ export default function PaintCalculator() {
         <p>Escribe el alto y el largo de tu pared</p>
       </header>
 
-      <form className="calculator-panel" aria-label="Calculadora de vinilos" noValidate onSubmit={handleSubmit}>
+      <form
+        className="calculator-panel"
+        aria-label="Calculadora de vinilos"
+        noValidate
+        onSubmit={(event) => event.preventDefault()}
+        onKeyDown={handleEnter}
+      >
         <fieldset>
           <legend>Tu pared</legend>
           <WallSketch
@@ -221,7 +233,7 @@ export default function PaintCalculator() {
                 </small>
               </>
             ) : (
-              (problem?.isError ? '' : problem?.text) || 'Revisa las medidas.'
+              waitingText
             )}
           </p>
 

@@ -82,6 +82,21 @@ test('si la base falla se usa el respaldo y luego se vuelve a intentar', async (
   assert.equal(answers.length, 0)
 })
 
+test('si la base no contesta se usa el respaldo sin dejar la pantalla esperando', async () => {
+  let calls = 0
+  const load = createLiveData(
+    () => {
+      calls += 1
+      return calls === 1 ? new Promise(() => {}) : Promise.resolve('en vivo')
+    },
+    () => 'respaldo',
+    20,
+  )
+
+  assert.equal(await load(), 'respaldo')
+  assert.equal(await load(), 'en vivo')
+})
+
 test('el respaldo que viaja en la app está completo y sus archivos existen', async () => {
   assert.ok(products.length > 40 && stores.length > 100)
 

@@ -12,6 +12,8 @@ import type { Distributor } from './types'
 
 const noStores: Distributor[] = []
 const noDistances = new Map<Distributor['id'], number>()
+// Lo que se espera la ubicación al abrir antes de dejar la lista como está.
+const AUTO_NEARBY_MS = 3000
 
 type Nearby = { state: 'off' | 'locating' } | { state: 'on'; position: Position } | { state: 'error'; message: string }
 
@@ -40,15 +42,19 @@ export default function StoresScreen() {
       (error: Error) => setNearby({ state: 'error', message: error.message }),
     )
 
-  // Si la persona ya había dado permiso, los más cercanos salen de una.
+  // Si la persona ya había dado permiso, los más cercanos salen de una. Si la ubicación llega tarde ya no se usa:
+  // la persona está mirando la lista y no se le debe mover.
   useEffect(() => {
     let isMounted = true
+    const startedAt = Date.now()
 
     void hasLocationPermission().then((allowed) => {
       if (!allowed || !isMounted) return
       void getPosition().then(
-        (found) =>
-          isMounted && setNearby((current) => (current.state === 'off' ? { state: 'on', position: found } : current)),
+        (found) => {
+          if (!isMounted || Date.now() - startedAt > AUTO_NEARBY_MS) return
+          setNearby((current) => (current.state === 'off' ? { state: 'on', position: found } : current))
+        },
         () => {},
       )
     })

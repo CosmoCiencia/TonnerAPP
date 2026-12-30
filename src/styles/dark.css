@@ -55,7 +55,7 @@
 }
 
 [data-theme='dark'] .catalog-detail__related button,
-[data-theme='dark'] .calculator-vinyls button {
+[data-theme='dark'] .calculator-vinyls button:not([aria-pressed='true']) {
   background: var(--tn-tint);
 }
 
@@ -92,3 +92,14 @@
 [data-theme='dark'] input::placeholder { color: #8493b8; }
 [data-theme='dark'] .hub-header__bell-dot { border-color: #0b1733; }
 [data-theme='dark'] .calculator-result__actions button:not(.is-secondary) { border-color: var(--tn-fill); }
+
+/* Avisos en rojo y naranja: sobre fondo oscuro necesitan un tono más claro */
+[data-theme='dark'] .auth-profile-menu .auth-profile-menu__delete,
+[data-theme='dark'] .auth-delete-account strong,
+[data-theme='dark'] .auth-delete-account .auth-delete-account__error { color: #ff9d92; }
+[data-theme='dark'] .calculator-measure.is-opening .calculator-measure__title,
+[data-theme='dark'] .paint-error { color: #ffae6b; }
+/* La pared del dibujo sigue clara mientras no se pinta: su medida va en azul */
+[data-theme='dark'] .wall-sketch:not(.is-painted) .wall-sketch__wall strong { color: #143777; }
+/* La manija del comparador es blanca siempre: su flecha va en el azul de Tonner */
+[data-theme='dark'] .paint-compare__line span { color: var(--tn-fill); }
