@@ -1,5 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react'
 
+import { tap } from '../services/device'
 import { loadFavorites, saveFavorites } from '../services/deviceStorage'
 import { FavoritesContext, type FavoritesContextValue } from './favorites.context'
 
@@ -10,6 +11,7 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
     () => ({
       favorites,
       toggleFavorite(kind, id) {
+        tap()
         const ids = new Set(favorites[kind])
         if (!ids.delete(String(id))) ids.add(String(id))
 

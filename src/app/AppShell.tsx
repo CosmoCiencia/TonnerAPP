@@ -23,6 +23,7 @@ import {
   preloadScreens,
 } from './screens'
 import Splash from './Splash'
+import Toast from './Toast'
 import TopBar from './TopBar'
 import { useAppLinks } from './useAppLinks'
 import { useSplashPhase } from './useSplashPhase'
@@ -83,6 +84,7 @@ export default function AppShell() {
       </div>
 
       <TopBar />
+      <Toast />
       {isAccountPath(pathname) ? null : <BottomNav />}
     </div>
   )

@@ -112,7 +112,7 @@
   place-items: center;
   overflow: hidden;
   border-radius: var(--tn-r-s);
-  background: #ffffff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow);
 }
 
@@ -247,7 +247,7 @@
   border: 2px solid transparent;
   border-radius: var(--tn-r-s);
   padding: 10px 5px;
-  background: #ffffff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow);
   cursor: pointer;
   text-align: center;
@@ -291,7 +291,7 @@
 
 .color-card.active {
   border-color: var(--tn-blue);
-  background: #ffffff;
+  background: var(--tn-card);
 }
 
 .paint-apply-panel {
@@ -300,7 +300,7 @@
   border: 0;
   border-radius: 999px;
   padding: 14px 18px;
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #fff;
   font-size: 16px;
   font-weight: 800;

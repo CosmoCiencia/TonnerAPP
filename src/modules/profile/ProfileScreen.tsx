@@ -10,6 +10,7 @@ import { accountTypeLabels } from './accountTypes'
 import DataPanel from './DataPanel'
 import DeleteAccountPanel from './DeleteAccountPanel'
 import LegalTerms from './LegalTerms'
+import PreferencesPanel from './PreferencesPanel'
 
 const menu = [
   { panel: 'data', label: 'Mis datos' },
@@ -19,19 +20,6 @@ const menu = [
   { panel: 'delete', label: 'Eliminar cuenta' },
 ] as const
 type ProfilePanel = (typeof menu)[number]['panel']
-
-function PreferencesPanel() {
-  return (
-    <div className="auth-profile-panel-card">
-      {['Notificaciones de productos', 'Alertas de favoritos', 'Novedades de Tonner Paint'].map((item) => (
-        <label key={item} className="auth-profile-toggle">
-          <span>{item}</span>
-          <input type="checkbox" defaultChecked />
-        </label>
-      ))}
-    </div>
-  )
-}
 
 function SupportPanel() {
   return (
@@ -43,6 +31,24 @@ function SupportPanel() {
 }
 
 function GuestProfile() {
+  const [searchParams] = useSearchParams()
+
+  // Las preferencias son del celular: también las puede cambiar quien no tiene cuenta.
+  if (searchParams.get('seccion') === 'preferences') {
+    return (
+      <main className="auth-screen auth-screen--profile">
+        <section className="auth-profile-device">
+          <div className="auth-profile-body">
+            <section className="auth-profile-panel" aria-label="Preferencias">
+              <h1>Preferencias</h1>
+              <PreferencesPanel />
+            </section>
+          </div>
+        </section>
+      </main>
+    )
+  }
+
   return (
     <AuthShell
       eyebrow="Perfil"
@@ -58,6 +64,9 @@ function GuestProfile() {
           Crear cuenta
         </Link>
       </section>
+      <footer className="auth-footer">
+        <Link to="/profile?seccion=preferences">Preferencias</Link>
+      </footer>
     </AuthShell>
   )
 }

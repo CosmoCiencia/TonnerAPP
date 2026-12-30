@@ -6,7 +6,13 @@ import type { Distributor } from './types'
 
 const PAGE_SIZE = 12
 
-export default function StoreList({ stores }: { stores: Distributor[] | null }) {
+type StoreListProps = {
+  stores: Distributor[] | null
+  /** Kilómetros hasta cada punto, cuando se sabe dónde está la persona. */
+  distances: Map<Distributor['id'], number>
+}
+
+export default function StoreList({ stores, distances }: StoreListProps) {
   const [limit, setLimit] = useState(PAGE_SIZE)
   const endRef = useRef<HTMLDivElement | null>(null)
   const hasMore = limit < (stores?.length ?? 0)
@@ -33,7 +39,7 @@ export default function StoreList({ stores }: { stores: Distributor[] | null }) 
       ) : stores.length ? (
         <>
           {stores.slice(0, limit).map((store) => (
-            <StoreCard key={store.id} store={store} />
+            <StoreCard key={store.id} store={store} distanceKm={distances.get(store.id)} />
           ))}
           {hasMore ? <div ref={endRef} className="catalog-store-list__more" /> : null}
         </>

@@ -3,8 +3,9 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 
 import { getDistributorCoordinates } from './coordinates'
-import { bogotaCenter, getDistributorPoints, type DistributorPoint } from './mapPoints'
+import { bogotaCenter, getDistributorPoints, getNearView, type DistributorPoint } from './mapPoints'
 import StoreMapSelection from './StoreMapSelection'
+import type { StoresMapProps } from './StoresMap'
 import type { Distributor } from './types'
 
 const GROUP_DISTANCE = 42
@@ -37,7 +38,7 @@ function groupPoints(map: L.Map, points: DistributorPoint[]): DistributorPoint[]
   )
 }
 
-export default function LeafletStoresMap({ distributors }: { distributors: Distributor[] }) {
+export default function LeafletStoresMap({ distributors, me, distances }: StoresMapProps) {
   const mapElementRef = useRef<HTMLDivElement | null>(null)
   const mapRef = useRef<L.Map | null>(null)
   const markersRef = useRef<L.LayerGroup | null>(null)
@@ -133,7 +134,19 @@ export default function LeafletStoresMap({ distributors }: { distributors: Distr
 
     map.on('zoomend', drawMarkers)
 
-    if (points.length) {
+    const meMarker = me
+      ? L.marker([me.lat, me.lng], {
+          icon: L.divIcon({ className: 'catalog-map-me', html: '<span></span>', iconSize: [22, 22] }),
+          interactive: false,
+          title: 'Estás aquí',
+          zIndexOffset: 1000,
+        }).addTo(map)
+      : null
+
+    if (me && points.length) {
+      const view = getNearView(points, me, distances)
+      map.fitBounds(L.latLngBounds(view.map(({ lat, lng }) => [lat, lng])), { maxZoom: 14, padding: [44, 44] })
+    } else if (points.length) {
       map.fitBounds(L.latLngBounds(points.map(({ lat, lng }) => [lat, lng])), {
         maxZoom: 12,
         padding: [24, 24],
@@ -145,8 +158,9 @@ export default function LeafletStoresMap({ distributors }: { distributors: Distr
 
     return () => {
       map.off('zoomend', drawMarkers)
+      meMarker?.remove()
     }
-  }, [points])
+  }, [points, me, distances])
 
   const focusSelectedDistributor = () => {
     const coordinates = selectedDistributor ? getDistributorCoordinates(selectedDistributor) : null
@@ -163,6 +177,7 @@ export default function LeafletStoresMap({ distributors }: { distributors: Distr
       {selectedDistributor ? (
         <StoreMapSelection
           distributor={selectedDistributor}
+          distanceKm={distances.get(selectedDistributor.id)}
           onFocus={focusSelectedDistributor}
           onClose={() => setSelectedId(null)}
         />

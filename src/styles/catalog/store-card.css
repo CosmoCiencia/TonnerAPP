@@ -11,7 +11,7 @@
   overflow: hidden;
   border: 0;
   border-radius: var(--tn-r-m);
-  background: #ffffff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow);
 }
 
@@ -29,7 +29,7 @@
   gap: 6px;
   border-radius: var(--tn-r-s);
   padding: 22px 18px;
-  background: #fff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow);
 }
 
@@ -58,6 +58,16 @@
   font-size: 13px;
   font-weight: 800;
   text-transform: uppercase;
+}
+
+.catalog-store-card__media small {
+  border-radius: 999px;
+  padding: 3px 8px;
+  background: var(--tn-fill);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
 }
 
 .catalog-store-card__content {
@@ -110,7 +120,7 @@
 
 .catalog-store-card__favorite.is-active {
   border-color: rgba(31, 79, 184, 0.28);
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #fff;
 }
 
@@ -162,7 +172,7 @@
 }
 
 .catalog-store-card__actions a:first-child {
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #fff;
 }
 

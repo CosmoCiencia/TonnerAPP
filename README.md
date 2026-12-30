@@ -35,13 +35,17 @@ backend/        Servidor de Tonner Paint
 tests/          Pruebas
 ```
 
-Tres reglas que mantienen el orden:
+Cuatro reglas que mantienen el orden:
 
 1. **Los datos llegan por `createLiveData`** (`services/liveData.ts`). Consulta la base, comparte la respuesta cinco
    minutos y, si falla, usa el respaldo.
 2. **Lo que se guarda en el celular pasa por `services/deviceStorage.ts`.** Al cerrar o borrar la cuenta se sabe qué
    limpiar.
-3. **Los colores, esquinas y sombras salen de `styles/tokens.css`.** No escribir azules nuevos.
+3. **Los colores, esquinas y sombras salen de `styles/tokens.css`.** No escribir azules nuevos. `--tn-blue` es para
+   letras e íconos, `--tn-fill` para botones llenos y `--tn-card` para el fondo de las tarjetas: con esos tres el modo
+   oscuro (`styles/dark.css`) sale solo.
+4. **Lo que se le pide al celular pasa por `services/device.ts`:** vibrar, compartir y la ubicación. En el navegador
+   usa lo que haya y, si no hay, no falla. Las preferencias (aspecto y vibración) viven en `services/settings.ts`.
 
 ## Datos
 
@@ -60,6 +64,12 @@ cambios se ven sin publicar una versión nueva.
 Con `VITE_GOOGLE_MAPS_API_KEY` usa Google Maps. Sin la clave, o si Google no responde en 10 segundos, usa Leaflet con
 OpenStreetMap, sin descargas masivas y con la atribución visible, como pide su
 [política](https://operations.osmfoundation.org/policies/tiles/).
+
+## Permisos del celular
+
+La app pide la ubicación solo cuando la persona toca «Ver los más cercanos a mí» en Puntos de venta, y no la guarda
+ni la manda a ninguna parte: la usa en el momento para ordenar la lista. Al publicar, hay que declararlo así en la
+ficha de privacidad de Google Play y de App Store.
 
 ## Publicar en las tiendas
 

@@ -39,13 +39,13 @@
 .catalog-hero--automotriz {
   background:
     linear-gradient(90deg, rgba(2, 11, 29, 0.3), rgba(2, 11, 29, 0.62)),
-    linear-gradient(120deg, var(--tn-blue) 0%, #121927 58%, #3c454f 100%);
+    linear-gradient(120deg, var(--tn-fill) 0%, #121927 58%, #3c454f 100%);
 }
 
 .catalog-hero--maderas {
   background:
     radial-gradient(circle at 84% 38%, rgba(255, 255, 255, 0.2) 0 13%, transparent 14%),
-    linear-gradient(90deg, var(--tn-blue) 0%, #07101d 60%, #3f2c1e 100%);
+    linear-gradient(90deg, var(--tn-fill) 0%, #07101d 60%, #3f2c1e 100%);
 }
 
 .catalog-hero__copy {
@@ -142,7 +142,7 @@
   height: 40px;
   border: 0;
   border-radius: 999px;
-  background: #ffffff;
+  background: var(--tn-card);
   color: var(--tn-title);
   font-size: 12px;
   font-weight: 800;
@@ -152,7 +152,7 @@
 }
 
 .catalog-tabs button.is-active {
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #ffffff;
   box-shadow: var(--tn-shadow);
 }
@@ -194,7 +194,7 @@
   justify-items: center;
   gap: 8px;
   border: 0;
-  background: #ffffff;
+  background: var(--tn-card);
   padding: 24px;
   text-align: center;
   border-radius: var(--tn-r-m);
@@ -240,7 +240,7 @@
 .catalog-favorites-section__empty {
   margin: 0;
   border: 0;
-  background: #ffffff;
+  background: var(--tn-card);
   color: var(--tn-ink);
   padding: 14px 16px;
   font-size: 14px;

@@ -1,19 +1,44 @@
 import { createElement, useRef } from 'react'
-import { ChevronLeft, ChevronRight, Download, Heart } from 'lucide-react'
+import { Calculator, ChevronLeft, ChevronRight, Download, Heart, MapPin, Share2 } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 
+import { getShareUrl } from '../../../app/appLinks'
 import { useFavorites } from '../../../favorites/favorites.context'
+import { shareText } from '../../../services/device'
+import { isVinyl } from '../../calculator/vinyls'
 import { getFeatureIcon } from '../featureIcons'
+import { useProducts } from '../products'
+import { getRelatedProducts } from '../related'
 import type { Product } from '../types'
 
 const FEATURE_STEP = 184
+const getProductPath = (id: string) => `/catalog?producto=${encodeURIComponent(id)}`
 
 export default function ProductDetail({ product, onClose }: { product: Product; onClose: () => void }) {
+  const navigate = useNavigate()
   const { favorites, toggleFavorite } = useFavorites()
+  const products = useProducts()
   const featuresRef = useRef<HTMLDivElement | null>(null)
   const isFavorite = favorites.products.has(product.id)
+  const related = getRelatedProducts(product, products ?? [])
 
   const scrollFeatures = (direction: -1 | 1) =>
     featuresRef.current?.scrollBy({ left: direction * FEATURE_STEP, behavior: 'smooth' })
+
+  const share = () => {
+    const summary = product.description.split('. ')[0].replace(/\.$/, '')
+
+    return shareText({
+      title: product.name,
+      text: [`${product.name}, de Pinturas Tonner.`, summary ? `${summary}.` : ''].filter(Boolean).join(' '),
+      url: getShareUrl(getProductPath(product.id)),
+    })
+  }
+
+  const openRelated = (id: string) => {
+    navigate(getProductPath(id))
+    window.scrollTo(0, 0)
+  }
 
   return (
     <main className="catalog-detail">
@@ -21,15 +46,20 @@ export default function ProductDetail({ product, onClose }: { product: Product; 
         <button type="button" onClick={onClose} aria-label="Volver">
           <ChevronLeft />
         </button>
-        {product.image_url ? <img src={product.image_url} alt={product.name} decoding="async" /> : null}
+        {product.image_url ? (
+          <img key={product.id} src={product.image_url} alt={product.name} decoding="async" />
+        ) : null}
       </section>
 
-      <section className="catalog-detail__body">
+      <section key={product.id} className="catalog-detail__body">
         <div className="catalog-detail__heading">
           <h1>{product.name}</h1>
+          <button type="button" className="catalog-detail__round" aria-label="Compartir producto" onClick={share}>
+            <Share2 />
+          </button>
           <button
             type="button"
-            className={`catalog-detail__favorite ${isFavorite ? 'is-active' : ''}`}
+            className={`catalog-detail__round catalog-detail__favorite ${isFavorite ? 'is-active' : ''}`}
             aria-label={isFavorite ? 'Quitar de favoritos' : 'Agregar a favoritos'}
             aria-pressed={isFavorite}
             onClick={() => toggleFavorite('products', product.id)}
@@ -38,6 +68,23 @@ export default function ProductDetail({ product, onClose }: { product: Product; 
           </button>
         </div>
         <p>{product.description}</p>
+
+        <div className="catalog-detail__actions">
+          <button type="button" onClick={() => navigate('/stores')}>
+            <MapPin aria-hidden="true" />
+            Dónde comprarlo
+          </button>
+          {isVinyl(product) ? (
+            <button
+              type="button"
+              className="is-secondary"
+              onClick={() => navigate(`/calculator?vinilo=${encodeURIComponent(product.id)}`)}
+            >
+              <Calculator aria-hidden="true" />
+              Cuánto necesito
+            </button>
+          ) : null}
+        </div>
 
         {product.uses.length ? (
           <>
@@ -119,6 +166,21 @@ export default function ProductDetail({ product, onClose }: { product: Product; 
             <span>Ficha técnica pendiente</span>
           </button>
         )}
+
+        {related.length ? (
+          <>
+            <h2>También te puede servir</h2>
+            <div className="catalog-detail__related">
+              {related.map((item) => (
+                <button key={item.id} type="button" onClick={() => openRelated(item.id)}>
+                  {item.image_url ? <img src={item.image_url} alt="" loading="lazy" decoding="async" /> : null}
+                  <strong>{item.name}</strong>
+                  <small>{item.segment ?? ''}</small>
+                </button>
+              ))}
+            </div>
+          </>
+        ) : null}
       </section>
     </main>
   )

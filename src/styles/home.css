@@ -58,7 +58,7 @@
   margin: 0 var(--home-gap);
   border-radius: var(--tn-r-m);
   padding: 0 1.1rem;
-  background: #fff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow-up);
 }
 

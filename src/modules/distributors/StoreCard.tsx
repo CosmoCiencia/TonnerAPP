@@ -2,9 +2,10 @@ import { Heart, Mail, MapPin, Navigation, Phone } from 'lucide-react'
 
 import { useFavorites } from '../../favorites/favorites.context'
 import { getDistributorMapsHref, getDistributorPhoneHref } from './contactLinks'
+import { formatDistance } from './distance'
 import type { Distributor } from './types'
 
-export default function StoreCard({ store }: { store: Distributor }) {
+export default function StoreCard({ store, distanceKm }: { store: Distributor; distanceKm?: number }) {
   const { favorites, toggleFavorite } = useFavorites()
   const isFavorite = favorites.stores.has(store.id)
   const phoneHref = getDistributorPhoneHref(store.phone)
@@ -14,6 +15,7 @@ export default function StoreCard({ store }: { store: Distributor }) {
       <div className="catalog-store-card__media" aria-hidden="true">
         <MapPin />
         <span>{store.city.slice(0, 3)}</span>
+        {distanceKm === undefined ? null : <small>{formatDistance(distanceKm)}</small>}
       </div>
       <div className="catalog-store-card__content">
         <div className="catalog-store-card__text">

@@ -1,6 +1,9 @@
 const APP_LINK_HOST = 'tonner-app.vercel.app'
 const CUSTOM_URL_SCHEME = 'com.tonner.tonnerapp:'
 
+/** Dirección de una pantalla para mandarla por fuera de la app. */
+export const getShareUrl = (path: string) => `https://${APP_LINK_HOST}${path}`
+
 const parseUrl = (value: string) => {
   try {
     return new URL(value)

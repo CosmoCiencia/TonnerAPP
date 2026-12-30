@@ -20,7 +20,7 @@
   top: 14px;
   z-index: 2;
   border: 0;
-  background: #ffffff;
+  background: var(--tn-card);
   color: var(--tn-blue);
   display: grid;
   width: 44px;
@@ -136,7 +136,7 @@
   height: 52px;
   place-items: center;
   border-radius: 999px;
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #fff;
 }
 
@@ -202,7 +202,7 @@
   height: 9px;
   margin-top: 6px;
   border-radius: 999px;
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   content: '';
 }
 
@@ -254,7 +254,7 @@
   margin-top: 26px;
   border: 0;
   border-radius: 999px;
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #fff;
   font-size: 15px;
   font-weight: 800;
@@ -277,11 +277,15 @@
 .catalog-detail__heading {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
 }
 
-.catalog-detail__favorite {
+.catalog-detail__heading h1 {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.catalog-detail__round {
   display: grid;
   width: 46px;
   height: 46px;
@@ -291,8 +295,93 @@
   background: var(--tn-tint);
   color: var(--tn-blue);
   place-items: center;
+  transition: scale 0.16s ease, background 0.2s ease, color 0.2s ease;
 }
 
-.catalog-detail__favorite svg { width: 23px; height: 23px; }
-.catalog-detail__favorite.is-active { background: var(--tn-blue); color: #ffffff; }
+.catalog-detail__round:active { scale: 0.9; }
+.catalog-detail__round svg { width: 22px; height: 22px; }
+.catalog-detail__favorite.is-active { background: var(--tn-fill); color: #ffffff; }
 .catalog-detail__favorite.is-active svg { fill: currentColor; animation: tonnerBeat 0.38s var(--ease-out); }
+
+/* Lo que se puede hacer con el producto, a la mano */
+.catalog-detail__actions {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.catalog-detail__actions button {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 2px solid var(--tn-blue);
+  border-radius: 999px;
+  padding: 0 6px;
+  background: var(--tn-fill);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+  transition: scale 0.16s ease;
+}
+
+.catalog-detail__actions button:active { scale: 0.97; }
+.catalog-detail__actions .is-secondary { background: transparent; color: var(--tn-blue); }
+.catalog-detail__actions svg { flex: none; width: 17px; height: 17px; stroke-width: 2.4; }
+
+[data-theme='dark'] .catalog-detail__actions button:not(.is-secondary) { border-color: var(--tn-fill); }
+
+/* Parecidos: una fila que se pasa con el dedo */
+.catalog-detail__related {
+  display: grid;
+  grid-auto-columns: 132px;
+  grid-auto-flow: column;
+  gap: 10px;
+  margin: 12px -22px 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 2px 22px 14px;
+  scrollbar-width: none;
+  scroll-snap-type: x proximity;
+}
+
+.catalog-detail__related::-webkit-scrollbar { display: none; }
+
+.catalog-detail__related button {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 4px;
+  border-radius: var(--tn-r-m);
+  padding: 10px 8px 12px;
+  background: var(--tn-paper);
+  text-align: center;
+  scroll-snap-align: start;
+  transition: scale 0.16s ease;
+}
+
+.catalog-detail__related button:active { scale: 0.96; }
+
+.catalog-detail__related img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.catalog-detail__related strong {
+  color: var(--tn-title);
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.catalog-detail__related small {
+  color: var(--tn-ink);
+  font-size: 12px;
+  font-weight: 600;
+}

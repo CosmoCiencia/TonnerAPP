@@ -2,17 +2,17 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { getDistributorCoordinates } from './coordinates'
 import { loadGoogleMaps } from './googleMaps'
-import { bogotaCenter, getDistributorPoints } from './mapPoints'
+import { bogotaCenter, getDistributorPoints, getNearView } from './mapPoints'
 import StoreMapSelection from './StoreMapSelection'
+import type { StoresMapProps } from './StoresMap'
 import type { Distributor } from './types'
 
-type GoogleStoresMapProps = {
+type GoogleStoresMapProps = StoresMapProps & {
   apiKey: string
-  distributors: Distributor[]
   onUnavailable: () => void
 }
 
-export default function GoogleStoresMap({ apiKey, distributors, onUnavailable }: GoogleStoresMapProps) {
+export default function GoogleStoresMap({ apiKey, distributors, me, distances, onUnavailable }: GoogleStoresMapProps) {
   const mapElementRef = useRef<HTMLDivElement | null>(null)
   const mapRef = useRef<InstanceType<NonNullable<Window['google']>['maps']['Map']> | null>(null)
   const markersRef = useRef<Array<InstanceType<NonNullable<Window['google']>['maps']['Marker']>>>([])
@@ -97,7 +97,30 @@ export default function GoogleStoresMap({ apiKey, distributors, onUnavailable }:
       bounds.extend({ lat, lng })
     })
 
-    if (points.length) {
+    if (me) {
+      // La persona: un punto naranja que no se confunde con los de venta.
+      markersRef.current.push(
+        new googleMaps.Marker({
+          icon: {
+            fillColor: '#ff7a00',
+            fillOpacity: 1,
+            path: googleMaps.SymbolPath.CIRCLE,
+            scale: 8,
+            strokeColor: '#ffffff',
+            strokeWeight: 4,
+          },
+          map,
+          position: me,
+          title: 'Estás aquí',
+        }),
+      )
+    }
+
+    if (me && points.length) {
+      const nearBounds = new googleMaps.LatLngBounds()
+      getNearView(points, me, distances).forEach((place) => nearBounds.extend(place))
+      map.fitBounds(nearBounds, 56)
+    } else if (points.length) {
       map.fitBounds(bounds, 42)
     } else {
       map.panTo({ lat: bogotaCenter[0], lng: bogotaCenter[1] })
@@ -108,7 +131,7 @@ export default function GoogleStoresMap({ apiKey, distributors, onUnavailable }:
       markersRef.current.forEach((marker) => marker.setMap(null))
       markersRef.current = []
     }
-  }, [points, mapReady])
+  }, [points, mapReady, me, distances])
 
   const focusSelectedDistributor = () => {
     const coordinates = selectedDistributor ? getDistributorCoordinates(selectedDistributor) : null
@@ -128,6 +151,7 @@ export default function GoogleStoresMap({ apiKey, distributors, onUnavailable }:
       {selectedDistributor ? (
         <StoreMapSelection
           distributor={selectedDistributor}
+          distanceKm={distances.get(selectedDistributor.id)}
           onFocus={focusSelectedDistributor}
           onClose={() => setSelectedId(null)}
         />

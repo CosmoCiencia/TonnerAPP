@@ -2,7 +2,7 @@
   min-width: 0;
   overflow: hidden;
   border: 0;
-  background: #ffffff;
+  background: var(--tn-card);
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -14,7 +14,7 @@
   display: grid;
   height: 164px;
   place-items: center;
-  background: linear-gradient(180deg, #ffffff, var(--tn-tint));
+  background: linear-gradient(180deg, var(--tn-card), var(--tn-tint));
 }
 
 .catalog-product-card__image img {
@@ -94,7 +94,7 @@
   grid-column: 1 / -1;
   display: grid;
   place-items: center;
-  background: #fff;
+  background: var(--tn-card);
   color: var(--tn-ink);
   font-size: 11px;
   font-weight: 600;

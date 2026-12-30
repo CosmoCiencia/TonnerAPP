@@ -26,6 +26,8 @@
 	<true/>
 	<key>NSCameraUsageDescription</key>
 	<string>TonnerPaint usa la cámara para tomar imágenes y probar colores en tus superficies.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>TonnerApp usa tu ubicación para mostrarte los puntos de venta más cercanos.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>TonnerApp usa tus fotos para trabajar con imágenes en TonnerPaint.</string>
 	<key>UILaunchStoryboardName</key>

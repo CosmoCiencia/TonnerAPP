@@ -10,7 +10,7 @@
   justify-content: center;
   padding-top: var(--tonner-safe-area-top);
   border-bottom: 0;
-  background: #fff;
+  background: var(--tn-card);
   box-shadow: 0 1px 0 rgba(12, 40, 104, 0.1), 0 6px 16px rgba(12, 40, 104, 0.1);
   transform: translateX(-50%);
 }
@@ -66,6 +66,17 @@
   height: 1.75rem;
   object-fit: contain;
   filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.75));
+}
+
+.hub-header__bell-dot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--tn-card);
+  border-radius: 999px;
+  background: var(--stripe-orange);
 }
 
 .hub-notifications {

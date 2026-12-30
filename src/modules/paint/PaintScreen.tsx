@@ -1,9 +1,12 @@
 import { useEffect, useRef, useState, type CSSProperties, type ChangeEvent } from 'react'
-import { Camera, Images } from 'lucide-react'
+import { Camera, Images, Share2 } from 'lucide-react'
 
 import { TONNER_LINES, type TonnerLineKey } from '../../data/tonnerLines'
 import { useAppContent } from '../../services/appContent'
+import { buzz, shareImage, tap } from '../../services/device'
+import { showToast } from '../../services/toast'
 import { useLoaded } from '../../services/useLoaded'
+import { buildComparison } from './comparison'
 import { paintPhoto } from './paintApi'
 import PaintCompare from './PaintCompare'
 import { getPaintPalettes } from './paintColors'
@@ -23,6 +26,9 @@ export default function PaintScreen() {
   const [isPainting, setIsPainting] = useState(false)
   const [flashActive, setFlashActive] = useState(false)
   const [paintError, setPaintError] = useState<string | null>(null)
+  // El color con el que quedó pintada la foto: después se puede escoger otro sin que cambie lo que se comparte.
+  const [paintedColor, setPaintedColor] = useState<PaintColor | null>(null)
+  const [isSharing, setIsSharing] = useState(false)
   const palettes = useLoaded(getPaintPalettes)
   const palette = palettes?.[activeMaterialKey] ?? []
   const isSameColor = (color: PaintColor) => color.code === pickedColor?.code && color.hex === pickedColor.hex
@@ -54,9 +60,7 @@ export default function PaintScreen() {
     setFlashActive(true)
     window.setTimeout(() => setFlashActive(false), 250)
 
-    if (window.navigator.vibrate) {
-      window.navigator.vibrate(40)
-    }
+    tap()
 
     const reader = new FileReader()
     reader.onload = () => {
@@ -73,10 +77,31 @@ export default function PaintScreen() {
 
     try {
       setResultUrl(URL.createObjectURL(await paintPhoto(selectedFile, selectedColor.hex)))
+      setPaintedColor(selectedColor)
+      buzz()
     } catch (error) {
       setPaintError(error instanceof Error ? error.message : 'No se pudo pintar la foto. Intenta de nuevo.')
     } finally {
       setIsPainting(false)
+    }
+  }
+
+  const handleShare = async () => {
+    if (!previewUrl || !resultUrl || !paintedColor || isSharing) return
+
+    setIsSharing(true)
+    try {
+      const colorName = [paintedColor.code, paintedColor.name].filter(Boolean).join(' ')
+      await shareImage({
+        title: 'Mi pared con Tonner Paint',
+        text: `Así queda con ${colorName}, de Pinturas Tonner.`,
+        image: await buildComparison(previewUrl, resultUrl, paintedColor),
+        fileName: 'tonner-paint-antes-y-despues.jpg',
+      })
+    } catch {
+      showToast('No se pudo armar la imagen. Intenta de nuevo.')
+    } finally {
+      setIsSharing(false)
     }
   }
 
@@ -136,10 +161,19 @@ export default function PaintScreen() {
                 onClick={() => cameraInputRef.current?.click()}
               >
                 <span className="paint-camera" aria-hidden="true" />
+                <strong>Sube una foto de tu pared</strong>
+                <small>Escoge un color y mira cómo queda antes de pintar</small>
               </button>
             )}
             {isPainting ? <span className="paint-coat" aria-hidden="true" /> : null}
           </div>
+
+          {previewUrl && resultUrl ? (
+            <button type="button" className="paint-share" disabled={isSharing} onClick={handleShare}>
+              <Share2 aria-hidden="true" />
+              {isSharing ? 'Armando la imagen…' : 'Compartir antes y después'}
+            </button>
+          ) : null}
 
           <div className="paint-sources">
             <button type="button" disabled={isPainting} onClick={() => cameraInputRef.current?.click()}>
@@ -162,7 +196,10 @@ export default function PaintScreen() {
                   className={`color-card ${color === selectedColor ? 'active' : ''}`}
                   aria-label={`${color.code} ${color.name}`}
                   title={`${color.code} · ${color.name}`}
-                  onClick={() => setPickedColor(color)}
+                  onClick={() => {
+                    tap()
+                    setPickedColor(color)
+                  }}
                 >
                   <span className="swatch" style={{ background: color.hex }}>
                     <span />

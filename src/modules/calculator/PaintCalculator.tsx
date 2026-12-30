@@ -1,21 +1,15 @@
-import { useMemo, useRef, useState, type FormEvent } from 'react'
-import { Minus, Plus, X } from 'lucide-react'
-import { useNavigate } from 'react-router-dom'
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { Minus, Plus, Share2, X } from 'lucide-react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 
+import { getShareUrl } from '../../app/appLinks'
+import { buzz, shareText, tap } from '../../services/device'
 import ProductDetail from '../catalog/components/ProductDetail'
 import { useProducts } from '../catalog/products'
-import type { Product } from '../catalog/types'
 import { useProductPage } from '../catalog/useProductPage'
+import { getContainers, isVinyl } from './vinyls'
 import WallSketch from './WallSketch'
-import {
-  ADVISED_COATS,
-  CONTAINER_GALLONS,
-  VINYL_YIELDS,
-  getCoatGallons,
-  getContainerLabel,
-  getPurchase,
-  toNumber,
-} from './paintMath'
+import { ADVISED_COATS, VINYL_YIELDS, getCoatGallons, getContainerLabel, getPurchase, toNumber } from './paintMath'
 
 type Measure = { id: number; opening: boolean; height: string; length: string }
 
@@ -27,29 +21,24 @@ const formatNumber = (value: number) => value.toLocaleString('es-CO', { maximumF
 const formatGallons = (value: number) => `${formatNumber(value)} ${value === 1 ? 'galón' : 'galones'}`
 const formatCoats = (coats: number) => `${coats} ${coats === 1 ? 'mano' : 'manos'}`
 const roundArea = (value: number) => Math.round(value * 100) / 100
+/** «1 cuñete», «1 cuñete y 2 galones», «1 cuñete, 1 balde y 2 galones». */
+const joinList = (items: string[]) =>
+  items.length > 1 ? `${items.slice(0, -1).join(', ')} y ${items[items.length - 1]}` : (items[0] ?? '')
 
 const createMeasure = (id: number, opening = false): Measure => ({ id, opening, height: '', length: '' })
 const getMeasureArea = (measure: Measure) => toNumber(measure.height) * toNumber(measure.length)
-
-const getContainers = (product: Product) =>
-  product.presentations
-    .filter((name) => CONTAINER_GALLONS[name])
-    .map((name) => ({ name, gallons: CONTAINER_GALLONS[name] }))
-
-const isVinyl = (product: Product) =>
-  product.segment?.toLowerCase().startsWith('vinilo') && getContainers(product).length > 0
 
 export default function PaintCalculator() {
   const navigate = useNavigate()
   const resultRef = useRef<HTMLElement | null>(null)
   const nextMeasureId = useRef(1)
   const products = useProducts()
-  const [pickedProductId, setPickedProductId] = useState('')
+  const [searchParams] = useSearchParams()
+  // Desde la ficha de un vinilo se llega con ese vinilo ya escogido.
+  const [pickedProductId, setPickedProductId] = useState(() => searchParams.get('vinilo') ?? '')
   const [measures, setMeasures] = useState<Measure[]>(() => [createMeasure(0)])
   const [activeMeasureId, setActiveMeasureId] = useState(0)
   const [coats, setCoats] = useState(ADVISED_COATS)
-  const [showResult, setShowResult] = useState(false)
-  const [error, setError] = useState('')
 
   const vinyls = useMemo(() => (products ?? []).filter(isVinyl), [products])
   const { product: shownProduct, openProduct, closeProduct } = useProductPage(vinyls)
@@ -60,23 +49,33 @@ export default function PaintCalculator() {
     measures.reduce((total, measure) => total + (measure.opening ? -1 : 1) * getMeasureArea(measure), 0),
   )
 
-  const getAreaError = () => {
+  // Lo que falta para dar la cuenta. Mientras la persona apenas va escribiendo no es un error: solo se espera.
+  const getProblem = () => {
     if (measures.some((measure) => toNumber(measure.height) > MAX_HEIGHT)) {
-      return 'El alto va en metros. Por ejemplo: 2,20.'
+      return { isError: true, text: 'El alto va en metros. Por ejemplo: 2,20.' }
     }
-    if (walls.some((measure) => !getMeasureArea(measure))) return 'Escribe el alto y el largo de la pared.'
+    if (walls.some((measure) => !getMeasureArea(measure))) {
+      return { isError: false, text: 'Escribe el alto y el largo y te digo cuánto necesitas.' }
+    }
     if (measures.some((measure) => measure.opening && !getMeasureArea(measure))) {
-      return 'Escribe las medidas de la puerta o ventana, o quítala.'
+      return { isError: false, text: 'Escribe las medidas de la puerta o ventana, o quítala.' }
     }
-    if (area <= 0) return 'Las puertas y ventanas suman más que la pared. Revisa las medidas.'
-    if (area > MAX_AREA) return 'Esa pared es demasiado grande. Revisa las medidas.'
-    return ''
+    if (area <= 0) {
+      return { isError: true, text: 'Las puertas y ventanas suman más que la pared. Revisa las medidas.' }
+    }
+    if (area > MAX_AREA) return { isError: true, text: 'Esa pared es demasiado grande. Revisa las medidas.' }
+    return null
   }
 
-  const hasResult = showResult && !getAreaError()
+  // La cuenta sale apenas las medidas están completas, sin botón.
+  const problem = getProblem()
+  const hasResult = !problem && Boolean(product)
+
+  useEffect(() => {
+    if (hasResult) buzz()
+  }, [hasResult])
 
   const updateMeasure = (id: number, values: Partial<Measure>) => {
-    setError('')
     setMeasures((current) => current.map((measure) => (measure.id === id ? { ...measure, ...values } : measure)))
   }
 
@@ -88,21 +87,14 @@ export default function PaintCalculator() {
   }
 
   const removeMeasure = (id: number) => {
-    setError('')
     setMeasures((current) => current.filter((measure) => measure.id !== id))
   }
 
+  // «Ir» en el teclado del celular: lo cierra y baja a la cuenta completa.
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    const nextError = getAreaError()
-    setError(nextError)
-    setShowResult(!nextError)
-
-    if (!nextError) {
-      window.requestAnimationFrame(() => {
-        resultRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-      })
-    }
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+    resultRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
   const getMeasureName = (measure: Measure) => {
@@ -110,12 +102,16 @@ export default function PaintCalculator() {
     return walls.length > 1 ? `Pared ${walls.indexOf(measure) + 1}` : 'Pared'
   }
 
-  const renderResult = () => {
-    if (!hasResult || !product) return null
+  const coatGallons = hasResult ? getCoatGallons(area, coats) : []
+  const totalGallons = roundArea(coatGallons.reduce((total, gallons) => total + gallons, 0))
+  const purchase = hasResult ? getPurchase(totalGallons, getContainers(product)) : []
+  const purchaseText = joinList(
+    purchase.map((item) => `${formatNumber(item.count)} ${getContainerLabel(item.name, item.count).toLowerCase()}`),
+  )
 
-    const coatGallons = getCoatGallons(area, coats)
-    const totalGallons = roundArea(coatGallons.reduce((total, gallons) => total + gallons, 0))
-    const purchase = getPurchase(totalGallons, getContainers(product))
+  const renderResult = () => {
+    if (!hasResult) return null
+
     const image = product.image_url
 
     return (
@@ -161,6 +157,20 @@ export default function PaintCalculator() {
           <button type="button" className="is-secondary" onClick={() => openProduct(product)}>
             Ver producto
           </button>
+          <button
+            type="button"
+            className="is-secondary is-wide"
+            onClick={() =>
+              shareText({
+                title: 'Mi cuenta de pintura',
+                text: `Para pintar ${formatNumber(area)} m² a ${formatCoats(coats)} necesito ${purchaseText} de ${product.name}, de Pinturas Tonner.`,
+                url: getShareUrl('/calculator'),
+              })
+            }
+          >
+            <Share2 aria-hidden="true" />
+            Compartir la cuenta
+          </button>
         </div>
 
         <p className="calculator-note">
@@ -201,6 +211,19 @@ export default function PaintCalculator() {
             isOpening={activeMeasure.opening}
             isPainted={hasResult && !activeMeasure.opening}
           />
+
+          <p className={`calculator-live ${hasResult ? 'is-ready' : ''}`} aria-live="polite">
+            {hasResult ? (
+              <>
+                Necesitas <strong>{purchaseText}</strong>
+                <small>
+                  de {product.name}, a {formatCoats(coats)}
+                </small>
+              </>
+            ) : (
+              (problem?.isError ? '' : problem?.text) || 'Revisa las medidas.'
+            )}
+          </p>
 
           {measures.map((measure) => {
             const name = getMeasureName(measure)
@@ -274,6 +297,12 @@ export default function PaintCalculator() {
             </button>
           </div>
 
+          {problem?.isError ? (
+            <p className="calculator-error" role="alert">
+              {problem.text}
+            </p>
+          ) : null}
+
           {measures.length > 1 ? (
             <p className="calculator-area">
               Total para pintar <strong>{formatNumber(Math.max(0, area))} m²</strong>
@@ -292,7 +321,10 @@ export default function PaintCalculator() {
                   key={item.id}
                   type="button"
                   aria-pressed={item.id === product?.id}
-                  onClick={() => setPickedProductId(item.id)}
+                  onClick={() => {
+                    tap()
+                    setPickedProductId(item.id)
+                  }}
                 >
                   {image ? <img src={image} alt="" decoding="async" /> : null}
                   <span>{item.name}</span>
@@ -313,7 +345,15 @@ export default function PaintCalculator() {
               const value = index + 1
 
               return (
-                <button key={value} type="button" aria-pressed={coats === value} onClick={() => setCoats(value)}>
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={coats === value}
+                  onClick={() => {
+                    tap()
+                    setCoats(value)
+                  }}
+                >
                   {formatCoats(value)}
                   {value === ADVISED_COATS ? <small>Aconsejado</small> : null}
                 </button>
@@ -321,16 +361,6 @@ export default function PaintCalculator() {
             })}
           </div>
         </fieldset>
-
-        {error ? (
-          <p className="calculator-error" role="alert">
-            {error}
-          </p>
-        ) : null}
-
-        <button className="calculator-submit" type="submit" disabled={!product}>
-          Calcular
-        </button>
       </form>
 
       {renderResult()}

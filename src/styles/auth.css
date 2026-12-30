@@ -59,7 +59,7 @@
   gap: 0.9rem;
   border-radius: var(--tn-r-m);
   padding: 1rem;
-  background: #ffffff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow-up);
 }
 
@@ -143,7 +143,7 @@
 
 .auth-card button,
 .auth-card a {
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #ffffff;
 }
 
@@ -249,7 +249,7 @@
   place-items: center;
   overflow: hidden;
   border-radius: 999px;
-  background: #ffffff;
+  background: var(--tn-card);
 }
 
 .auth-profile-hero-card__avatar img {
@@ -315,7 +315,7 @@
   border: 0;
   border-radius: var(--tn-r-m);
   padding: 0 1.3rem;
-  background: #ffffff;
+  background: var(--tn-card);
   color: var(--tn-title);
   font-size: 1.1rem;
   font-weight: 800;
@@ -348,7 +348,7 @@
   gap: 0.9rem;
   border-radius: var(--tn-r-m);
   padding: 1.15rem;
-  background: #ffffff;
+  background: var(--tn-card);
   box-shadow: var(--tn-shadow);
 }
 
@@ -359,6 +359,50 @@
   justify-content: space-between;
   gap: 1rem;
   border-bottom: 1px solid var(--tn-tint);
+}
+
+/* Una preferencia con varias opciones */
+.auth-profile-choice {
+  display: grid;
+  gap: 0.6rem;
+  border-bottom: 1px solid var(--tn-tint);
+  padding: 1rem 0 1.1rem;
+}
+
+.auth-profile-choice > span {
+  color: var(--tn-title);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.auth-profile-choice small {
+  color: var(--tn-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.auth-profile-segments {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  border-radius: 999px;
+  padding: 0.25rem;
+  background: var(--tn-tint);
+}
+
+.auth-profile-segments button {
+  min-height: 2.75rem;
+  border-radius: 999px;
+  color: var(--tn-title);
+  font-size: 0.95rem;
+  font-weight: 800;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+.auth-profile-segments [aria-pressed='true'] {
+  background: var(--tn-fill);
+  color: #fff;
 }
 
 .auth-profile-toggle:last-child {
@@ -476,7 +520,7 @@
   border: 0;
   border-radius: 999px;
   padding: 0 0.9rem;
-  background: var(--tn-blue);
+  background: var(--tn-fill);
   color: #ffffff;
   font-size: 1rem;
   font-weight: 800;

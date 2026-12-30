@@ -1,0 +1,94 @@
+/* Modo oscuro. Cambia los colores de la familia; lo que sigue son los pocos sitios que no salen de ahí. */
+[data-theme='dark'] {
+  /* El azul claro es para letras e íconos; los botones llenos conservan el azul de Tonner. */
+  --tn-blue: #7ea2ff;
+  --tn-fill: #2d59c7;
+  --tn-title: #eef3ff;
+  --tn-ink: #b4c2e4;
+  --tn-tint: #1b2f61;
+  --tn-line: #2b4381;
+  --tn-paper: #081229;
+  --tn-card: #11204a;
+  --tn-band: linear-gradient(180deg, #0c3594, #082a78);
+  --tn-shadow: 0 6px 18px rgba(0, 4, 18, 0.34);
+  --tn-shadow-up: 0 14px 34px rgba(0, 4, 18, 0.5);
+  color-scheme: dark;
+}
+
+[data-theme='dark'] .catalog-app,
+[data-theme='dark'] .catalog-detail,
+[data-theme='dark'] .tonner-route-fallback {
+  background: var(--tn-paper);
+}
+
+/* Las tarjetas del Inicio son fotos claras: conservan sus letras azules */
+[data-theme='dark'] .home-card {
+  --tn-title: #143777;
+  --tn-ink: #3d5385;
+}
+
+/* Barras */
+[data-theme='dark'] .hub-header {
+  background: #0b1733;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07), 0 6px 16px rgba(0, 4, 18, 0.4);
+}
+
+[data-theme='dark'] .hub-bottom-nav {
+  background: rgba(11, 23, 51, 0.94);
+  box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.07), 0 -8px 22px rgba(0, 4, 18, 0.4);
+}
+
+[data-theme='dark'] .hub-bottom-nav__item { color: #8e9fc8; }
+[data-theme='dark'] .hub-bottom-nav__item.is-active { color: #8fb0ff; }
+[data-theme='dark'] .hub-header__back,
+[data-theme='dark'] .hub-header__bell { filter: brightness(1.35) saturate(0.9); }
+
+[data-theme='dark'] .hub-notifications,
+[data-theme='dark'] .home-search-results,
+[data-theme='dark'] .catalog-map-empty {
+  background: rgba(17, 32, 74, 0.98);
+}
+
+/* Las fotos de los tarros se ven mejor sobre un fondo que no sea negro del todo */
+[data-theme='dark'] .catalog-product-card__image {
+  background: linear-gradient(180deg, #1c2f63, #142553);
+}
+
+[data-theme='dark'] .catalog-detail__related button,
+[data-theme='dark'] .calculator-vinyls button {
+  background: var(--tn-tint);
+}
+
+[data-theme='dark'] .catalog-detail__colors span,
+[data-theme='dark'] .swatch {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+[data-theme='dark'] .catalog-skeleton__image,
+[data-theme='dark'] .catalog-skeleton__line,
+[data-theme='dark'] .catalog-skeleton__store {
+  background: linear-gradient(100deg, #15275a 30%, #213a7a 48%, #15275a 66%) 0 0 / 240% 100%;
+}
+
+/* El mapa libre se oscurece; los puntos y el de «estás aquí» no */
+[data-theme='dark'] .catalog-map-view { background: #0d1a3a; }
+[data-theme='dark'] .catalog-real-map:not(.catalog-real-map--google) .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(190deg) brightness(0.92) contrast(0.9) saturate(0.7);
+}
+[data-theme='dark'] .catalog-map-view .leaflet-control-attribution,
+[data-theme='dark'] .catalog-map-view .leaflet-bar a {
+  background: #11204a;
+  color: #dbe5ff;
+}
+[data-theme='dark'] .catalog-map-view .leaflet-control-attribution a { color: #8fb0ff; }
+[data-theme='dark'] .catalog-map-view .leaflet-bar a { border-color: #2b4381; }
+
+/* Calculadora y Paint */
+[data-theme='dark'] .wall-sketch { background: linear-gradient(180deg, var(--tn-tint) 0 76%, #142553 76%); }
+[data-theme='dark'] .calculator-field input { border-color: #3b56a0; }
+[data-theme='dark'] .paint-camera,
+[data-theme='dark'] .paint-camera::before { background: #2b4381; }
+[data-theme='dark'] .paint-camera::after { border-color: var(--tn-card); }
+[data-theme='dark'] input::placeholder { color: #8493b8; }
+[data-theme='dark'] .hub-header__bell-dot { border-color: #0b1733; }
+[data-theme='dark'] .calculator-result__actions button:not(.is-secondary) { border-color: var(--tn-fill); }

@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
+import { tap } from '../services/device'
 import { navItems } from './navigation'
 
 export default function BottomNav() {
@@ -21,7 +22,10 @@ export default function BottomNav() {
           type="button"
           className={`hub-bottom-nav__item ${index === activeIndex ? 'is-active' : ''}`}
           aria-pressed={index === activeIndex}
-          onClick={() => navigate(item.to)}
+          onClick={() => {
+            if (index !== activeIndex) tap()
+            navigate(item.to)
+          }}
         >
           <span
             className="hub-bottom-nav__icon"

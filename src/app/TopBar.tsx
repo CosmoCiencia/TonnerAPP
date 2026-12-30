@@ -1,13 +1,23 @@
 import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
+import { hasSeenNews, markNewsSeen } from '../services/deviceStorage'
+
+// Cambiar este nombre cuando cambien los avisos: vuelve a prender el puntico de la campana.
+const NEWS_VERSION = 'fase-2'
+
 export default function TopBar() {
   const location = useLocation()
   const navigate = useNavigate()
   // Los avisos quedan abiertos solo en la pantalla donde se abrieron.
   const [openedAt, setOpenedAt] = useState<string | null>(null)
+  const [hasNews, setHasNews] = useState(() => !hasSeenNews(NEWS_VERSION))
   const isOpen = openedAt === location.key
-  const toggleNotifications = () => setOpenedAt(isOpen ? null : location.key)
+  const toggleNotifications = () => {
+    setOpenedAt(isOpen ? null : location.key)
+    setHasNews(false)
+    markNewsSeen(NEWS_VERSION)
+  }
 
   const goBack = () => {
     setOpenedAt(null)
@@ -43,13 +53,15 @@ export default function TopBar() {
           onClick={toggleNotifications}
         >
           <img src="/icons/campana.webp" alt="" className="hub-header__bell-icon" />
+          {hasNews ? <span className="hub-header__bell-dot" aria-label="Hay novedades" /> : null}
         </button>
         <span key={location.pathname} className="tonner-topbar-stroke" aria-hidden="true" />
         {isOpen ? (
           <aside className="hub-notifications" aria-label="Notificaciones">
             <strong>Notificaciones</strong>
-            <span>Nueva calculadora: escribe el alto y el largo de tu pared y te dice cuánto vinilo necesitas.</span>
-            <span>Tonner Paint: compara tu foto antes y después del color.</span>
+            <span>Puntos de venta: toca «Ver los más cercanos a mí» y te los ordena por distancia.</span>
+            <span>Comparte un producto, tu cuenta de pintura o el antes y después de Tonner Paint.</span>
+            <span>Calculadora: escribe el alto y el largo de tu pared y te dice cuánto vinilo necesitas.</span>
           </aside>
         ) : null}
       </header>
